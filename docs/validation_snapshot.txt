@@ -1,0 +1,45 @@
+Virtual Law Firm Org - Public Showcase Validation Snapshot
+Generated during public-release audit
+
+Python: 3.13.5
+Current day: 1125
+Fiscal period: year_004 month_001
+
+PASS
+- canonical validation
+- policy validation
+- fiscal period validation
+- 12-month fiscal calendar validation
+- FP&A year_004 validation
+- monthly FP&A year_004 validation
+- workforce validation
+- payroll engine validation
+- statement mapping validation
+- daily dashboard day_1125 validation
+- statement sync day_1125 validation
+- world-state-to-canonical reconciliation
+
+Current counts
+- business events: 45,843
+- source documents: 44,851
+- canonical journal lines: 28,422
+- audit events: 18,645
+- agent actions: 1,125
+- active headcount: 9
+- billable headcount: 7
+- mapped accounts: 27
+- payroll runs: 1
+- payroll details: 9
+- dashboard exceptions: 0
+
+Recovery tie-outs
+- AR aging = canonical AR: 1,285,000.25
+- retainer subledger = canonical liability: 290,231.00
+- expense events = canonical expense accounts: 1,166,639.54
+- depreciation schedule = depreciation journals: 347.62
+- payroll events tie: passed
+- recommended recovery action: safe_to_continue
+
+Disclosed non-blocking policy warnings
+- WIP billed value differs from invoice source-document totals.
+- Revenue exceeds billed WIP by $1,687.50 due to historical retainer treatment.

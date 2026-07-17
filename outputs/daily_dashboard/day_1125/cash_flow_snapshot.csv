@@ -1,0 +1,4 @@
+day,fiscal_year,month_number,statement,statement_section,statement_line,beginning_balance,current_day_activity,month_to_date_activity,year_to_date_activity,ending_balance,display_order
+1125,year_004,1,cash_flow,operating,Operating Cash Flow,0.00,-120200.09,-120200.09,-120200.09,-120200.09,10
+1125,year_004,1,cash_flow,investing,Investing Cash Flow,0.00,0.00,0.00,0.00,0.00,20
+1125,year_004,1,cash_flow,financing,Financing Cash Flow,0.00,0.00,0.00,0.00,0.00,30

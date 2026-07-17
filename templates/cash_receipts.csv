@@ -1,0 +1,2 @@
+receipt_id,date,client_id,invoice_id,amount,receipt_type,cash_account,notes
+RCPT-000-001,2026-01-01,CL-000,INV-000,0,invoice_payment,Operating Cash,Example receipt

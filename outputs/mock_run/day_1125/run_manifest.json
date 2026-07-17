@@ -1,0 +1,21 @@
+{
+  "mode": "mock",
+  "day": 1125,
+  "date": "2029-02-02",
+  "seed": 5225,
+  "starting_world_state_day": 1124,
+  "artifacts": [
+    "client_inquiries.csv",
+    "clients.csv",
+    "matters.csv",
+    "time_entries.csv",
+    "invoices.csv",
+    "cash_receipts.csv",
+    "general_ledger.csv",
+    "trial_balance.csv",
+    "fpa_summary.json",
+    "audit_log.jsonl",
+    "board_summary.md",
+    ""
+  ]
+}

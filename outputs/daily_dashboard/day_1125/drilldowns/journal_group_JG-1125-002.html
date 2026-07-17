@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Journal Group JG-1125-002</title>
+  <style>
+    :root { --bg:#f6f5f2; --surface:#fff; --ink:#171717; --muted:#6f6f68; --line:#e7e4de; --accent:#305c54; --negative:#9f2f2f; --shadow:0 18px 45px rgba(26,24,20,.07); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font-family:Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; letter-spacing:0; }
+    main { max-width:1280px; margin:0 auto; padding:34px 28px 64px; }
+    a { color:var(--accent); text-decoration:none; }
+    .hero,.panel { background:var(--surface); border:1px solid var(--line); border-radius:8px; box-shadow:var(--shadow); }
+    .hero { padding:24px; margin-bottom:18px; }
+    h1 { margin:0; font-size:30px; font-weight:650; }
+    .subhead { color:var(--muted); font-size:14px; line-height:1.55; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; margin:16px 0; }
+    .metric { border:1px solid var(--line); border-radius:8px; padding:12px; }
+    .metric span { display:block; color:var(--muted); font-size:12px; }
+    .metric strong { display:block; margin-top:8px; }
+    .panel { padding:20px; }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:8px; }
+    .data-table { width:100%; min-width:980px; border-collapse:collapse; background:#fff; }
+    .data-table th { text-align:left; padding:11px 12px; border-bottom:1px solid var(--line); background:#faf9f6; font-size:12px; }
+    .data-table td { padding:11px 12px; border-bottom:1px solid var(--line); font-size:13px; vertical-align:top; }
+    .right { text-align:right; font-variant-numeric:tabular-nums; }
+    .num.negative { color:var(--negative); }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <p><a href="../accounting_control_panel.html">Back to accounting control panel</a></p>
+      <h1>Journal Group JG-1125-002</h1>
+      <p class="subhead">Draft invoice INV-1125-001</p>
+      <div class="grid">
+        <div class="metric"><span>Debits</span><strong><span class='num'>$656.00</span></strong></div>
+        <div class="metric"><span>Credits</span><strong><span class='num'>$656.00</span></strong></div>
+        <div class="metric"><span>Source Document</span><strong>SD-1125-GL-002</strong></div>
+        <div class="metric"><span>Source Event</span><strong>BE-1125-GL-002</strong></div>
+        <div class="metric"><span>Statement Lines</span><strong>Accounts Receivable|Legal Service Revenue</strong></div>
+        <div class="metric"><span>Net Income Impact</span><strong><span class='num'>$656.00</span></strong></div>
+      </div>
+    </section>
+    <section class="panel">
+      <div class="table-wrap"><table class='data-table'><thead><tr><th>Line</th><th>Account</th><th>Debit</th><th>Credit</th><th>Net</th><th>Statement</th><th>Statement Line</th><th>Memo</th><th>Source Document</th><th>Source Event</th></tr></thead><tbody><tr><td>JE-1125-002-01</td><td>Accounts Receivable</td><td class='right'><span class='num'>$656.00</span></td><td class='right'><span class='num'>$0.00</span></td><td class='right'><span class='num'>$656.00</span></td><td>balance_sheet</td><td>Accounts Receivable</td><td>Draft invoice INV-1125-001</td><td>SD-1125-GL-002</td><td>BE-1125-GL-002</td></tr><tr><td>JE-1125-002-02</td><td>Legal Service Revenue</td><td class='right'><span class='num'>$0.00</span></td><td class='right'><span class='num'>$656.00</span></td><td class='right'><span class='num'>$656.00</span></td><td>income_statement</td><td>Legal Service Revenue</td><td>Revenue recognized for INV-1125-001</td><td>SD-1125-GL-002</td><td>BE-1125-GL-002</td></tr></tbody></table></div>
+    </section>
+  </main>
+</body>
+</html>

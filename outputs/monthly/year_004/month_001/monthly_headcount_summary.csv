@@ -1,0 +1,9 @@
+fiscal_year,month_number,department_id,cost_center_id,office_id,practice_line_id,role,opening_headcount,hires,departures,ending_headcount,billable_headcount,non_billable_headcount,fte,forecast_headcount
+year_004,1,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,Legal Assistant / Office Admin,0,1,0,1,0,1,1.00,1
+year_004,1,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,Billing / Finance Specialist,0,1,0,1,0,1,1.00,1
+year_004,1,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Associate,0,1,0,1,1,0,1.00,1
+year_004,1,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Paralegal,1,1,0,2,2,0,2.00,2
+year_004,1,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Partner / Senior Attorney,0,1,0,1,1,0,1.00,1
+year_004,1,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Senior Associate,1,0,0,1,1,0,1.00,1
+year_004,1,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Junior Associate,1,0,0,1,1,0,1.00,1
+year_004,1,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,Managing Partner,0,1,0,1,1,0,1.00,1

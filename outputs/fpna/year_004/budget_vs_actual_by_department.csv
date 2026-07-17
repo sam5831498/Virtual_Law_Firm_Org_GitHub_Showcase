@@ -1,0 +1,11 @@
+fiscal_year,period,department_id,cost_center_id,office_id,practice_line_id,natural_account,budget,actual,forecast,variance_amount,variance_percent,severity,variance_driver,recommended_action
+year_004,year_to_date,DEPT-ADMIN,all,all,all,all,77903.00,6491.92,76577.75,-71411.08,-0.9167,medium,actuals_to_date_vs_full_year_budget,Review owner explanation and mitigation plan.
+year_004,year_to_date,DEPT-FAC,all,all,all,all,102505.04,3800.16,102263.11,-98704.88,-0.9629,medium,actuals_to_date_vs_full_year_budget,Review owner explanation and mitigation plan.
+year_004,year_to_date,DEPT-FIN,all,all,all,all,98007.00,8167.25,96339.75,-89839.75,-0.9167,medium,actuals_to_date_vs_full_year_budget,Review owner explanation and mitigation plan.
+year_004,year_to_date,DEPT-HR,all,all,all,all,233409.00,0.00,233409.00,-233409.00,-1.0000,medium,actuals_to_date_vs_full_year_budget,Review owner explanation and mitigation plan.
+year_004,year_to_date,DEPT-IT,all,all,all,all,71923.12,5630.12,71559.65,-66293.00,-0.9217,medium,actuals_to_date_vs_full_year_budget,Review owner explanation and mitigation plan.
+year_004,year_to_date,DEPT-KM,all,all,all,all,93483.61,7311.79,93005.10,-86171.82,-0.9218,medium,actuals_to_date_vs_full_year_budget,Review owner explanation and mitigation plan.
+year_004,year_to_date,DEPT-LEGAL,all,all,all,all,2423516.98,195370.96,2400106.06,-2228146.02,-0.9194,medium,actuals_to_date_vs_full_year_budget,Review owner explanation and mitigation plan.
+year_004,year_to_date,DEPT-MGMT,all,all,all,all,301560.00,25130.00,296430.00,-276430.00,-0.9167,medium,actuals_to_date_vs_full_year_budget,Review owner explanation and mitigation plan.
+year_004,year_to_date,DEPT-OPS,all,all,all,all,21600.00,0.00,21600.00,-21600.00,-1.0000,medium,actuals_to_date_vs_full_year_budget,Review owner explanation and mitigation plan.
+year_004,year_to_date,DEPT-RISK,all,all,all,all,120601.46,9418.72,119970.06,-111182.74,-0.9219,medium,actuals_to_date_vs_full_year_budget,Review owner explanation and mitigation plan.

@@ -1,0 +1,11 @@
+line_item,amount
+cash_ending_balance,1320395.28
+accounts_receivable_ending_balance,839285.25
+fixed_assets_ending_balance,16800.00
+accumulated_depreciation_ending_balance,347.62
+retainer_liability_ending_balance,191092.50
+retained_earnings_prior_year_net_income,1030007.91
+current_year_net_income,955032.50
+assets,2176132.91
+liabilities_plus_equity,2176132.91
+simple_balance_check,true

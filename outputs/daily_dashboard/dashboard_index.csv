@@ -1,0 +1,2 @@
+day,fiscal_year,month_number,html_dashboard_path,md_dashboard_path,dashboard_path,journal_group_count,total_debits,total_credits,balanced_flag,exception_count,top_gl_mover,cash_change,ar_change,revenue_change,expense_change,net_income_change
+1125,year_004,1,outputs/daily_dashboard/day_1125/accounting_control_panel.html,outputs/daily_dashboard/day_1125/accounting_control_panel.md,outputs/daily_dashboard/day_1125/accounting_control_panel.md,14,129973.09,129973.09,true,0,Cash,-120200.09,1261.25,4038.50,123067.34,-119028.84

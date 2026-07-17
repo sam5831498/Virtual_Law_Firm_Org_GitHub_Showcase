@@ -1,0 +1,2 @@
+office_expansion_id,decision_date,office_id,department_id,cost_center_id,expansion_type,reason,capex_budget,opex_budget_monthly,status,created_at,fiscal_year,accounting_period,period_start_day,period_end_day
+OFFEXP-366-BOS,2027-01-05,BOS,DEPT-FAC,FAC-BOSTON-OFFICE,equipment_and_furniture,Support three Year 2 hires and incremental research/software seats.,16800.00,32185.00,approved,2027-01-05T00:00:00Z,year_002,year_002_period_001,366,395

@@ -1,0 +1,109 @@
+fiscal_year,month_number,employee_id,employee_name,role,department_id,cost_center_id,office_id,practice_line_id,annual_salary,benefits_rate,monthly_salary,monthly_benefits,total_monthly_payroll,forecast_driver,start_day,active_flag
+year_004,1,EMP-366-SR-ASSOC,Synthetic Senior Associate,Senior Associate,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,185000.00,0.1800,15416.67,2775.00,19371.05,active_personnel_salary_benefits,366,true
+year_004,1,EMP-366-JR-ASSOC,Synthetic Junior Associate,Junior Associate,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,115000.00,0.1800,9583.33,1725.00,12041.45,active_personnel_salary_benefits,366,true
+year_004,1,EMP-366-PARALEGAL,Synthetic Paralegal,Paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,72000.00,0.1800,6000.00,1080.00,7539.00,active_personnel_salary_benefits,366,true
+year_004,1,EMP-BASE-MP,Synthetic Managing Partner,Managing Partner,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,240000.00,0.1800,20000.00,3600.00,25130.00,active_personnel_salary_benefits,1096,true
+year_004,1,EMP-BASE-PARTNER,Synthetic Partner / Senior Attorney,Partner / Senior Attorney,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,210000.00,0.1800,17500.00,3150.00,21988.75,active_personnel_salary_benefits,1096,true
+year_004,1,EMP-BASE-ASSOC,Synthetic Associate,Associate,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,130000.00,0.1800,10833.33,1950.00,13612.08,active_personnel_salary_benefits,1096,true
+year_004,1,EMP-BASE-PARA,Synthetic Paralegal,Paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,75000.00,0.1800,6250.00,1125.00,7853.13,active_personnel_salary_benefits,1096,true
+year_004,1,EMP-BASE-ADMIN,Synthetic Legal Assistant / Office Admin,Legal Assistant / Office Admin,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,62000.00,0.1800,5166.67,930.00,6491.92,active_personnel_salary_benefits,1096,true
+year_004,1,EMP-BASE-FINANCE,Synthetic Billing / Finance Specialist,Billing / Finance Specialist,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,78000.00,0.1800,6500.00,1170.00,8167.25,active_personnel_salary_benefits,1096,true
+year_004,2,EMP-366-SR-ASSOC,Synthetic Senior Associate,Senior Associate,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,185000.00,0.1800,15416.67,2775.00,19371.05,active_personnel_salary_benefits,366,true
+year_004,2,EMP-366-JR-ASSOC,Synthetic Junior Associate,Junior Associate,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,115000.00,0.1800,9583.33,1725.00,12041.45,active_personnel_salary_benefits,366,true
+year_004,2,EMP-366-PARALEGAL,Synthetic Paralegal,Paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,72000.00,0.1800,6000.00,1080.00,7539.00,active_personnel_salary_benefits,366,true
+year_004,2,EMP-BASE-MP,Synthetic Managing Partner,Managing Partner,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,240000.00,0.1800,20000.00,3600.00,25130.00,active_personnel_salary_benefits,1096,true
+year_004,2,EMP-BASE-PARTNER,Synthetic Partner / Senior Attorney,Partner / Senior Attorney,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,210000.00,0.1800,17500.00,3150.00,21988.75,active_personnel_salary_benefits,1096,true
+year_004,2,EMP-BASE-ASSOC,Synthetic Associate,Associate,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,130000.00,0.1800,10833.33,1950.00,13612.08,active_personnel_salary_benefits,1096,true
+year_004,2,EMP-BASE-PARA,Synthetic Paralegal,Paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,75000.00,0.1800,6250.00,1125.00,7853.13,active_personnel_salary_benefits,1096,true
+year_004,2,EMP-BASE-ADMIN,Synthetic Legal Assistant / Office Admin,Legal Assistant / Office Admin,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,62000.00,0.1800,5166.67,930.00,6491.92,active_personnel_salary_benefits,1096,true
+year_004,2,EMP-BASE-FINANCE,Synthetic Billing / Finance Specialist,Billing / Finance Specialist,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,78000.00,0.1800,6500.00,1170.00,8167.25,active_personnel_salary_benefits,1096,true
+year_004,3,EMP-366-SR-ASSOC,Synthetic Senior Associate,Senior Associate,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,185000.00,0.1800,15416.67,2775.00,19371.05,active_personnel_salary_benefits,366,true
+year_004,3,EMP-366-JR-ASSOC,Synthetic Junior Associate,Junior Associate,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,115000.00,0.1800,9583.33,1725.00,12041.45,active_personnel_salary_benefits,366,true
+year_004,3,EMP-366-PARALEGAL,Synthetic Paralegal,Paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,72000.00,0.1800,6000.00,1080.00,7539.00,active_personnel_salary_benefits,366,true
+year_004,3,EMP-BASE-MP,Synthetic Managing Partner,Managing Partner,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,240000.00,0.1800,20000.00,3600.00,25130.00,active_personnel_salary_benefits,1096,true
+year_004,3,EMP-BASE-PARTNER,Synthetic Partner / Senior Attorney,Partner / Senior Attorney,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,210000.00,0.1800,17500.00,3150.00,21988.75,active_personnel_salary_benefits,1096,true
+year_004,3,EMP-BASE-ASSOC,Synthetic Associate,Associate,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,130000.00,0.1800,10833.33,1950.00,13612.08,active_personnel_salary_benefits,1096,true
+year_004,3,EMP-BASE-PARA,Synthetic Paralegal,Paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,75000.00,0.1800,6250.00,1125.00,7853.13,active_personnel_salary_benefits,1096,true
+year_004,3,EMP-BASE-ADMIN,Synthetic Legal Assistant / Office Admin,Legal Assistant / Office Admin,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,62000.00,0.1800,5166.67,930.00,6491.92,active_personnel_salary_benefits,1096,true
+year_004,3,EMP-BASE-FINANCE,Synthetic Billing / Finance Specialist,Billing / Finance Specialist,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,78000.00,0.1800,6500.00,1170.00,8167.25,active_personnel_salary_benefits,1096,true
+year_004,4,EMP-366-SR-ASSOC,Synthetic Senior Associate,Senior Associate,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,185000.00,0.1800,15416.67,2775.00,19371.05,active_personnel_salary_benefits,366,true
+year_004,4,EMP-366-JR-ASSOC,Synthetic Junior Associate,Junior Associate,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,115000.00,0.1800,9583.33,1725.00,12041.45,active_personnel_salary_benefits,366,true
+year_004,4,EMP-366-PARALEGAL,Synthetic Paralegal,Paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,72000.00,0.1800,6000.00,1080.00,7539.00,active_personnel_salary_benefits,366,true
+year_004,4,EMP-BASE-MP,Synthetic Managing Partner,Managing Partner,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,240000.00,0.1800,20000.00,3600.00,25130.00,active_personnel_salary_benefits,1096,true
+year_004,4,EMP-BASE-PARTNER,Synthetic Partner / Senior Attorney,Partner / Senior Attorney,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,210000.00,0.1800,17500.00,3150.00,21988.75,active_personnel_salary_benefits,1096,true
+year_004,4,EMP-BASE-ASSOC,Synthetic Associate,Associate,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,130000.00,0.1800,10833.33,1950.00,13612.08,active_personnel_salary_benefits,1096,true
+year_004,4,EMP-BASE-PARA,Synthetic Paralegal,Paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,75000.00,0.1800,6250.00,1125.00,7853.13,active_personnel_salary_benefits,1096,true
+year_004,4,EMP-BASE-ADMIN,Synthetic Legal Assistant / Office Admin,Legal Assistant / Office Admin,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,62000.00,0.1800,5166.67,930.00,6491.92,active_personnel_salary_benefits,1096,true
+year_004,4,EMP-BASE-FINANCE,Synthetic Billing / Finance Specialist,Billing / Finance Specialist,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,78000.00,0.1800,6500.00,1170.00,8167.25,active_personnel_salary_benefits,1096,true
+year_004,5,EMP-366-SR-ASSOC,Synthetic Senior Associate,Senior Associate,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,185000.00,0.1800,15416.67,2775.00,19371.05,active_personnel_salary_benefits,366,true
+year_004,5,EMP-366-JR-ASSOC,Synthetic Junior Associate,Junior Associate,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,115000.00,0.1800,9583.33,1725.00,12041.45,active_personnel_salary_benefits,366,true
+year_004,5,EMP-366-PARALEGAL,Synthetic Paralegal,Paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,72000.00,0.1800,6000.00,1080.00,7539.00,active_personnel_salary_benefits,366,true
+year_004,5,EMP-BASE-MP,Synthetic Managing Partner,Managing Partner,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,240000.00,0.1800,20000.00,3600.00,25130.00,active_personnel_salary_benefits,1096,true
+year_004,5,EMP-BASE-PARTNER,Synthetic Partner / Senior Attorney,Partner / Senior Attorney,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,210000.00,0.1800,17500.00,3150.00,21988.75,active_personnel_salary_benefits,1096,true
+year_004,5,EMP-BASE-ASSOC,Synthetic Associate,Associate,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,130000.00,0.1800,10833.33,1950.00,13612.08,active_personnel_salary_benefits,1096,true
+year_004,5,EMP-BASE-PARA,Synthetic Paralegal,Paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,75000.00,0.1800,6250.00,1125.00,7853.13,active_personnel_salary_benefits,1096,true
+year_004,5,EMP-BASE-ADMIN,Synthetic Legal Assistant / Office Admin,Legal Assistant / Office Admin,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,62000.00,0.1800,5166.67,930.00,6491.92,active_personnel_salary_benefits,1096,true
+year_004,5,EMP-BASE-FINANCE,Synthetic Billing / Finance Specialist,Billing / Finance Specialist,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,78000.00,0.1800,6500.00,1170.00,8167.25,active_personnel_salary_benefits,1096,true
+year_004,6,EMP-366-SR-ASSOC,Synthetic Senior Associate,Senior Associate,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,185000.00,0.1800,15416.67,2775.00,19371.05,active_personnel_salary_benefits,366,true
+year_004,6,EMP-366-JR-ASSOC,Synthetic Junior Associate,Junior Associate,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,115000.00,0.1800,9583.33,1725.00,12041.45,active_personnel_salary_benefits,366,true
+year_004,6,EMP-366-PARALEGAL,Synthetic Paralegal,Paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,72000.00,0.1800,6000.00,1080.00,7539.00,active_personnel_salary_benefits,366,true
+year_004,6,EMP-BASE-MP,Synthetic Managing Partner,Managing Partner,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,240000.00,0.1800,20000.00,3600.00,25130.00,active_personnel_salary_benefits,1096,true
+year_004,6,EMP-BASE-PARTNER,Synthetic Partner / Senior Attorney,Partner / Senior Attorney,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,210000.00,0.1800,17500.00,3150.00,21988.75,active_personnel_salary_benefits,1096,true
+year_004,6,EMP-BASE-ASSOC,Synthetic Associate,Associate,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,130000.00,0.1800,10833.33,1950.00,13612.08,active_personnel_salary_benefits,1096,true
+year_004,6,EMP-BASE-PARA,Synthetic Paralegal,Paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,75000.00,0.1800,6250.00,1125.00,7853.13,active_personnel_salary_benefits,1096,true
+year_004,6,EMP-BASE-ADMIN,Synthetic Legal Assistant / Office Admin,Legal Assistant / Office Admin,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,62000.00,0.1800,5166.67,930.00,6491.92,active_personnel_salary_benefits,1096,true
+year_004,6,EMP-BASE-FINANCE,Synthetic Billing / Finance Specialist,Billing / Finance Specialist,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,78000.00,0.1800,6500.00,1170.00,8167.25,active_personnel_salary_benefits,1096,true
+year_004,7,EMP-366-SR-ASSOC,Synthetic Senior Associate,Senior Associate,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,185000.00,0.1800,15416.67,2775.00,19371.05,active_personnel_salary_benefits,366,true
+year_004,7,EMP-366-JR-ASSOC,Synthetic Junior Associate,Junior Associate,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,115000.00,0.1800,9583.33,1725.00,12041.45,active_personnel_salary_benefits,366,true
+year_004,7,EMP-366-PARALEGAL,Synthetic Paralegal,Paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,72000.00,0.1800,6000.00,1080.00,7539.00,active_personnel_salary_benefits,366,true
+year_004,7,EMP-BASE-MP,Synthetic Managing Partner,Managing Partner,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,240000.00,0.1800,20000.00,3600.00,25130.00,active_personnel_salary_benefits,1096,true
+year_004,7,EMP-BASE-PARTNER,Synthetic Partner / Senior Attorney,Partner / Senior Attorney,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,210000.00,0.1800,17500.00,3150.00,21988.75,active_personnel_salary_benefits,1096,true
+year_004,7,EMP-BASE-ASSOC,Synthetic Associate,Associate,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,130000.00,0.1800,10833.33,1950.00,13612.08,active_personnel_salary_benefits,1096,true
+year_004,7,EMP-BASE-PARA,Synthetic Paralegal,Paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,75000.00,0.1800,6250.00,1125.00,7853.13,active_personnel_salary_benefits,1096,true
+year_004,7,EMP-BASE-ADMIN,Synthetic Legal Assistant / Office Admin,Legal Assistant / Office Admin,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,62000.00,0.1800,5166.67,930.00,6491.92,active_personnel_salary_benefits,1096,true
+year_004,7,EMP-BASE-FINANCE,Synthetic Billing / Finance Specialist,Billing / Finance Specialist,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,78000.00,0.1800,6500.00,1170.00,8167.25,active_personnel_salary_benefits,1096,true
+year_004,8,EMP-366-SR-ASSOC,Synthetic Senior Associate,Senior Associate,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,185000.00,0.1800,15416.67,2775.00,19371.05,active_personnel_salary_benefits,366,true
+year_004,8,EMP-366-JR-ASSOC,Synthetic Junior Associate,Junior Associate,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,115000.00,0.1800,9583.33,1725.00,12041.45,active_personnel_salary_benefits,366,true
+year_004,8,EMP-366-PARALEGAL,Synthetic Paralegal,Paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,72000.00,0.1800,6000.00,1080.00,7539.00,active_personnel_salary_benefits,366,true
+year_004,8,EMP-BASE-MP,Synthetic Managing Partner,Managing Partner,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,240000.00,0.1800,20000.00,3600.00,25130.00,active_personnel_salary_benefits,1096,true
+year_004,8,EMP-BASE-PARTNER,Synthetic Partner / Senior Attorney,Partner / Senior Attorney,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,210000.00,0.1800,17500.00,3150.00,21988.75,active_personnel_salary_benefits,1096,true
+year_004,8,EMP-BASE-ASSOC,Synthetic Associate,Associate,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,130000.00,0.1800,10833.33,1950.00,13612.08,active_personnel_salary_benefits,1096,true
+year_004,8,EMP-BASE-PARA,Synthetic Paralegal,Paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,75000.00,0.1800,6250.00,1125.00,7853.13,active_personnel_salary_benefits,1096,true
+year_004,8,EMP-BASE-ADMIN,Synthetic Legal Assistant / Office Admin,Legal Assistant / Office Admin,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,62000.00,0.1800,5166.67,930.00,6491.92,active_personnel_salary_benefits,1096,true
+year_004,8,EMP-BASE-FINANCE,Synthetic Billing / Finance Specialist,Billing / Finance Specialist,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,78000.00,0.1800,6500.00,1170.00,8167.25,active_personnel_salary_benefits,1096,true
+year_004,9,EMP-366-SR-ASSOC,Synthetic Senior Associate,Senior Associate,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,185000.00,0.1800,15416.67,2775.00,19371.05,active_personnel_salary_benefits,366,true
+year_004,9,EMP-366-JR-ASSOC,Synthetic Junior Associate,Junior Associate,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,115000.00,0.1800,9583.33,1725.00,12041.45,active_personnel_salary_benefits,366,true
+year_004,9,EMP-366-PARALEGAL,Synthetic Paralegal,Paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,72000.00,0.1800,6000.00,1080.00,7539.00,active_personnel_salary_benefits,366,true
+year_004,9,EMP-BASE-MP,Synthetic Managing Partner,Managing Partner,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,240000.00,0.1800,20000.00,3600.00,25130.00,active_personnel_salary_benefits,1096,true
+year_004,9,EMP-BASE-PARTNER,Synthetic Partner / Senior Attorney,Partner / Senior Attorney,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,210000.00,0.1800,17500.00,3150.00,21988.75,active_personnel_salary_benefits,1096,true
+year_004,9,EMP-BASE-ASSOC,Synthetic Associate,Associate,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,130000.00,0.1800,10833.33,1950.00,13612.08,active_personnel_salary_benefits,1096,true
+year_004,9,EMP-BASE-PARA,Synthetic Paralegal,Paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,75000.00,0.1800,6250.00,1125.00,7853.13,active_personnel_salary_benefits,1096,true
+year_004,9,EMP-BASE-ADMIN,Synthetic Legal Assistant / Office Admin,Legal Assistant / Office Admin,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,62000.00,0.1800,5166.67,930.00,6491.92,active_personnel_salary_benefits,1096,true
+year_004,9,EMP-BASE-FINANCE,Synthetic Billing / Finance Specialist,Billing / Finance Specialist,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,78000.00,0.1800,6500.00,1170.00,8167.25,active_personnel_salary_benefits,1096,true
+year_004,10,EMP-366-SR-ASSOC,Synthetic Senior Associate,Senior Associate,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,185000.00,0.1800,15416.67,2775.00,19371.05,active_personnel_salary_benefits,366,true
+year_004,10,EMP-366-JR-ASSOC,Synthetic Junior Associate,Junior Associate,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,115000.00,0.1800,9583.33,1725.00,12041.45,active_personnel_salary_benefits,366,true
+year_004,10,EMP-366-PARALEGAL,Synthetic Paralegal,Paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,72000.00,0.1800,6000.00,1080.00,7539.00,active_personnel_salary_benefits,366,true
+year_004,10,EMP-BASE-MP,Synthetic Managing Partner,Managing Partner,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,240000.00,0.1800,20000.00,3600.00,25130.00,active_personnel_salary_benefits,1096,true
+year_004,10,EMP-BASE-PARTNER,Synthetic Partner / Senior Attorney,Partner / Senior Attorney,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,210000.00,0.1800,17500.00,3150.00,21988.75,active_personnel_salary_benefits,1096,true
+year_004,10,EMP-BASE-ASSOC,Synthetic Associate,Associate,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,130000.00,0.1800,10833.33,1950.00,13612.08,active_personnel_salary_benefits,1096,true
+year_004,10,EMP-BASE-PARA,Synthetic Paralegal,Paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,75000.00,0.1800,6250.00,1125.00,7853.13,active_personnel_salary_benefits,1096,true
+year_004,10,EMP-BASE-ADMIN,Synthetic Legal Assistant / Office Admin,Legal Assistant / Office Admin,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,62000.00,0.1800,5166.67,930.00,6491.92,active_personnel_salary_benefits,1096,true
+year_004,10,EMP-BASE-FINANCE,Synthetic Billing / Finance Specialist,Billing / Finance Specialist,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,78000.00,0.1800,6500.00,1170.00,8167.25,active_personnel_salary_benefits,1096,true
+year_004,11,EMP-366-SR-ASSOC,Synthetic Senior Associate,Senior Associate,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,185000.00,0.1800,15416.67,2775.00,19371.05,active_personnel_salary_benefits,366,true
+year_004,11,EMP-366-JR-ASSOC,Synthetic Junior Associate,Junior Associate,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,115000.00,0.1800,9583.33,1725.00,12041.45,active_personnel_salary_benefits,366,true
+year_004,11,EMP-366-PARALEGAL,Synthetic Paralegal,Paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,72000.00,0.1800,6000.00,1080.00,7539.00,active_personnel_salary_benefits,366,true
+year_004,11,EMP-BASE-MP,Synthetic Managing Partner,Managing Partner,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,240000.00,0.1800,20000.00,3600.00,25130.00,active_personnel_salary_benefits,1096,true
+year_004,11,EMP-BASE-PARTNER,Synthetic Partner / Senior Attorney,Partner / Senior Attorney,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,210000.00,0.1800,17500.00,3150.00,21988.75,active_personnel_salary_benefits,1096,true
+year_004,11,EMP-BASE-ASSOC,Synthetic Associate,Associate,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,130000.00,0.1800,10833.33,1950.00,13612.08,active_personnel_salary_benefits,1096,true
+year_004,11,EMP-BASE-PARA,Synthetic Paralegal,Paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,75000.00,0.1800,6250.00,1125.00,7853.13,active_personnel_salary_benefits,1096,true
+year_004,11,EMP-BASE-ADMIN,Synthetic Legal Assistant / Office Admin,Legal Assistant / Office Admin,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,62000.00,0.1800,5166.67,930.00,6491.92,active_personnel_salary_benefits,1096,true
+year_004,11,EMP-BASE-FINANCE,Synthetic Billing / Finance Specialist,Billing / Finance Specialist,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,78000.00,0.1800,6500.00,1170.00,8167.25,active_personnel_salary_benefits,1096,true
+year_004,12,EMP-366-SR-ASSOC,Synthetic Senior Associate,Senior Associate,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,185000.00,0.1800,15416.67,2775.00,19371.05,active_personnel_salary_benefits,366,true
+year_004,12,EMP-366-JR-ASSOC,Synthetic Junior Associate,Junior Associate,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,115000.00,0.1800,9583.33,1725.00,12041.45,active_personnel_salary_benefits,366,true
+year_004,12,EMP-366-PARALEGAL,Synthetic Paralegal,Paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,72000.00,0.1800,6000.00,1080.00,7539.00,active_personnel_salary_benefits,366,true
+year_004,12,EMP-BASE-MP,Synthetic Managing Partner,Managing Partner,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,240000.00,0.1800,20000.00,3600.00,25130.00,active_personnel_salary_benefits,1096,true
+year_004,12,EMP-BASE-PARTNER,Synthetic Partner / Senior Attorney,Partner / Senior Attorney,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,210000.00,0.1800,17500.00,3150.00,21988.75,active_personnel_salary_benefits,1096,true
+year_004,12,EMP-BASE-ASSOC,Synthetic Associate,Associate,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,130000.00,0.1800,10833.33,1950.00,13612.08,active_personnel_salary_benefits,1096,true
+year_004,12,EMP-BASE-PARA,Synthetic Paralegal,Paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,75000.00,0.1800,6250.00,1125.00,7853.13,active_personnel_salary_benefits,1096,true
+year_004,12,EMP-BASE-ADMIN,Synthetic Legal Assistant / Office Admin,Legal Assistant / Office Admin,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,62000.00,0.1800,5166.67,930.00,6491.92,active_personnel_salary_benefits,1096,true
+year_004,12,EMP-BASE-FINANCE,Synthetic Billing / Finance Specialist,Billing / Finance Specialist,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,78000.00,0.1800,6500.00,1170.00,8167.25,active_personnel_salary_benefits,1096,true

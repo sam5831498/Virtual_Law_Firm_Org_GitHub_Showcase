@@ -1,0 +1,8 @@
+practice_line_id,practice_line_name,industry_vertical,default_billing_model,default_partner_owner,active_flag
+PL-CORP,Corporate,general business,hourly,Managing Partner,true
+PL-LIT,Litigation,dispute prevention,hourly,Risk Partner,true
+PL-EMP,Employment,workforce,hourly,Employment Partner,true
+PL-PRIVACY,Privacy / Data,technology and data,hourly,Privacy Partner,true
+PL-IP,Licensing / IP,software and creative,hourly,IP Partner,true
+PL-ENTITY,Entity Formation,startups,fixed_fee,Corporate Partner,true
+PL-GENERAL,General Counsel Services,general business,hourly,Managing Partner,true

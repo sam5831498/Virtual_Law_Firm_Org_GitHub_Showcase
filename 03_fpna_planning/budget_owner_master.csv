@@ -1,0 +1,11 @@
+budget_owner,owner_name,department_id,email,active_flag
+Managing Partner,Managing Partner,DEPT-LEGAL,,true
+Controller,Controller,DEPT-FIN,,true
+IT Lead,IT Lead,DEPT-IT,,true
+HR Lead,HR Lead,DEPT-HR,,true
+BD Lead,BD Lead,DEPT-MKT,,true
+Office Manager,Office Manager,DEPT-FAC,,true
+Firm Administrator,Firm Administrator,DEPT-ADMIN,,true
+Risk Partner,Risk Partner,DEPT-RISK,,true
+KM Lead,KM Lead,DEPT-KM,,true
+Managing Partner,Managing Partner,DEPT-MGMT,,true

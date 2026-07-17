@@ -1,0 +1,10 @@
+section,line_item,today_activity,month_to_date,year_to_date,ending_balance
+Revenue,Revenue,4038.50,112965.50,112965.50,4126087.00
+Expenses,Operating Expenses,872.71,26160.79,26160.79,1044097.29
+Expenses,Payroll Expense,97250.00,97250.00,97250.00,97250.00
+Expenses,Benefits Expense,17505.00,17505.00,17505.00,17505.00
+Expenses,Employer Payroll Tax Expense,7439.63,7439.63,7439.63,7439.63
+Expenses,Depreciation Expense,0.00,0.00,0.00,347.62
+Expenses,Other Operating Expenses,0.00,0.00,0.00,0.00
+Expenses,Total Expenses,123067.34,148355.42,148355.42,1166639.54
+Net Income,Net Income,-119028.84,-35389.92,-35389.92,2959447.46

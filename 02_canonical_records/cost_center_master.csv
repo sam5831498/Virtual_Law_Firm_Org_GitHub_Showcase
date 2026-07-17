@@ -1,0 +1,16 @@
+cost_center_id,cost_center_name,department_id,office_id,practice_line_id,budget_owner,controllable_flag,active_flag
+LEGAL-CORP-BOS,Corporate Legal - Boston,DEPT-LEGAL,BOS,PL-CORP,Corporate Partner,true,true
+LEGAL-LIT-BOS,Litigation Legal - Boston,DEPT-LEGAL,BOS,PL-LIT,Risk Partner,true,true
+LEGAL-EMP-BOS,Employment Legal - Boston,DEPT-LEGAL,BOS,PL-EMP,Employment Partner,true,true
+LEGAL-PRIVACY-BOS,Privacy Legal - Boston,DEPT-LEGAL,BOS,PL-PRIVACY,Privacy Partner,true,true
+FIN-CONTROLLER,Controller,DEPT-FIN,BOS,,Controller,true,true
+FIN-FPNA,FP&A,DEPT-FIN,BOS,,FP&A Lead,true,true
+IT-APPLICATIONS,IT Applications,DEPT-IT,BOS,,IT Lead,true,true
+IT-INFRASTRUCTURE,IT Infrastructure,DEPT-IT,BOS,,IT Lead,true,true
+HR-RECRUITING,HR Recruiting,DEPT-HR,BOS,,HR Lead,true,true
+MKT-BD,Marketing and BD,DEPT-MKT,BOS,,BD Lead,true,true
+FAC-BOSTON-OFFICE,Boston Office Facilities,DEPT-FAC,BOS,,Office Manager,false,true
+ADMIN-FIRM-MANAGEMENT,Firm Management Administration,DEPT-ADMIN,BOS,,Firm Administrator,true,true
+RISK-CONFLICTS,Risk and Conflicts,DEPT-RISK,BOS,,Risk Partner,true,true
+KM-LEGAL-RESEARCH,Legal Research,DEPT-KM,BOS,,KM Lead,true,true
+MGMT-FIRM-MANAGEMENT,Firm Management,DEPT-MGMT,BOS,PL-GENERAL,Managing Partner,true,true

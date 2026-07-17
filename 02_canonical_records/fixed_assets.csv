@@ -1,0 +1,3 @@
+asset_id,acquisition_date,asset_class,description,cost,useful_life_months,salvage_value,depreciation_method,office_id,employee_id,status,created_at,fiscal_year,accounting_period,period_start_day,period_end_day
+FA-366-LAPTOPS,2027-01-05,laptops/computers,"Three laptops, monitors, and peripherals for Year 2 hires.",9300.00,36,0.00,straight-line,BOS,,active,2027-01-05T00:00:00Z,year_002,year_002_period_001,366,395
+FA-366-FURNITURE,2027-01-05,office furniture,Workstations and office furniture for Year 2 hires.,7500.00,84,0.00,straight-line,BOS,,active,2027-01-05T00:00:00Z,year_002,year_002_period_001,366,395

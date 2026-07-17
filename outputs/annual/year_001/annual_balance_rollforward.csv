@@ -1,0 +1,8 @@
+fiscal_year,account,beginning_balance,period_debits,period_credits,net_period_activity,ending_balance,source_day_range,ties_to_trial_balance_activity,ties_to_ending_world_state
+year_001,Cash,0.00,1024073.50,318516.09,705557.41,705557.41,1-365,true,not_applicable
+year_001,Accounts Receivable,0.00,1069563.00,647625.00,421938.00,421938.00,1-365,true,not_applicable
+year_001,Retainer Liability,0.00,278961.00,376448.50,97487.50,97487.50,1-365,true,not_applicable
+year_001,Fixed Assets,0.00,0.00,0.00,0.00,0.00,1-365,true,not_applicable
+year_001,Accumulated Depreciation,0.00,0.00,0.00,0.00,0.00,1-365,true,not_applicable
+year_001,Retained Earnings / Prior Year Net Income,0.00,0.00,0.00,0.00,0.00,1-365,not_applicable,not_applicable
+year_001,Current Year Net Income,0.00,0.00,0.00,1030007.91,1030007.91,1-365,not_applicable,not_applicable

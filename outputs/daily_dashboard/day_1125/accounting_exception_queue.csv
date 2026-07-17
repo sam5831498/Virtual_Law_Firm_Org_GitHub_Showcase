@@ -1,0 +1,2 @@
+day,severity,exception_type,object_type,object_id,description,suggested_action,blocking_flag,created_at
+1125,info,no_exceptions,dashboard,day_1125,No blocking accounting dashboard exceptions detected.,No action required.,false,2026-07-17T16:43:30Z

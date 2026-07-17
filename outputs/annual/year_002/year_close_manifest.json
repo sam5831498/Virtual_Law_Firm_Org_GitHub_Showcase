@@ -1,0 +1,15 @@
+{
+  "fiscal_year": "year_002",
+  "source_day_range": "366-730",
+  "closed_at": "2026-07-16T18:13:16Z",
+  "current_day_at_close": 730,
+  "annual_pack_generated": true,
+  "canonical_validation_status": "passed",
+  "policy_validation_status": "passed",
+  "period_validation_status": "passed",
+  "fpna_validation_status": "passed",
+  "year_validation_status": "passed",
+  "locked": true,
+  "warnings": [],
+  "errors": []
+}

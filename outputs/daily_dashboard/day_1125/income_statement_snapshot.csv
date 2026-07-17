@@ -1,0 +1,18 @@
+day,fiscal_year,month_number,statement,statement_section,statement_line,beginning_balance,current_day_activity,month_to_date_activity,year_to_date_activity,ending_balance,display_order
+1125,year_004,1,income_statement,Revenue,Legal Service Revenue,4122048.50,4038.50,112965.50,112965.50,4126087.00,110
+1125,year_004,1,income_statement,Revenue,Revenue,0.00,0.00,0.00,0.00,0.00,111
+1125,year_004,1,income_statement,Expenses,Operating Expense,1043224.58,872.71,26160.79,26160.79,1044097.29,210
+1125,year_004,1,income_statement,Expenses,Salary Expense,0.00,97250.00,97250.00,97250.00,97250.00,220
+1125,year_004,1,income_statement,Expenses,Benefits Expense,0.00,17505.00,17505.00,17505.00,17505.00,230
+1125,year_004,1,income_statement,Expenses,Employer Payroll Tax Expense,0.00,7439.63,7439.63,7439.63,7439.63,240
+1125,year_004,1,income_statement,Expenses,Payroll Expense,0.00,0.00,0.00,0.00,0.00,245
+1125,year_004,1,income_statement,Expenses,Rent Expense,0.00,0.00,0.00,0.00,0.00,250
+1125,year_004,1,income_statement,Expenses,Software Expense,0.00,0.00,0.00,0.00,0.00,260
+1125,year_004,1,income_statement,Expenses,Research Database Expense,0.00,0.00,0.00,0.00,0.00,270
+1125,year_004,1,income_statement,Expenses,Office Expense,0.00,0.00,0.00,0.00,0.00,280
+1125,year_004,1,income_statement,Expenses,Office Services Expense,0.00,0.00,0.00,0.00,0.00,281
+1125,year_004,1,income_statement,Expenses,Marketing Expense,0.00,0.00,0.00,0.00,0.00,290
+1125,year_004,1,income_statement,Expenses,Insurance Expense,0.00,0.00,0.00,0.00,0.00,300
+1125,year_004,1,income_statement,Expenses,Recruiting Expense,0.00,0.00,0.00,0.00,0.00,310
+1125,year_004,1,income_statement,Expenses,Professional Services Expense,0.00,0.00,0.00,0.00,0.00,320
+1125,year_004,1,income_statement,Expenses,Depreciation Expense,347.62,0.00,0.00,0.00,347.62,330

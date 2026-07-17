@@ -1,0 +1,27 @@
+entry_id,date,account,description,debit,credit,matter_id
+GL-1125-001,2029-02-02,Cash,Retainer received from CL-1125-005,1000.00,0.00,
+GL-1125-002,2029-02-02,Retainer Liability,Unearned retainer from CL-1125-005,0.00,1000.00,
+GL-1125-003,2029-02-02,Accounts Receivable,Draft invoice INV-1125-001,656.00,0.00,MT-1125-001
+GL-1125-004,2029-02-02,Legal Service Revenue,Revenue recognized for INV-1125-001,0.00,656.00,MT-1125-001
+GL-1125-005,2029-02-02,Accounts Receivable,Draft invoice INV-1125-002,632.50,0.00,MT-1125-002
+GL-1125-006,2029-02-02,Legal Service Revenue,Revenue recognized for INV-1125-002,0.00,632.50,MT-1125-002
+GL-1125-007,2029-02-02,Accounts Receivable,Draft invoice INV-1125-003,945.00,0.00,MT-1125-003
+GL-1125-008,2029-02-02,Legal Service Revenue,Revenue recognized for INV-1125-003,0.00,945.00,MT-1125-003
+GL-1125-009,2029-02-02,Accounts Receivable,Draft invoice INV-1125-004,895.00,0.00,MT-1125-004
+GL-1125-010,2029-02-02,Legal Service Revenue,Revenue recognized for INV-1125-004,0.00,895.00,MT-1125-004
+GL-1125-011,2029-02-02,Retainer Liability,Retainer applied to INV-1125-005,910.00,0.00,MT-1125-005
+GL-1125-012,2029-02-02,Legal Service Revenue,Revenue recognized from retainer for INV-1125-005,0.00,910.00,MT-1125-005
+GL-1125-013,2029-02-02,Cash,Cash received for INV-1125-001,656.00,0.00,MT-1125-001
+GL-1125-014,2029-02-02,Accounts Receivable,Payment applied to INV-1125-001,0.00,656.00,MT-1125-001
+GL-1125-015,2029-02-02,Cash,Cash received for INV-1125-002,316.25,0.00,MT-1125-002
+GL-1125-016,2029-02-02,Accounts Receivable,Payment applied to INV-1125-002,0.00,316.25,MT-1125-002
+GL-1125-017,2029-02-02,Cash,Cash received for INV-1125-004,895.00,0.00,MT-1125-004
+GL-1125-018,2029-02-02,Accounts Receivable,Payment applied to INV-1125-004,0.00,895.00,MT-1125-004
+GL-1125-019,2029-02-02,Operating Expense,Software subscriptions,188.73,0.00,ADMIN
+GL-1125-020,2029-02-02,Cash,Paid software subscriptions,0.00,188.73,ADMIN
+GL-1125-021,2029-02-02,Operating Expense,Research database,233.58,0.00,ADMIN
+GL-1125-022,2029-02-02,Cash,Paid research database,0.00,233.58,ADMIN
+GL-1125-023,2029-02-02,Operating Expense,Professional insurance accrual,328.19,0.00,ADMIN
+GL-1125-024,2029-02-02,Cash,Paid professional insurance accrual,0.00,328.19,ADMIN
+GL-1125-025,2029-02-02,Operating Expense,Office services,122.21,0.00,ADMIN
+GL-1125-026,2029-02-02,Cash,Paid office services,0.00,122.21,ADMIN

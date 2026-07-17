@@ -1,0 +1,2 @@
+inquiry_id,date,client_name,matter_type,business_line,estimated_value,risk_rating,status,reason,next_review_day
+INQ-000-001,2026-01-01,Example Prospect LLC,contracts,advisory,0,high,deferred_for_review,Example deferred inquiry,7

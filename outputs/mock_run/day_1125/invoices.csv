@@ -1,0 +1,6 @@
+invoice_id,date,client_id,client_name,matter_id,matter_name,amount,status
+INV-1125-001,2029-02-02,CL-1125-001,Juniper Wellness Co.,MT-1125-001,Privacy Advisory,656.00,paid
+INV-1125-002,2029-02-02,CL-1125-002,Oak Harbor Design,MT-1125-002,Entity Formation Advisory,632.50,partially_paid
+INV-1125-003,2029-02-02,CL-1125-003,Riverbend Logistics,MT-1125-003,Licensing Advisory,945.00,open
+INV-1125-004,2029-02-02,CL-1125-004,Verdant Market LLC,MT-1125-004,Contracts Advisory,895.00,paid
+INV-1125-005,2029-02-02,CL-1125-005,Summit Ridge Coaching,MT-1125-005,Employment Advisory,910.00,paid_from_retainer

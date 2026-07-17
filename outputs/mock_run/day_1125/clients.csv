@@ -1,0 +1,6 @@
+client_id,client_name,industry,contact_email,risk_rating,status
+CL-1125-001,Juniper Wellness Co.,consumer health,legal@juniper-wellness-co.test,low,accepted
+CL-1125-002,Oak Harbor Design,architecture,legal@oak-harbor-design.test,medium,accepted
+CL-1125-003,Riverbend Logistics,transportation,legal@riverbend-logistics.test,low,accepted
+CL-1125-004,Verdant Market LLC,retail,legal@verdant-market-llc.test,medium,accepted
+CL-1125-005,Summit Ridge Coaching,professional services,legal@summit-ridge-coaching.test,low,accepted

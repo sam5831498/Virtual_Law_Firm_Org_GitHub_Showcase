@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+env/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.zip
+*.7z
+*.tar
+*.gz
+
+# Local/recovery noise
+outputs/recovery/backups/
+outputs/advisory/
+outputs/advisory_context/
+
+# Full daily archive is intentionally not part of the public snapshot
+outputs/mock_run/day_*/
+!outputs/mock_run/day_1125/
+!outputs/mock_run/day_1125/**
+
+# Keep only the curated dashboard day
+outputs/daily_dashboard/day_*/
+!outputs/daily_dashboard/day_1125/
+!outputs/daily_dashboard/day_1125/**

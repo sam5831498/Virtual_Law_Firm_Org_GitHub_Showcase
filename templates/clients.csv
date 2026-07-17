@@ -1,0 +1,3 @@
+client_id,client_name,industry,contact_email,risk_rating,status
+CL-000,Example Client LLC,Example Industry,client@example.test,low,prospect
+

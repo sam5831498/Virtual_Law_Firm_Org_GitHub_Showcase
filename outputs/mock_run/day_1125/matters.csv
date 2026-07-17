@@ -1,0 +1,6 @@
+matter_id,client_id,matter_name,practice_area,opened_on,status,estimated_value,conflict_check
+MT-1125-001,CL-1125-001,Privacy Advisory,privacy,2029-02-02,open,2700.0,passed
+MT-1125-002,CL-1125-002,Entity Formation Advisory,entity formation,2029-02-02,open,1950.0,passed
+MT-1125-003,CL-1125-003,Licensing Advisory,licensing,2029-02-02,open,4800.0,passed
+MT-1125-004,CL-1125-004,Contracts Advisory,contracts,2029-02-02,open,3750.0,passed
+MT-1125-005,CL-1125-005,Employment Advisory,employment,2029-02-02,open,1700.0,passed

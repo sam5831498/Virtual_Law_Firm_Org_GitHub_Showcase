@@ -1,0 +1,2 @@
+invoice_id,date,client_id,client_name,matter_id,matter_name,amount,status
+INV-000,2026-01-01,CL-000,Example Client LLC,MT-000,Example Matter,0,draft

@@ -1,0 +1,43 @@
+{
+  "checkpoint_id": "checkpoint_day_1125",
+  "generated_at": "2026-07-16T22:18:13Z",
+  "start_day": 1096,
+  "end_day": 1125,
+  "days_run": 30,
+  "current_fiscal_year": "year_004",
+  "current_day_in_fiscal_year": 30,
+  "canonical_validation_status": "passed",
+  "policy_validation_status": "passed",
+  "period_validation_status": "passed",
+  "fpna_validation_status": "passed",
+  "year_validation_status": "not_run",
+  "world_state_snapshot": {
+    "current_day": 1125,
+    "cash": 1948225.83,
+    "accounts_receivable": 1285000.25,
+    "retainer_liability": 290231.0,
+    "revenue_recognized": 4126087.0,
+    "expenses_recorded": 1166639.54,
+    "net_income": 2959447.46,
+    "total_client_inquiries": 11250,
+    "accepted_matters": 5399,
+    "rejected_matters": 5851,
+    "active_matters": 5399,
+    "closed_matters": 0,
+    "last_run_path": "outputs\\mock_run\\day_1125",
+    "audit_status": "passed",
+    "open_questions_for_sam": []
+  },
+  "annual_pack_status": {
+    "year_001": "locked",
+    "year_002": "locked",
+    "year_003": "locked"
+  },
+  "locked_years": [
+    "year_001",
+    "year_002",
+    "year_003"
+  ],
+  "warnings": [],
+  "errors": []
+}

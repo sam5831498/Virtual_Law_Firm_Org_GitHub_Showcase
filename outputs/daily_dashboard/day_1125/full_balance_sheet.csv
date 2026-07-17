@@ -1,0 +1,16 @@
+section,line_item,opening_balance,today_activity,ending_balance
+Current Assets,Cash,2068425.92,-120200.09,1948225.83
+Current Assets,Accounts Receivable,1283739.00,1261.25,1285000.25
+Long-Term Assets,Fixed Assets,16800.00,0.00,16800.00
+Long-Term Assets,Accumulated Depreciation,-347.62,-0.00,-347.62
+Current Liabilities,Retainer Liability,290141.00,90.00,290231.00
+Current Liabilities,Payroll Payable,0.00,0.00,0.00
+Current Liabilities,Accounts Payable,0.00,0.00,0.00
+Equity / Current Period Earnings,Owner Equity,0.00,0.00,0.00
+Equity / Current Period Earnings,Retained Earnings,2994837.38,0.00,2994837.38
+Equity / Current Period Earnings,Current Period Earnings,83638.92,-119028.84,-35389.92
+Totals,Total Assets,3368617.30,-118938.84,3249678.46
+Totals,Total Liabilities,290141.00,90.00,290231.00
+Totals,Total Equity,3078476.30,-119028.84,2959447.46
+Totals,Total Liabilities & Equity,3368617.30,-118938.84,3249678.46
+Control,Balance Check,0.00,0.00,0.00

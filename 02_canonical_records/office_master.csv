@@ -1,0 +1,2 @@
+office_id,office_name,market,country,opening_date,lease_status,active_flag
+BOS,Boston,Boston,USA,2026-01-05,simulated_active,true

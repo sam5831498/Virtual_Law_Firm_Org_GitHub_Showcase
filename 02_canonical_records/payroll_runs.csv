@@ -1,0 +1,2 @@
+payroll_run_id,fiscal_year,month_number,period_start_day,period_end_day,payment_day,payroll_run_type,total_salary,total_benefits,total_employer_tax,total_payroll_cost,total_cash_paid,employee_count,source_document_id,journal_group_id,created_at
+PAYRUN-Y004-M001,year_004,1,1096,1125,1125,monthly_regular,97250.00,17505.00,7439.63,122194.63,122194.63,9,SD-PAYROLL-Y004-M001,JG-PAYROLL-Y004-M001,2029-02-02T00:00:00Z

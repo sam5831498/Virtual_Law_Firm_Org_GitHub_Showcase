@@ -1,0 +1,493 @@
+fiscal_year,accounting_period,accounting_period_number,period_type,month_number,department_id,cost_center_id,office_id,practice_line_id,natural_account,monthly_budget_amount,budget_owner,created_at
+year_002,year_002_period_001,1,monthly,1,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,PL-FIRM,Office Services Expense,1500.00,Office Manager,2026-07-16T21:06:57Z
+year_002,year_002_period_002,2,monthly,2,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,PL-FIRM,Office Services Expense,1500.00,Office Manager,2026-07-16T21:06:57Z
+year_002,year_002_period_003,3,monthly,3,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,PL-FIRM,Office Services Expense,1500.00,Office Manager,2026-07-16T21:06:57Z
+year_002,year_002_period_004,4,monthly,4,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,PL-FIRM,Office Services Expense,1500.00,Office Manager,2026-07-16T21:06:57Z
+year_002,year_002_period_005,5,monthly,5,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,PL-FIRM,Office Services Expense,1500.00,Office Manager,2026-07-16T21:06:57Z
+year_002,year_002_period_006,6,monthly,6,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,PL-FIRM,Office Services Expense,1500.00,Office Manager,2026-07-16T21:06:57Z
+year_002,year_002_period_007,7,monthly,7,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,PL-FIRM,Office Services Expense,1500.00,Office Manager,2026-07-16T21:06:57Z
+year_002,year_002_period_008,8,monthly,8,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,PL-FIRM,Office Services Expense,1500.00,Office Manager,2026-07-16T21:06:57Z
+year_002,year_002_period_009,9,monthly,9,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,PL-FIRM,Office Services Expense,1500.00,Office Manager,2026-07-16T21:06:57Z
+year_002,year_002_period_010,10,monthly,10,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,PL-FIRM,Office Services Expense,1500.00,Office Manager,2026-07-16T21:06:57Z
+year_002,year_002_period_011,11,monthly,11,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,PL-FIRM,Office Services Expense,1500.00,Office Manager,2026-07-16T21:06:57Z
+year_002,year_002_period_012,12,monthly,12,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,PL-FIRM,Office Services Expense,1500.00,Office Manager,2026-07-16T21:06:57Z
+year_002,year_002_period_001,1,monthly,1,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,5092.92,Office Manager,2026-07-16T21:06:57Z
+year_002,year_002_period_002,2,monthly,2,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,5092.92,Office Manager,2026-07-16T21:06:57Z
+year_002,year_002_period_003,3,monthly,3,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,5092.92,Office Manager,2026-07-16T21:06:57Z
+year_002,year_002_period_004,4,monthly,4,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,5092.92,Office Manager,2026-07-16T21:06:57Z
+year_002,year_002_period_005,5,monthly,5,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,5092.92,Office Manager,2026-07-16T21:06:57Z
+year_002,year_002_period_006,6,monthly,6,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,5092.92,Office Manager,2026-07-16T21:06:57Z
+year_002,year_002_period_007,7,monthly,7,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,5092.92,Office Manager,2026-07-16T21:06:57Z
+year_002,year_002_period_008,8,monthly,8,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,5092.92,Office Manager,2026-07-16T21:06:57Z
+year_002,year_002_period_009,9,monthly,9,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,5092.92,Office Manager,2026-07-16T21:06:57Z
+year_002,year_002_period_010,10,monthly,10,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,5092.92,Office Manager,2026-07-16T21:06:57Z
+year_002,year_002_period_011,11,monthly,11,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,5092.92,Office Manager,2026-07-16T21:06:57Z
+year_002,year_002_period_012,12,monthly,12,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,5092.86,Office Manager,2026-07-16T21:06:57Z
+year_002,year_002_period_001,1,monthly,1,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-CORP,Recruiting Expense,4283.33,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_002,2,monthly,2,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-CORP,Recruiting Expense,4283.33,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_003,3,monthly,3,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-CORP,Recruiting Expense,4283.33,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_004,4,monthly,4,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-CORP,Recruiting Expense,4283.33,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_005,5,monthly,5,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-CORP,Recruiting Expense,4283.33,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_006,6,monthly,6,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-CORP,Recruiting Expense,4283.33,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_007,7,monthly,7,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-CORP,Recruiting Expense,4283.33,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_008,8,monthly,8,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-CORP,Recruiting Expense,4283.33,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_009,9,monthly,9,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-CORP,Recruiting Expense,4283.33,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_010,10,monthly,10,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-CORP,Recruiting Expense,4283.33,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_011,11,monthly,11,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-CORP,Recruiting Expense,4283.33,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_012,12,monthly,12,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-CORP,Recruiting Expense,4283.37,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_001,1,monthly,1,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-FIRM,Headcount,0.25,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_002,2,monthly,2,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-FIRM,Headcount,0.25,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_003,3,monthly,3,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-FIRM,Headcount,0.25,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_004,4,monthly,4,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-FIRM,Headcount,0.25,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_005,5,monthly,5,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-FIRM,Headcount,0.25,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_006,6,monthly,6,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-FIRM,Headcount,0.25,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_007,7,monthly,7,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-FIRM,Headcount,0.25,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_008,8,monthly,8,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-FIRM,Headcount,0.25,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_009,9,monthly,9,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-FIRM,Headcount,0.25,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_010,10,monthly,10,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-FIRM,Headcount,0.25,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_011,11,monthly,11,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-FIRM,Headcount,0.25,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_012,12,monthly,12,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-FIRM,Headcount,0.25,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_001,1,monthly,1,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-PRIVACY,Recruiting Expense,1916.67,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_002,2,monthly,2,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-PRIVACY,Recruiting Expense,1916.67,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_003,3,monthly,3,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-PRIVACY,Recruiting Expense,1916.67,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_004,4,monthly,4,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-PRIVACY,Recruiting Expense,1916.67,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_005,5,monthly,5,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-PRIVACY,Recruiting Expense,1916.67,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_006,6,monthly,6,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-PRIVACY,Recruiting Expense,1916.67,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_007,7,monthly,7,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-PRIVACY,Recruiting Expense,1916.67,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_008,8,monthly,8,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-PRIVACY,Recruiting Expense,1916.67,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_009,9,monthly,9,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-PRIVACY,Recruiting Expense,1916.67,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_010,10,monthly,10,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-PRIVACY,Recruiting Expense,1916.67,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_011,11,monthly,11,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-PRIVACY,Recruiting Expense,1916.67,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_012,12,monthly,12,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-PRIVACY,Recruiting Expense,1916.63,HR Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_001,1,monthly,1,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,7577.20,IT Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_002,2,monthly,2,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,7577.20,IT Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_003,3,monthly,3,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,7577.20,IT Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_004,4,monthly,4,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,7577.20,IT Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_005,5,monthly,5,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,7577.20,IT Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_006,6,monthly,6,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,7577.20,IT Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_007,7,monthly,7,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,7577.20,IT Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_008,8,monthly,8,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,7577.20,IT Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_009,9,monthly,9,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,7577.20,IT Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_010,10,monthly,10,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,7577.20,IT Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_011,11,monthly,11,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,7577.20,IT Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_012,12,monthly,12,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,7577.15,IT Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_001,1,monthly,1,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,9816.29,KM Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_002,2,monthly,2,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,9816.29,KM Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_003,3,monthly,3,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,9816.29,KM Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_004,4,monthly,4,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,9816.29,KM Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_005,5,monthly,5,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,9816.29,KM Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_006,6,monthly,6,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,9816.29,KM Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_007,7,monthly,7,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,9816.29,KM Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_008,8,monthly,8,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,9816.29,KM Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_009,9,monthly,9,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,9816.29,KM Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_010,10,monthly,10,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,9816.29,KM Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_011,11,monthly,11,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,9816.29,KM Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_012,12,monthly,12,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,9816.32,KM Lead,2026-07-16T21:06:57Z
+year_002,year_002_period_001,1,monthly,1,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,25271.67,Corporate Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_002,2,monthly,2,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,25271.67,Corporate Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_003,3,monthly,3,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,25271.67,Corporate Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_004,4,monthly,4,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,25271.67,Corporate Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_005,5,monthly,5,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,25271.67,Corporate Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_006,6,monthly,6,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,25271.67,Corporate Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_007,7,monthly,7,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,25271.67,Corporate Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_008,8,monthly,8,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,25271.67,Corporate Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_009,9,monthly,9,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,25271.67,Corporate Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_010,10,monthly,10,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,25271.67,Corporate Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_011,11,monthly,11,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,25271.67,Corporate Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_012,12,monthly,12,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,25271.63,Corporate Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_001,1,monthly,1,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,152790.44,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_002,2,monthly,2,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,152790.44,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_003,3,monthly,3,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,152790.44,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_004,4,monthly,4,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,152790.44,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_005,5,monthly,5,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,152790.44,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_006,6,monthly,6,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,152790.44,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_007,7,monthly,7,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,152790.44,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_008,8,monthly,8,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,152790.44,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_009,9,monthly,9,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,152790.44,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_010,10,monthly,10,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,152790.44,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_011,11,monthly,11,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,152790.44,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_012,12,monthly,12,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,152790.38,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_001,1,monthly,1,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,11308.33,Privacy Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_002,2,monthly,2,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,11308.33,Privacy Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_003,3,monthly,3,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,11308.33,Privacy Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_004,4,monthly,4,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,11308.33,Privacy Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_005,5,monthly,5,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,11308.33,Privacy Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_006,6,monthly,6,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,11308.33,Privacy Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_007,7,monthly,7,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,11308.33,Privacy Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_008,8,monthly,8,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,11308.33,Privacy Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_009,9,monthly,9,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,11308.33,Privacy Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_010,10,monthly,10,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,11308.33,Privacy Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_011,11,monthly,11,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,11308.33,Privacy Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_012,12,monthly,12,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,11308.37,Privacy Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_001,1,monthly,1,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Depreciation Expense,347.62,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_002,2,monthly,2,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Depreciation Expense,347.62,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_003,3,monthly,3,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Depreciation Expense,347.62,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_004,4,monthly,4,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Depreciation Expense,347.62,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_005,5,monthly,5,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Depreciation Expense,347.62,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_006,6,monthly,6,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Depreciation Expense,347.62,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_007,7,monthly,7,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Depreciation Expense,347.62,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_008,8,monthly,8,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Depreciation Expense,347.62,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_009,9,monthly,9,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Depreciation Expense,347.62,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_010,10,monthly,10,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Depreciation Expense,347.62,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_011,11,monthly,11,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Depreciation Expense,347.62,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_012,12,monthly,12,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Depreciation Expense,347.61,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_001,1,monthly,1,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Fixed Assets,16800.00,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_002,2,monthly,2,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Fixed Assets,0.00,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_003,3,monthly,3,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Fixed Assets,0.00,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_004,4,monthly,4,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Fixed Assets,0.00,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_005,5,monthly,5,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Fixed Assets,0.00,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_006,6,monthly,6,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Fixed Assets,0.00,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_007,7,monthly,7,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Fixed Assets,0.00,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_008,8,monthly,8,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Fixed Assets,0.00,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_009,9,monthly,9,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Fixed Assets,0.00,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_010,10,monthly,10,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Fixed Assets,0.00,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_011,11,monthly,11,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Fixed Assets,0.00,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_012,12,monthly,12,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Fixed Assets,0.00,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_001,1,monthly,1,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Software Subscriptions,600.00,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_002,2,monthly,2,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Software Subscriptions,600.00,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_003,3,monthly,3,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Software Subscriptions,600.00,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_004,4,monthly,4,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Software Subscriptions,600.00,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_005,5,monthly,5,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Software Subscriptions,600.00,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_006,6,monthly,6,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Software Subscriptions,600.00,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_007,7,monthly,7,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Software Subscriptions,600.00,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_008,8,monthly,8,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Software Subscriptions,600.00,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_009,9,monthly,9,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Software Subscriptions,600.00,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_010,10,monthly,10,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Software Subscriptions,600.00,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_011,11,monthly,11,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Software Subscriptions,600.00,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_012,12,monthly,12,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Software Subscriptions,600.00,Managing Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_001,1,monthly,1,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,12700.59,Risk Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_002,2,monthly,2,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,12700.59,Risk Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_003,3,monthly,3,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,12700.59,Risk Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_004,4,monthly,4,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,12700.59,Risk Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_005,5,monthly,5,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,12700.59,Risk Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_006,6,monthly,6,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,12700.59,Risk Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_007,7,monthly,7,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,12700.59,Risk Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_008,8,monthly,8,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,12700.59,Risk Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_009,9,monthly,9,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,12700.59,Risk Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_010,10,monthly,10,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,12700.59,Risk Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_011,11,monthly,11,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,12700.59,Risk Partner,2026-07-16T21:06:57Z
+year_002,year_002_period_012,12,monthly,12,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,12700.60,Risk Partner,2026-07-16T21:06:57Z
+year_003,year_003_period_001,1,monthly,1,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Depreciation Expense,7.81,Office Manager,2026-07-16T21:07:09Z
+year_003,year_003_period_002,2,monthly,2,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Depreciation Expense,7.81,Office Manager,2026-07-16T21:07:09Z
+year_003,year_003_period_003,3,monthly,3,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Depreciation Expense,7.81,Office Manager,2026-07-16T21:07:09Z
+year_003,year_003_period_004,4,monthly,4,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Depreciation Expense,7.81,Office Manager,2026-07-16T21:07:09Z
+year_003,year_003_period_005,5,monthly,5,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Depreciation Expense,7.81,Office Manager,2026-07-16T21:07:09Z
+year_003,year_003_period_006,6,monthly,6,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Depreciation Expense,7.81,Office Manager,2026-07-16T21:07:09Z
+year_003,year_003_period_007,7,monthly,7,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Depreciation Expense,7.81,Office Manager,2026-07-16T21:07:09Z
+year_003,year_003_period_008,8,monthly,8,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Depreciation Expense,7.81,Office Manager,2026-07-16T21:07:09Z
+year_003,year_003_period_009,9,monthly,9,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Depreciation Expense,7.81,Office Manager,2026-07-16T21:07:09Z
+year_003,year_003_period_010,10,monthly,10,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Depreciation Expense,7.81,Office Manager,2026-07-16T21:07:09Z
+year_003,year_003_period_011,11,monthly,11,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Depreciation Expense,7.81,Office Manager,2026-07-16T21:07:09Z
+year_003,year_003_period_012,12,monthly,12,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Depreciation Expense,7.84,Office Manager,2026-07-16T21:07:09Z
+year_003,year_003_period_001,1,monthly,1,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,4041.20,Office Manager,2026-07-16T21:07:09Z
+year_003,year_003_period_002,2,monthly,2,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,4041.20,Office Manager,2026-07-16T21:07:09Z
+year_003,year_003_period_003,3,monthly,3,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,4041.20,Office Manager,2026-07-16T21:07:09Z
+year_003,year_003_period_004,4,monthly,4,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,4041.20,Office Manager,2026-07-16T21:07:09Z
+year_003,year_003_period_005,5,monthly,5,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,4041.20,Office Manager,2026-07-16T21:07:09Z
+year_003,year_003_period_006,6,monthly,6,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,4041.20,Office Manager,2026-07-16T21:07:09Z
+year_003,year_003_period_007,7,monthly,7,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,4041.20,Office Manager,2026-07-16T21:07:09Z
+year_003,year_003_period_008,8,monthly,8,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,4041.20,Office Manager,2026-07-16T21:07:09Z
+year_003,year_003_period_009,9,monthly,9,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,4041.20,Office Manager,2026-07-16T21:07:09Z
+year_003,year_003_period_010,10,monthly,10,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,4041.20,Office Manager,2026-07-16T21:07:09Z
+year_003,year_003_period_011,11,monthly,11,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,4041.20,Office Manager,2026-07-16T21:07:09Z
+year_003,year_003_period_012,12,monthly,12,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,4041.18,Office Manager,2026-07-16T21:07:09Z
+year_003,year_003_period_001,1,monthly,1,DEPT-HR,HR-RECRUITING,BOS,unassigned,Recruiting Expense,2625.00,HR Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_002,2,monthly,2,DEPT-HR,HR-RECRUITING,BOS,unassigned,Recruiting Expense,2625.00,HR Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_003,3,monthly,3,DEPT-HR,HR-RECRUITING,BOS,unassigned,Recruiting Expense,2625.00,HR Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_004,4,monthly,4,DEPT-HR,HR-RECRUITING,BOS,unassigned,Recruiting Expense,2625.00,HR Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_005,5,monthly,5,DEPT-HR,HR-RECRUITING,BOS,unassigned,Recruiting Expense,2625.00,HR Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_006,6,monthly,6,DEPT-HR,HR-RECRUITING,BOS,unassigned,Recruiting Expense,2625.00,HR Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_007,7,monthly,7,DEPT-HR,HR-RECRUITING,BOS,unassigned,Recruiting Expense,2625.00,HR Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_008,8,monthly,8,DEPT-HR,HR-RECRUITING,BOS,unassigned,Recruiting Expense,2625.00,HR Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_009,9,monthly,9,DEPT-HR,HR-RECRUITING,BOS,unassigned,Recruiting Expense,2625.00,HR Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_010,10,monthly,10,DEPT-HR,HR-RECRUITING,BOS,unassigned,Recruiting Expense,2625.00,HR Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_011,11,monthly,11,DEPT-HR,HR-RECRUITING,BOS,unassigned,Recruiting Expense,2625.00,HR Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_012,12,monthly,12,DEPT-HR,HR-RECRUITING,BOS,unassigned,Recruiting Expense,2625.00,HR Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_001,1,monthly,1,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Depreciation Expense,22.60,IT Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_002,2,monthly,2,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Depreciation Expense,22.60,IT Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_003,3,monthly,3,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Depreciation Expense,22.60,IT Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_004,4,monthly,4,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Depreciation Expense,22.60,IT Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_005,5,monthly,5,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Depreciation Expense,22.60,IT Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_006,6,monthly,6,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Depreciation Expense,22.60,IT Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_007,7,monthly,7,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Depreciation Expense,22.60,IT Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_008,8,monthly,8,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Depreciation Expense,22.60,IT Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_009,9,monthly,9,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Depreciation Expense,22.60,IT Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_010,10,monthly,10,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Depreciation Expense,22.60,IT Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_011,11,monthly,11,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Depreciation Expense,22.60,IT Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_012,12,monthly,12,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Depreciation Expense,22.65,IT Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_001,1,monthly,1,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,6012.54,IT Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_002,2,monthly,2,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,6012.54,IT Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_003,3,monthly,3,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,6012.54,IT Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_004,4,monthly,4,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,6012.54,IT Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_005,5,monthly,5,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,6012.54,IT Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_006,6,monthly,6,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,6012.54,IT Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_007,7,monthly,7,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,6012.54,IT Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_008,8,monthly,8,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,6012.54,IT Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_009,9,monthly,9,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,6012.54,IT Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_010,10,monthly,10,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,6012.54,IT Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_011,11,monthly,11,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,6012.54,IT Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_012,12,monthly,12,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,6012.54,IT Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_001,1,monthly,1,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,7817.27,KM Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_002,2,monthly,2,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,7817.27,KM Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_003,3,monthly,3,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,7817.27,KM Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_004,4,monthly,4,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,7817.27,KM Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_005,5,monthly,5,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,7817.27,KM Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_006,6,monthly,6,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,7817.27,KM Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_007,7,monthly,7,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,7817.27,KM Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_008,8,monthly,8,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,7817.27,KM Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_009,9,monthly,9,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,7817.27,KM Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_010,10,monthly,10,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,7817.27,KM Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_011,11,monthly,11,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,7817.27,KM Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_012,12,monthly,12,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,7817.32,KM Lead,2026-07-16T21:07:09Z
+year_003,year_003_period_001,1,monthly,1,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,1873.96,Corporate Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_002,2,monthly,2,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,1873.96,Corporate Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_003,3,monthly,3,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,1873.96,Corporate Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_004,4,monthly,4,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,1873.96,Corporate Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_005,5,monthly,5,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,1873.96,Corporate Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_006,6,monthly,6,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,1873.96,Corporate Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_007,7,monthly,7,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,1873.96,Corporate Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_008,8,monthly,8,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,1873.96,Corporate Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_009,9,monthly,9,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,1873.96,Corporate Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_010,10,monthly,10,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,1873.96,Corporate Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_011,11,monthly,11,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,1873.96,Corporate Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_012,12,monthly,12,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,1873.94,Corporate Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_001,1,monthly,1,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,119902.10,Managing Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_002,2,monthly,2,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,119902.10,Managing Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_003,3,monthly,3,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,119902.10,Managing Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_004,4,monthly,4,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,119902.10,Managing Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_005,5,monthly,5,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,119902.10,Managing Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_006,6,monthly,6,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,119902.10,Managing Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_007,7,monthly,7,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,119902.10,Managing Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_008,8,monthly,8,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,119902.10,Managing Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_009,9,monthly,9,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,119902.10,Managing Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_010,10,monthly,10,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,119902.10,Managing Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_011,11,monthly,11,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,119902.10,Managing Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_012,12,monthly,12,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,119902.04,Managing Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_001,1,monthly,1,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,838.54,Privacy Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_002,2,monthly,2,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,838.54,Privacy Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_003,3,monthly,3,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,838.54,Privacy Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_004,4,monthly,4,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,838.54,Privacy Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_005,5,monthly,5,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,838.54,Privacy Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_006,6,monthly,6,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,838.54,Privacy Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_007,7,monthly,7,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,838.54,Privacy Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_008,8,monthly,8,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,838.54,Privacy Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_009,9,monthly,9,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,838.54,Privacy Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_010,10,monthly,10,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,838.54,Privacy Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_011,11,monthly,11,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,838.54,Privacy Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_012,12,monthly,12,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,838.56,Privacy Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_001,1,monthly,1,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Fixed Assets,17640.00,Managing Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_002,2,monthly,2,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Fixed Assets,0.00,Managing Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_003,3,monthly,3,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Fixed Assets,0.00,Managing Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_004,4,monthly,4,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Fixed Assets,0.00,Managing Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_005,5,monthly,5,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Fixed Assets,0.00,Managing Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_006,6,monthly,6,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Fixed Assets,0.00,Managing Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_007,7,monthly,7,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Fixed Assets,0.00,Managing Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_008,8,monthly,8,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Fixed Assets,0.00,Managing Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_009,9,monthly,9,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Fixed Assets,0.00,Managing Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_010,10,monthly,10,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Fixed Assets,0.00,Managing Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_011,11,monthly,11,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Fixed Assets,0.00,Managing Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_012,12,monthly,12,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Fixed Assets,0.00,Managing Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_001,1,monthly,1,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,10040.98,Risk Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_002,2,monthly,2,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,10040.98,Risk Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_003,3,monthly,3,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,10040.98,Risk Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_004,4,monthly,4,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,10040.98,Risk Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_005,5,monthly,5,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,10040.98,Risk Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_006,6,monthly,6,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,10040.98,Risk Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_007,7,monthly,7,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,10040.98,Risk Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_008,8,monthly,8,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,10040.98,Risk Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_009,9,monthly,9,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,10040.98,Risk Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_010,10,monthly,10,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,10040.98,Risk Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_011,11,monthly,11,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,10040.98,Risk Partner,2026-07-16T21:07:09Z
+year_003,year_003_period_012,12,monthly,12,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,10040.96,Risk Partner,2026-07-16T21:07:09Z
+year_004,year_004_period_001,1,monthly,1,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,Salary Expense,6491.92,Firm Administrator,2026-07-16T22:15:50Z
+year_004,year_004_period_002,2,monthly,2,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,Salary Expense,6491.92,Firm Administrator,2026-07-16T22:15:50Z
+year_004,year_004_period_003,3,monthly,3,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,Salary Expense,6491.92,Firm Administrator,2026-07-16T22:15:50Z
+year_004,year_004_period_004,4,monthly,4,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,Salary Expense,6491.92,Firm Administrator,2026-07-16T22:15:50Z
+year_004,year_004_period_005,5,monthly,5,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,Salary Expense,6491.92,Firm Administrator,2026-07-16T22:15:50Z
+year_004,year_004_period_006,6,monthly,6,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,Salary Expense,6491.92,Firm Administrator,2026-07-16T22:15:50Z
+year_004,year_004_period_007,7,monthly,7,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,Salary Expense,6491.92,Firm Administrator,2026-07-16T22:15:50Z
+year_004,year_004_period_008,8,monthly,8,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,Salary Expense,6491.92,Firm Administrator,2026-07-16T22:15:50Z
+year_004,year_004_period_009,9,monthly,9,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,Salary Expense,6491.92,Firm Administrator,2026-07-16T22:15:50Z
+year_004,year_004_period_010,10,monthly,10,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,Salary Expense,6491.92,Firm Administrator,2026-07-16T22:15:50Z
+year_004,year_004_period_011,11,monthly,11,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,Salary Expense,6491.92,Firm Administrator,2026-07-16T22:15:50Z
+year_004,year_004_period_012,12,monthly,12,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,Salary Expense,6491.88,Firm Administrator,2026-07-16T22:15:50Z
+year_004,year_004_period_001,1,monthly,1,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,PL-FIRM,Office Services Expense,4500.00,Office Manager,2026-07-16T22:15:50Z
+year_004,year_004_period_002,2,monthly,2,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,PL-FIRM,Office Services Expense,4500.00,Office Manager,2026-07-16T22:15:50Z
+year_004,year_004_period_003,3,monthly,3,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,PL-FIRM,Office Services Expense,4500.00,Office Manager,2026-07-16T22:15:50Z
+year_004,year_004_period_004,4,monthly,4,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,PL-FIRM,Office Services Expense,4500.00,Office Manager,2026-07-16T22:15:50Z
+year_004,year_004_period_005,5,monthly,5,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,PL-FIRM,Office Services Expense,4500.00,Office Manager,2026-07-16T22:15:50Z
+year_004,year_004_period_006,6,monthly,6,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,PL-FIRM,Office Services Expense,4500.00,Office Manager,2026-07-16T22:15:50Z
+year_004,year_004_period_007,7,monthly,7,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,PL-FIRM,Office Services Expense,4500.00,Office Manager,2026-07-16T22:15:50Z
+year_004,year_004_period_008,8,monthly,8,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,PL-FIRM,Office Services Expense,4500.00,Office Manager,2026-07-16T22:15:50Z
+year_004,year_004_period_009,9,monthly,9,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,PL-FIRM,Office Services Expense,4500.00,Office Manager,2026-07-16T22:15:50Z
+year_004,year_004_period_010,10,monthly,10,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,PL-FIRM,Office Services Expense,4500.00,Office Manager,2026-07-16T22:15:50Z
+year_004,year_004_period_011,11,monthly,11,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,PL-FIRM,Office Services Expense,4500.00,Office Manager,2026-07-16T22:15:50Z
+year_004,year_004_period_012,12,monthly,12,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,PL-FIRM,Office Services Expense,4500.00,Office Manager,2026-07-16T22:15:50Z
+year_004,year_004_period_001,1,monthly,1,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,4042.09,Office Manager,2026-07-16T22:15:50Z
+year_004,year_004_period_002,2,monthly,2,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,4042.09,Office Manager,2026-07-16T22:15:50Z
+year_004,year_004_period_003,3,monthly,3,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,4042.09,Office Manager,2026-07-16T22:15:50Z
+year_004,year_004_period_004,4,monthly,4,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,4042.09,Office Manager,2026-07-16T22:15:50Z
+year_004,year_004_period_005,5,monthly,5,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,4042.09,Office Manager,2026-07-16T22:15:50Z
+year_004,year_004_period_006,6,monthly,6,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,4042.09,Office Manager,2026-07-16T22:15:50Z
+year_004,year_004_period_007,7,monthly,7,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,4042.09,Office Manager,2026-07-16T22:15:50Z
+year_004,year_004_period_008,8,monthly,8,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,4042.09,Office Manager,2026-07-16T22:15:50Z
+year_004,year_004_period_009,9,monthly,9,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,4042.09,Office Manager,2026-07-16T22:15:50Z
+year_004,year_004_period_010,10,monthly,10,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,4042.09,Office Manager,2026-07-16T22:15:50Z
+year_004,year_004_period_011,11,monthly,11,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,4042.09,Office Manager,2026-07-16T22:15:50Z
+year_004,year_004_period_012,12,monthly,12,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,4042.05,Office Manager,2026-07-16T22:15:50Z
+year_004,year_004_period_001,1,monthly,1,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,Salary Expense,8167.25,Controller,2026-07-16T22:15:50Z
+year_004,year_004_period_002,2,monthly,2,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,Salary Expense,8167.25,Controller,2026-07-16T22:15:50Z
+year_004,year_004_period_003,3,monthly,3,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,Salary Expense,8167.25,Controller,2026-07-16T22:15:50Z
+year_004,year_004_period_004,4,monthly,4,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,Salary Expense,8167.25,Controller,2026-07-16T22:15:50Z
+year_004,year_004_period_005,5,monthly,5,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,Salary Expense,8167.25,Controller,2026-07-16T22:15:50Z
+year_004,year_004_period_006,6,monthly,6,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,Salary Expense,8167.25,Controller,2026-07-16T22:15:50Z
+year_004,year_004_period_007,7,monthly,7,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,Salary Expense,8167.25,Controller,2026-07-16T22:15:50Z
+year_004,year_004_period_008,8,monthly,8,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,Salary Expense,8167.25,Controller,2026-07-16T22:15:50Z
+year_004,year_004_period_009,9,monthly,9,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,Salary Expense,8167.25,Controller,2026-07-16T22:15:50Z
+year_004,year_004_period_010,10,monthly,10,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,Salary Expense,8167.25,Controller,2026-07-16T22:15:50Z
+year_004,year_004_period_011,11,monthly,11,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,Salary Expense,8167.25,Controller,2026-07-16T22:15:50Z
+year_004,year_004_period_012,12,monthly,12,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,Salary Expense,8167.25,Controller,2026-07-16T22:15:50Z
+year_004,year_004_period_001,1,monthly,1,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-CORP,Recruiting Expense,11200.00,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_002,2,monthly,2,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-CORP,Recruiting Expense,11200.00,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_003,3,monthly,3,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-CORP,Recruiting Expense,11200.00,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_004,4,monthly,4,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-CORP,Recruiting Expense,11200.00,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_005,5,monthly,5,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-CORP,Recruiting Expense,11200.00,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_006,6,monthly,6,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-CORP,Recruiting Expense,11200.00,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_007,7,monthly,7,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-CORP,Recruiting Expense,11200.00,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_008,8,monthly,8,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-CORP,Recruiting Expense,11200.00,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_009,9,monthly,9,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-CORP,Recruiting Expense,11200.00,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_010,10,monthly,10,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-CORP,Recruiting Expense,11200.00,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_011,11,monthly,11,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-CORP,Recruiting Expense,11200.00,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_012,12,monthly,12,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-CORP,Recruiting Expense,11200.00,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_001,1,monthly,1,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-FIRM,Headcount,0.75,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_002,2,monthly,2,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-FIRM,Headcount,0.75,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_003,3,monthly,3,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-FIRM,Headcount,0.75,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_004,4,monthly,4,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-FIRM,Headcount,0.75,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_005,5,monthly,5,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-FIRM,Headcount,0.75,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_006,6,monthly,6,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-FIRM,Headcount,0.75,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_007,7,monthly,7,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-FIRM,Headcount,0.75,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_008,8,monthly,8,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-FIRM,Headcount,0.75,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_009,9,monthly,9,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-FIRM,Headcount,0.75,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_010,10,monthly,10,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-FIRM,Headcount,0.75,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_011,11,monthly,11,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-FIRM,Headcount,0.75,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_012,12,monthly,12,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-FIRM,Headcount,0.75,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_001,1,monthly,1,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-GENERAL,Recruiting Expense,6333.33,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_002,2,monthly,2,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-GENERAL,Recruiting Expense,6333.33,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_003,3,monthly,3,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-GENERAL,Recruiting Expense,6333.33,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_004,4,monthly,4,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-GENERAL,Recruiting Expense,6333.33,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_005,5,monthly,5,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-GENERAL,Recruiting Expense,6333.33,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_006,6,monthly,6,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-GENERAL,Recruiting Expense,6333.33,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_007,7,monthly,7,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-GENERAL,Recruiting Expense,6333.33,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_008,8,monthly,8,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-GENERAL,Recruiting Expense,6333.33,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_009,9,monthly,9,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-GENERAL,Recruiting Expense,6333.33,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_010,10,monthly,10,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-GENERAL,Recruiting Expense,6333.33,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_011,11,monthly,11,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-GENERAL,Recruiting Expense,6333.33,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_012,12,monthly,12,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-GENERAL,Recruiting Expense,6333.37,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_001,1,monthly,1,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-PRIVACY,Recruiting Expense,1916.67,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_002,2,monthly,2,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-PRIVACY,Recruiting Expense,1916.67,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_003,3,monthly,3,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-PRIVACY,Recruiting Expense,1916.67,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_004,4,monthly,4,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-PRIVACY,Recruiting Expense,1916.67,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_005,5,monthly,5,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-PRIVACY,Recruiting Expense,1916.67,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_006,6,monthly,6,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-PRIVACY,Recruiting Expense,1916.67,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_007,7,monthly,7,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-PRIVACY,Recruiting Expense,1916.67,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_008,8,monthly,8,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-PRIVACY,Recruiting Expense,1916.67,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_009,9,monthly,9,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-PRIVACY,Recruiting Expense,1916.67,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_010,10,monthly,10,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-PRIVACY,Recruiting Expense,1916.67,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_011,11,monthly,11,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-PRIVACY,Recruiting Expense,1916.67,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_012,12,monthly,12,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-PRIVACY,Recruiting Expense,1916.63,HR Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_001,1,monthly,1,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,5993.59,IT Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_002,2,monthly,2,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,5993.59,IT Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_003,3,monthly,3,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,5993.59,IT Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_004,4,monthly,4,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,5993.59,IT Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_005,5,monthly,5,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,5993.59,IT Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_006,6,monthly,6,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,5993.59,IT Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_007,7,monthly,7,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,5993.59,IT Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_008,8,monthly,8,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,5993.59,IT Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_009,9,monthly,9,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,5993.59,IT Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_010,10,monthly,10,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,5993.59,IT Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_011,11,monthly,11,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,5993.59,IT Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_012,12,monthly,12,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,5993.63,IT Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_001,1,monthly,1,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,7790.30,KM Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_002,2,monthly,2,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,7790.30,KM Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_003,3,monthly,3,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,7790.30,KM Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_004,4,monthly,4,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,7790.30,KM Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_005,5,monthly,5,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,7790.30,KM Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_006,6,monthly,6,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,7790.30,KM Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_007,7,monthly,7,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,7790.30,KM Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_008,8,monthly,8,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,7790.30,KM Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_009,9,monthly,9,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,7790.30,KM Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_010,10,monthly,10,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,7790.30,KM Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_011,11,monthly,11,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,7790.30,KM Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_012,12,monthly,12,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,7790.31,KM Lead,2026-07-16T22:15:50Z
+year_004,year_004_period_001,1,monthly,1,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,70364.00,Corporate Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_002,2,monthly,2,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,70364.00,Corporate Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_003,3,monthly,3,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,70364.00,Corporate Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_004,4,monthly,4,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,70364.00,Corporate Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_005,5,monthly,5,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,70364.00,Corporate Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_006,6,monthly,6,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,70364.00,Corporate Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_007,7,monthly,7,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,70364.00,Corporate Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_008,8,monthly,8,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,70364.00,Corporate Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_009,9,monthly,9,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,70364.00,Corporate Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_010,10,monthly,10,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,70364.00,Corporate Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_011,11,monthly,11,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,70364.00,Corporate Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_012,12,monthly,12,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,70364.00,Corporate Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_001,1,monthly,1,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,119554.29,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_002,2,monthly,2,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,119554.29,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_003,3,monthly,3,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,119554.29,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_004,4,monthly,4,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,119554.29,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_005,5,monthly,5,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,119554.29,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_006,6,monthly,6,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,119554.29,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_007,7,monthly,7,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,119554.29,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_008,8,monthly,8,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,119554.29,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_009,9,monthly,9,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,119554.29,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_010,10,monthly,10,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,119554.29,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_011,11,monthly,11,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,119554.29,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_012,12,monthly,12,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,119554.29,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_001,1,monthly,1,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,12041.46,Privacy Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_002,2,monthly,2,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,12041.46,Privacy Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_003,3,monthly,3,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,12041.46,Privacy Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_004,4,monthly,4,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,12041.46,Privacy Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_005,5,monthly,5,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,12041.46,Privacy Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_006,6,monthly,6,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,12041.46,Privacy Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_007,7,monthly,7,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,12041.46,Privacy Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_008,8,monthly,8,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,12041.46,Privacy Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_009,9,monthly,9,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,12041.46,Privacy Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_010,10,monthly,10,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,12041.46,Privacy Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_011,11,monthly,11,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,12041.46,Privacy Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_012,12,monthly,12,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,12041.44,Privacy Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_001,1,monthly,1,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,Salary Expense,25130.00,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_002,2,monthly,2,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,Salary Expense,25130.00,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_003,3,monthly,3,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,Salary Expense,25130.00,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_004,4,monthly,4,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,Salary Expense,25130.00,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_005,5,monthly,5,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,Salary Expense,25130.00,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_006,6,monthly,6,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,Salary Expense,25130.00,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_007,7,monthly,7,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,Salary Expense,25130.00,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_008,8,monthly,8,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,Salary Expense,25130.00,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_009,9,monthly,9,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,Salary Expense,25130.00,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_010,10,monthly,10,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,Salary Expense,25130.00,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_011,11,monthly,11,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,Salary Expense,25130.00,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_012,12,monthly,12,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,Salary Expense,25130.00,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_001,1,monthly,1,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Software Subscriptions,1800.00,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_002,2,monthly,2,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Software Subscriptions,1800.00,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_003,3,monthly,3,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Software Subscriptions,1800.00,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_004,4,monthly,4,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Software Subscriptions,1800.00,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_005,5,monthly,5,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Software Subscriptions,1800.00,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_006,6,monthly,6,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Software Subscriptions,1800.00,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_007,7,monthly,7,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Software Subscriptions,1800.00,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_008,8,monthly,8,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Software Subscriptions,1800.00,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_009,9,monthly,9,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Software Subscriptions,1800.00,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_010,10,monthly,10,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Software Subscriptions,1800.00,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_011,11,monthly,11,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Software Subscriptions,1800.00,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_012,12,monthly,12,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Software Subscriptions,1800.00,Managing Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_001,1,monthly,1,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,10050.12,Risk Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_002,2,monthly,2,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,10050.12,Risk Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_003,3,monthly,3,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,10050.12,Risk Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_004,4,monthly,4,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,10050.12,Risk Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_005,5,monthly,5,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,10050.12,Risk Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_006,6,monthly,6,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,10050.12,Risk Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_007,7,monthly,7,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,10050.12,Risk Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_008,8,monthly,8,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,10050.12,Risk Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_009,9,monthly,9,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,10050.12,Risk Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_010,10,monthly,10,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,10050.12,Risk Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_011,11,monthly,11,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,10050.12,Risk Partner,2026-07-16T22:15:50Z
+year_004,year_004_period_012,12,monthly,12,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,10050.14,Risk Partner,2026-07-16T22:15:50Z

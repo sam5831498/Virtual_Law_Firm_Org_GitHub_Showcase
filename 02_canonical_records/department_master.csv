@@ -1,0 +1,11 @@
+department_id,department_name,department_type,parent_department_id,budget_owner,active_flag
+DEPT-LEGAL,Legal Practice,operating,,Managing Partner,true
+DEPT-FIN,Finance,support,,Controller,true
+DEPT-IT,IT,support,,IT Lead,true
+DEPT-HR,HR,support,,HR Lead,true
+DEPT-MKT,Marketing / Business Development,growth,,BD Lead,true
+DEPT-FAC,Facilities,support,,Office Manager,true
+DEPT-ADMIN,Office Administration,support,,Firm Administrator,true
+DEPT-RISK,Risk / Compliance,control,,Risk Partner,true
+DEPT-KM,Knowledge Management,support,,KM Lead,true
+DEPT-MGMT,Firm Management,management,,Managing Partner,true

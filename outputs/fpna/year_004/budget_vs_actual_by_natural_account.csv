@@ -1,0 +1,12 @@
+fiscal_year,period,department_id,cost_center_id,office_id,practice_line_id,natural_account,budget,actual,forecast,variance_amount,variance_percent,severity,variance_driver,recommended_action
+year_004,year_to_date,all,all,all,all,Benefits Expense,0.00,17505.00,0.00,17505.00,0.0000,medium,actuals_to_date_vs_full_year_budget,Review owner explanation and mitigation plan.
+year_004,year_to_date,all,all,all,all,Employer Payroll Tax Expense,0.00,7439.63,0.00,7439.63,0.0000,low,actuals_to_date_vs_full_year_budget,Monitor within normal cadence.
+year_004,year_to_date,all,all,all,all,Headcount,9.00,0.00,9.00,-9.00,-1.0000,medium,actuals_to_date_vs_full_year_budget,Review owner explanation and mitigation plan.
+year_004,year_to_date,all,all,all,all,Insurance Expense,120601.46,9418.72,119970.06,-111182.74,-0.9219,medium,actuals_to_date_vs_full_year_budget,Review owner explanation and mitigation plan.
+year_004,year_to_date,all,all,all,all,Legal Service Revenue,1434651.48,112965.50,1428062.69,-1321685.98,-0.9213,medium,actuals_to_date_vs_full_year_budget,Review owner explanation and mitigation plan.
+year_004,year_to_date,all,all,all,all,Office Services Expense,102505.04,3800.16,102263.11,-98704.88,-0.9629,medium,actuals_to_date_vs_full_year_budget,Review owner explanation and mitigation plan.
+year_004,year_to_date,all,all,all,all,Recruiting Expense,233400.00,0.00,233400.00,-233400.00,-1.0000,medium,actuals_to_date_vs_full_year_budget,Review owner explanation and mitigation plan.
+year_004,year_to_date,all,all,all,all,Research Database Expense,93483.61,7311.79,93005.10,-86171.82,-0.9218,medium,actuals_to_date_vs_full_year_budget,Review owner explanation and mitigation plan.
+year_004,year_to_date,all,all,all,all,Salary Expense,1466335.50,97250.00,1441390.87,-1369085.50,-0.9337,medium,actuals_to_date_vs_full_year_budget,Review owner explanation and mitigation plan.
+year_004,year_to_date,all,all,all,all,Software Expense,71923.12,5630.12,71559.65,-66293.00,-0.9217,medium,actuals_to_date_vs_full_year_budget,Review owner explanation and mitigation plan.
+year_004,year_to_date,all,all,all,all,Software Subscriptions,21600.00,0.00,21600.00,-21600.00,-1.0000,medium,actuals_to_date_vs_full_year_budget,Review owner explanation and mitigation plan.

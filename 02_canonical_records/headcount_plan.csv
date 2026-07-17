@@ -1,0 +1,2 @@
+plan_id,plan_date,department_id,cost_center_id,office_id,practice_line_id,role,planned_headcount,approved_headcount,annual_salary_budget,capacity_hours_added_monthly,created_at,fiscal_year,accounting_period,period_start_day,period_end_day
+HCPLAN-366-LEGAL,2027-01-05,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Legal delivery team,3,3,372000.00,360.0,2027-01-05T00:00:00Z,year_002,year_002_period_001,366,395

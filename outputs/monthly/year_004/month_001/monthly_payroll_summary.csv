@@ -1,0 +1,10 @@
+fiscal_year,month_number,employee_id,employee_name,role,department_id,cost_center_id,office_id,practice_line_id,salary_actual,benefits_actual,employer_tax_actual,total_payroll_actual,forecast_payroll,variance
+year_004,1,EMP-366-JR-ASSOC,Synthetic Junior Associate,Junior Associate,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,9583.33,1725.00,733.12,12041.45,12041.45,0.00
+year_004,1,EMP-366-PARALEGAL,Synthetic Paralegal,Paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,6000.00,1080.00,459.00,7539.00,7539.00,0.00
+year_004,1,EMP-366-SR-ASSOC,Synthetic Senior Associate,Senior Associate,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,15416.67,2775.00,1179.38,19371.05,19371.05,0.00
+year_004,1,EMP-BASE-ADMIN,Synthetic Legal Assistant / Office Admin,Legal Assistant / Office Admin,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,5166.67,930.00,395.25,6491.92,6491.92,0.00
+year_004,1,EMP-BASE-ASSOC,Synthetic Associate,Associate,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,10833.33,1950.00,828.75,13612.08,13612.08,0.00
+year_004,1,EMP-BASE-FINANCE,Synthetic Billing / Finance Specialist,Billing / Finance Specialist,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,6500.00,1170.00,497.25,8167.25,8167.25,0.00
+year_004,1,EMP-BASE-MP,Synthetic Managing Partner,Managing Partner,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,20000.00,3600.00,1530.00,25130.00,25130.00,0.00
+year_004,1,EMP-BASE-PARA,Synthetic Paralegal,Paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,6250.00,1125.00,478.13,7853.13,7853.13,0.00
+year_004,1,EMP-BASE-PARTNER,Synthetic Partner / Senior Attorney,Partner / Senior Attorney,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,17500.00,3150.00,1338.75,21988.75,21988.75,0.00

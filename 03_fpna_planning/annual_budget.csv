@@ -1,0 +1,42 @@
+fiscal_year,department_id,cost_center_id,office_id,practice_line_id,natural_account,budget_amount,budget_owner,budget_type,created_at
+year_002,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,PL-FIRM,Office Services Expense,18000.00,Office Manager,expense,2026-07-16T21:06:57Z
+year_002,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,61114.98,Office Manager,expense,2026-07-16T21:06:57Z
+year_002,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-CORP,Recruiting Expense,51400.00,HR Lead,expense,2026-07-16T21:06:57Z
+year_002,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-FIRM,Headcount,3.00,HR Lead,headcount,2026-07-16T21:06:57Z
+year_002,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-PRIVACY,Recruiting Expense,23000.00,HR Lead,expense,2026-07-16T21:06:57Z
+year_002,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,90926.35,IT Lead,expense,2026-07-16T21:06:57Z
+year_002,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,117795.51,KM Lead,expense,2026-07-16T21:06:57Z
+year_002,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,303260.00,Corporate Partner,expense,2026-07-16T21:06:57Z
+year_002,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,1833485.22,Managing Partner,revenue,2026-07-16T21:06:57Z
+year_002,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,135700.00,Privacy Partner,expense,2026-07-16T21:06:57Z
+year_002,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Depreciation Expense,4171.43,Managing Partner,expense,2026-07-16T21:06:57Z
+year_002,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Fixed Assets,16800.00,Managing Partner,capex,2026-07-16T21:06:57Z
+year_002,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Software Subscriptions,7200.00,Managing Partner,expense,2026-07-16T21:06:57Z
+year_002,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,152407.09,Risk Partner,expense,2026-07-16T21:06:57Z
+year_003,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Depreciation Expense,93.75,Office Manager,expense,2026-07-16T21:07:09Z
+year_003,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,48494.38,Office Manager,expense,2026-07-16T21:07:09Z
+year_003,DEPT-HR,HR-RECRUITING,BOS,unassigned,Recruiting Expense,31500.00,HR Lead,expense,2026-07-16T21:07:09Z
+year_003,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Depreciation Expense,271.25,IT Lead,expense,2026-07-16T21:07:09Z
+year_003,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,72150.48,IT Lead,expense,2026-07-16T21:07:09Z
+year_003,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,93807.29,KM Lead,expense,2026-07-16T21:07:09Z
+year_003,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,22487.50,Corporate Partner,expense,2026-07-16T21:07:09Z
+year_003,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,1438825.14,Managing Partner,revenue,2026-07-16T21:07:09Z
+year_003,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,10062.50,Privacy Partner,expense,2026-07-16T21:07:09Z
+year_003,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Fixed Assets,17640.00,Managing Partner,capex,2026-07-16T21:07:09Z
+year_003,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,120491.74,Risk Partner,expense,2026-07-16T21:07:09Z
+year_004,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,Salary Expense,77903.00,Firm Administrator,expense,2026-07-16T22:15:50Z
+year_004,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,PL-FIRM,Office Services Expense,54000.00,Office Manager,expense,2026-07-16T22:15:50Z
+year_004,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,unassigned,Office Services Expense,48505.04,Office Manager,expense,2026-07-16T22:15:50Z
+year_004,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,Salary Expense,98007.00,Controller,expense,2026-07-16T22:15:50Z
+year_004,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-CORP,Recruiting Expense,134400.00,HR Lead,expense,2026-07-16T22:15:50Z
+year_004,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-FIRM,Headcount,9.00,HR Lead,headcount,2026-07-16T22:15:50Z
+year_004,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-GENERAL,Recruiting Expense,76000.00,HR Lead,expense,2026-07-16T22:15:50Z
+year_004,DEPT-HR,HR-RECRUITING-BOS,BOS,PL-PRIVACY,Recruiting Expense,23000.00,HR Lead,expense,2026-07-16T22:15:50Z
+year_004,DEPT-IT,IT-APPLICATIONS,BOS,unassigned,Software Expense,71923.12,IT Lead,expense,2026-07-16T22:15:50Z
+year_004,DEPT-KM,KM-LEGAL-RESEARCH,BOS,unassigned,Research Database Expense,93483.61,KM Lead,expense,2026-07-16T22:15:50Z
+year_004,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,Salary Expense,844368.00,Corporate Partner,expense,2026-07-16T22:15:50Z
+year_004,DEPT-LEGAL,LEGAL-GENERAL,BOS,PL-GENERAL,Legal Service Revenue,1434651.48,Managing Partner,revenue,2026-07-16T22:15:50Z
+year_004,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,Salary Expense,144497.50,Privacy Partner,expense,2026-07-16T22:15:50Z
+year_004,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,Salary Expense,301560.00,Managing Partner,expense,2026-07-16T22:15:50Z
+year_004,DEPT-OPS,OPS-ADMIN-BOS,BOS,PL-FIRM,Software Subscriptions,21600.00,Managing Partner,expense,2026-07-16T22:15:50Z
+year_004,DEPT-RISK,RISK-CONFLICTS,BOS,unassigned,Insurance Expense,120601.46,Risk Partner,expense,2026-07-16T22:15:50Z

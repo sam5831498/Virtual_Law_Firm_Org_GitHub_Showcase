@@ -1,0 +1,12 @@
+entry_id,date,role,matter_id,description,hours,rate,billable,amount
+TE-1125-001,2029-02-02,Attorney,MT-1125-001,Scoped privacy strategy and drafted client action plan,1.2,450.00,true,540.00
+TE-1125-002,2029-02-02,Paralegal,MT-1125-001,"Opened matter file, prepared request list, and organized records",0.8,145.00,true,116.00
+TE-1125-003,2029-02-02,Attorney,MT-1125-002,Scoped entity formation strategy and drafted client action plan,1.5,325.00,true,487.50
+TE-1125-004,2029-02-02,Paralegal,MT-1125-002,"Opened matter file, prepared request list, and organized records",1.0,145.00,true,145.00
+TE-1125-005,2029-02-02,Attorney,MT-1125-003,Scoped licensing strategy and drafted client action plan,2.0,400.00,true,800.00
+TE-1125-006,2029-02-02,Paralegal,MT-1125-003,"Opened matter file, prepared request list, and organized records",1.0,145.00,true,145.00
+TE-1125-007,2029-02-02,Attorney,MT-1125-004,Scoped contracts strategy and drafted client action plan,2.0,375.00,true,750.00
+TE-1125-008,2029-02-02,Paralegal,MT-1125-004,"Opened matter file, prepared request list, and organized records",1.0,145.00,true,145.00
+TE-1125-009,2029-02-02,Attorney,MT-1125-005,Scoped employment strategy and drafted client action plan,1.8,425.00,true,765.00
+TE-1125-010,2029-02-02,Paralegal,MT-1125-005,"Opened matter file, prepared request list, and organized records",1.0,145.00,true,145.00
+TE-1125-011,2029-02-02,Managing Partner,ADMIN,"Reviewed intake mix, staffing, and daily risk posture",0.7,0.00,false,0.00

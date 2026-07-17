@@ -1,0 +1,9 @@
+vendor_id,vendor_name,vendor_category,default_account,default_department_id,default_cost_center_id,recurring_flag,payment_terms,active_flag
+VEND-MICROSOFT,Microsoft,software,Software Expense,DEPT-IT,IT-APPLICATIONS,true,Net 30,true
+VEND-LEGAL-RESEARCH,Westlaw / Lexis style research database vendor,legal_research,Research Database Expense,DEPT-KM,KM-LEGAL-RESEARCH,true,Net 30,true
+VEND-PAYROLL,Payroll provider,payroll,Salary Expense,DEPT-FIN,FIN-CONTROLLER,true,Net 15,true
+VEND-LANDLORD,Office landlord,facilities,Rent Expense,DEPT-FAC,FAC-BOSTON-OFFICE,true,Net 30,true
+VEND-INSURANCE,Insurance provider,insurance,Insurance Expense,DEPT-RISK,RISK-CONFLICTS,true,Net 30,true
+VEND-RECRUITING,Recruiting agency,recruiting,Recruiting Expense,DEPT-HR,HR-RECRUITING,false,Net 30,true
+VEND-PROF-SERVICES,Professional services vendor,professional_services,Professional Services Expense,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,false,Net 30,true
+VEND-OFFICE-SERVICES,Office services vendor,facilities,Office Services Expense,DEPT-FAC,FAC-BOSTON-OFFICE,true,Net 30,true

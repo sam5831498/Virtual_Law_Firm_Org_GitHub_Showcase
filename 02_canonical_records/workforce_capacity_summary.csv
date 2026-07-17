@@ -1,0 +1,10 @@
+fiscal_year,month_number,employee_id,role,billable_flag,standard_monthly_capacity_hours,standard_monthly_billable_hours,actual_billable_hours,utilization,billing_rate,implied_revenue_capacity,actual_revenue_supported,capacity_variance,created_at
+year_004,1,EMP-366-SR-ASSOC,Senior Associate,true,160.0,130.0,56.65,0.4358,250.00,32500.00,17909.16,-14590.84,2026-07-16T22:17:50Z
+year_004,1,EMP-366-JR-ASSOC,Junior Associate,true,160.0,130.0,56.65,0.4358,250.00,32500.00,17909.16,-14590.84,2026-07-16T22:17:50Z
+year_004,1,EMP-366-PARALEGAL,Paralegal,true,160.0,120.0,52.29,0.4357,125.00,15000.00,16531.54,1531.54,2026-07-16T22:17:50Z
+year_004,1,EMP-BASE-MP,Managing Partner,true,160.0,80.0,34.86,0.4357,450.00,36000.00,11021.02,-24978.98,2026-07-16T22:17:50Z
+year_004,1,EMP-BASE-PARTNER,Partner / Senior Attorney,true,160.0,110.0,47.93,0.4357,375.00,41250.00,15153.91,-26096.09,2026-07-16T22:17:50Z
+year_004,1,EMP-BASE-ASSOC,Associate,true,160.0,130.0,56.65,0.4358,250.00,32500.00,17909.16,-14590.84,2026-07-16T22:17:50Z
+year_004,1,EMP-BASE-PARA,Paralegal,true,160.0,120.0,52.29,0.4357,125.00,15000.00,16531.54,1531.54,2026-07-16T22:17:50Z
+year_004,1,EMP-BASE-ADMIN,Legal Assistant / Office Admin,false,160.0,0.0,0.00,0.0000,0.00,0.00,0.00,0.00,2026-07-16T22:17:50Z
+year_004,1,EMP-BASE-FINANCE,Billing / Finance Specialist,false,160.0,0.0,0.00,0.0000,0.00,0.00,0.00,0.00,2026-07-16T22:17:50Z

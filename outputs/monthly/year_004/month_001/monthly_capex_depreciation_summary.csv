@@ -1,0 +1,3 @@
+fiscal_year,month_number,asset_id,asset_class,forecast_capex,monthly_depreciation,accumulated_depreciation,net_book_value,department_id,cost_center_id,office_id
+year_004,1,FA-366-LAPTOPS,laptops/computers,0.00,258.33,258.33,9041.67,DEPT-OPS,OPS-ADMIN-BOS,BOS
+year_004,1,FA-366-FURNITURE,office furniture,0.00,89.29,89.29,7410.71,DEPT-OPS,OPS-ADMIN-BOS,BOS

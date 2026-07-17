@@ -1,0 +1,3 @@
+fiscal_year,start_day,end_day,locked_status,revenue,expenses,net_income,ending_cash,ending_AR,retainer_liability,accepted_matters,rejected_matters,headcount,fixed_assets,depreciation_expense,budget_revenue,budget_expenses,forecast_revenue,forecast_expenses,forecast_net_income,validation_status
+year_002,366,730,true,1332245.50,380341.80,951903.70,1318124.98,838023.75,190689.50,1748,1892,3,2,347.62,1456405.92,877173.33,1332245.50,858959.46,473286.04,passed
+year_003,731,1095,true,979233.50,234963.05,744270.45,2010458.45,1249189.25,284391.50,1291,1399,3,0,0.00,4328.10,66589.00,980565.23,382999.03,597566.20,passed

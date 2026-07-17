@@ -1,0 +1,8 @@
+metric,threshold_type,threshold_amount,threshold_percent,severity,required_action
+department_expense_variance,amount_or_percent,10000.00,0.10,medium,Review owner explanation and mitigation plan.
+cost_center_expense_variance,amount_or_percent,5000.00,0.10,medium,Review cost center owner explanation.
+revenue_variance,amount_or_percent,25000.00,0.10,high,"Review pricing, intake, and capacity assumptions."
+cash_collection_variance,percent,0.00,0.10,high,Escalate collections and revise cash forecast.
+ar_revenue_ratio,percent,0.00,0.25,high,Review collection actions and credit policy.
+utilization,percent,0.00,0.92,medium,"Review capacity, pricing, and staffing."
+net_margin_variance,percentage_points,0.00,0.05,medium,Review forecast margin bridge.

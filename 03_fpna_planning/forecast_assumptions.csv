@@ -1,0 +1,43 @@
+assumption_id,fiscal_year,assumption_area,driver_name,driver_value,unit,source,confidence,notes,created_at
+ASM-002-001,year_002,demand,inquiries_per_day,10.0000,inquiries/day,world_state,medium,Historical simulated inquiry run rate.,2026-07-16T21:06:57Z
+ASM-002-002,year_002,demand,acceptance_rate,0.4799,ratio,world_state,medium,Cumulative acceptance rate.,2026-07-16T21:06:57Z
+ASM-002-003,year_002,revenue,average_revenue_per_matter,763.6768,USD/matter,world_state,medium,Cumulative recognized revenue divided by accepted matters.,2026-07-16T21:06:57Z
+ASM-002-004,year_002,cash,cash_collection_rate,0.7605,ratio,year_001_actuals,medium,Year 1 collection conversion.,2026-07-16T21:06:57Z
+ASM-002-005,year_002,cash,AR_collection_days,45,days,policy_default,medium,Planning assumption for open AR conversion.,2026-07-16T21:06:57Z
+ASM-002-006,year_002,capacity,utilization,0.9430,ratio,year_001_actuals,medium,Year 1 average utilization.,2026-07-16T21:06:57Z
+ASM-002-007,year_002,capacity,headcount,3,employees,personnel_master,high,Active Year 2 personnel rows.,2026-07-16T21:06:57Z
+ASM-002-008,year_002,payroll,salary_by_role,from_personnel_master,USD,personnel_master,high,Uses annual salary on personnel rows.,2026-07-16T21:06:57Z
+ASM-002-009,year_002,payroll,benefits_rate,0.1800,ratio,planning_default,medium,Benefits burden applied to annual salary.,2026-07-16T21:06:57Z
+ASM-002-010,year_002,payroll,recruiting_fee_rate,0.2000,ratio,planning_default,medium,Recruiting fee assumption for new hires.,2026-07-16T21:06:57Z
+ASM-002-011,year_002,capex,capex_per_new_employee,5600,USD,day_366_expansion,medium,"Laptop, monitor, and furniture planning default.",2026-07-16T21:06:57Z
+ASM-002-012,year_002,depreciation,depreciation_by_asset_class,policy_schedule,USD/month,fixed_assets,high,Uses fixed asset policy lives.,2026-07-16T21:06:57Z
+ASM-002-013,year_002,software,software_cost_per_employee,2400,USD/year,planning_default,medium,Legal research and software seats.,2026-07-16T21:06:57Z
+ASM-002-014,year_002,office,office_cost_per_employee,6000,USD/year,planning_default,medium,Facilities and office services cost.,2026-07-16T21:06:57Z
+ASM-003-001,year_003,demand,inquiries_per_day,10.0000,inquiries/day,world_state,medium,Historical simulated inquiry run rate.,2026-07-16T21:07:10Z
+ASM-003-002,year_003,demand,acceptance_rate,0.4799,ratio,world_state,medium,Cumulative acceptance rate.,2026-07-16T21:07:10Z
+ASM-003-003,year_003,revenue,average_revenue_per_matter,763.6768,USD/matter,world_state,medium,Cumulative recognized revenue divided by accepted matters.,2026-07-16T21:07:10Z
+ASM-003-004,year_003,cash,cash_collection_rate,0.7576,ratio,year_001_actuals,medium,Year 1 collection conversion.,2026-07-16T21:07:10Z
+ASM-003-005,year_003,cash,AR_collection_days,45,days,policy_default,medium,Planning assumption for open AR conversion.,2026-07-16T21:07:10Z
+ASM-003-006,year_003,capacity,utilization,0.9428,ratio,year_001_actuals,medium,Year 1 average utilization.,2026-07-16T21:07:10Z
+ASM-003-007,year_003,capacity,headcount,3,employees,personnel_master,high,Active Year 2 personnel rows.,2026-07-16T21:07:10Z
+ASM-003-008,year_003,payroll,salary_by_role,from_personnel_master,USD,personnel_master,high,Uses annual salary on personnel rows.,2026-07-16T21:07:10Z
+ASM-003-009,year_003,payroll,benefits_rate,0.1800,ratio,planning_default,medium,Benefits burden applied to annual salary.,2026-07-16T21:07:10Z
+ASM-003-010,year_003,payroll,recruiting_fee_rate,0.2000,ratio,planning_default,medium,Recruiting fee assumption for new hires.,2026-07-16T21:07:10Z
+ASM-003-011,year_003,capex,capex_per_new_employee,5600,USD,day_366_expansion,medium,"Laptop, monitor, and furniture planning default.",2026-07-16T21:07:10Z
+ASM-003-012,year_003,depreciation,depreciation_by_asset_class,policy_schedule,USD/month,fixed_assets,high,Uses fixed asset policy lives.,2026-07-16T21:07:10Z
+ASM-003-013,year_003,software,software_cost_per_employee,2400,USD/year,planning_default,medium,Legal research and software seats.,2026-07-16T21:07:10Z
+ASM-003-014,year_003,office,office_cost_per_employee,6000,USD/year,planning_default,medium,Facilities and office services cost.,2026-07-16T21:07:10Z
+ASM-004-001,year_004,demand,inquiries_per_day,10.0000,inquiries/day,world_state,medium,Historical simulated inquiry run rate.,2026-07-16T22:15:50Z
+ASM-004-002,year_004,demand,acceptance_rate,0.4799,ratio,world_state,medium,Cumulative acceptance rate.,2026-07-16T22:15:50Z
+ASM-004-003,year_004,revenue,average_revenue_per_matter,763.6768,USD/matter,world_state,medium,Cumulative recognized revenue divided by accepted matters.,2026-07-16T22:15:50Z
+ASM-004-004,year_004,cash,cash_collection_rate,0.7610,ratio,year_001_actuals,medium,Year 1 collection conversion.,2026-07-16T22:15:50Z
+ASM-004-005,year_004,cash,AR_collection_days,45,days,policy_default,medium,Planning assumption for open AR conversion.,2026-07-16T22:15:50Z
+ASM-004-006,year_004,capacity,utilization,0.9424,ratio,year_001_actuals,medium,Year 1 average utilization.,2026-07-16T22:15:50Z
+ASM-004-007,year_004,capacity,headcount,9,employees,personnel_master,high,Active Year 2 personnel rows.,2026-07-16T22:15:50Z
+ASM-004-008,year_004,payroll,salary_by_role,from_personnel_master,USD,personnel_master,high,Uses annual salary on personnel rows.,2026-07-16T22:15:50Z
+ASM-004-009,year_004,payroll,benefits_rate,0.1800,ratio,planning_default,medium,Benefits burden applied to annual salary.,2026-07-16T22:15:50Z
+ASM-004-010,year_004,payroll,recruiting_fee_rate,0.2000,ratio,planning_default,medium,Recruiting fee assumption for new hires.,2026-07-16T22:15:50Z
+ASM-004-011,year_004,capex,capex_per_new_employee,5600,USD,day_366_expansion,medium,"Laptop, monitor, and furniture planning default.",2026-07-16T22:15:50Z
+ASM-004-012,year_004,depreciation,depreciation_by_asset_class,policy_schedule,USD/month,fixed_assets,high,Uses fixed asset policy lives.,2026-07-16T22:15:50Z
+ASM-004-013,year_004,software,software_cost_per_employee,2400,USD/year,planning_default,medium,Legal research and software seats.,2026-07-16T22:15:50Z
+ASM-004-014,year_004,office,office_cost_per_employee,6000,USD/year,planning_default,medium,Facilities and office services cost.,2026-07-16T22:15:50Z

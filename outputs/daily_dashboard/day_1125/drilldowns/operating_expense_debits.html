@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Operating Expense - Debit Activity</title>
+  <style>
+    :root { --bg:#f6f5f2; --surface:#fff; --ink:#171717; --muted:#6f6f68; --line:#e7e4de; --accent:#305c54; --negative:#9f2f2f; --shadow:0 18px 45px rgba(26,24,20,.07); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font-family:Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; letter-spacing:0; }
+    main { max-width:1280px; margin:0 auto; padding:34px 28px 64px; }
+    a { color:var(--accent); text-decoration:none; }
+    .hero, .panel { background:var(--surface); border:1px solid var(--line); border-radius:8px; box-shadow:var(--shadow); }
+    .hero { padding:24px; margin-bottom:18px; }
+    h1 { margin:0; font-size:30px; font-weight:650; }
+    .subhead, .explain { color:var(--muted); font-size:14px; line-height:1.55; }
+    .summary { display:flex; gap:12px; flex-wrap:wrap; margin-top:16px; }
+    .pill { padding:8px 11px; border-radius:999px; background:#e8f0ed; color:var(--accent); font-size:13px; font-weight:650; }
+    .panel { padding:20px; }
+    .card-stack { display:grid; gap:14px; margin-bottom:18px; }
+    .transaction-card { background:var(--surface); border:1px solid var(--line); border-radius:8px; padding:18px; box-shadow:var(--shadow); }
+    .transaction-card header { display:flex; justify-content:space-between; gap:16px; align-items:flex-start; border-bottom:1px solid var(--line); padding-bottom:12px; margin-bottom:14px; }
+    .transaction-card h2 { margin:0 0 8px; font-size:18px; font-weight:650; }
+    .transaction-card header p { display:flex; gap:10px; flex-wrap:wrap; margin:0; color:var(--muted); font-size:13px; }
+    .tag { display:inline-flex; align-items:center; min-height:26px; padding:5px 10px; border-radius:999px; background:#e8f0ed; color:var(--accent); font-size:12px; font-weight:650; white-space:nowrap; }
+    .movement-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; }
+    .movement-grid section { border:1px solid var(--line); border-radius:8px; padding:14px; background:#fbfaf7; }
+    .movement-grid h3 { margin:0 0 10px; font-size:13px; color:var(--muted); font-weight:650; }
+    .movement-grid ul { margin:0; padding-left:18px; }
+    .movement-grid li { margin:4px 0; }
+    .entry-line { margin:0; font-size:18px; font-weight:650; }
+    .selected-line { color:var(--accent); }
+    .balance-note { margin:10px 0 0; color:var(--muted); font-size:12px; }
+    .impact-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+    .impact-grid div { display:flex; justify-content:space-between; gap:8px; font-size:13px; }
+    .impact-grid span { color:var(--muted); }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:8px; }
+    .data-table { width:100%; min-width:1120px; border-collapse:collapse; background:#fff; }
+    .data-table th { text-align:left; padding:11px 12px; border-bottom:1px solid var(--line); background:#faf9f6; font-size:12px; }
+    .data-table td { padding:11px 12px; border-bottom:1px solid var(--line); font-size:13px; vertical-align:top; }
+    .data-table tr:hover { background:#fbfaf7; }
+    .right { text-align:right; font-variant-numeric:tabular-nums; }
+    .num { font-variant-numeric:tabular-nums; }
+    .num.negative { color:var(--negative); }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <p><a href="../accounting_control_panel.html">Back to accounting control panel</a></p>
+      <h1>Operating Expense - Debit Activity</h1>
+      <p class="subhead">Day 1125 | year_004 | Month 1</p>
+      <p class="explain">For expense accounts, debit increases expense and credit decreases expense.</p>
+      <div class="summary">
+        <span class="pill">account type: expense</span>
+        <span class="pill">rows: 4</span>
+        <span class="pill">summary total: $872.71</span>
+        <span class="pill">Debit (+ Expense)</span>
+        <span class="pill">Credit (- Expense)</span>
+      </div>
+    </section>
+    <section class="panel">
+      <div class="card-stack"><article class='transaction-card'><header><div><h2>Software subscriptions</h2><p><span><strong>Journal group:</strong> JG-1125-010</span><span><strong>Source document:</strong> SD-1125-EXP-010</span><span><strong>Vendor:</strong> VEND-MICROSOFT</span></p></div><span class='tag'>expense_incurred</span></header><div class='movement-grid'><section><h3>Selected drawer movement</h3><p class='entry-line selected-line'>Dr Operating Expense $188.73</p></section><section><h3>Counterpart / other side of the entry</h3><ul><li>Cr Cash $188.73</li></ul></section><section><h3>Full double-entry journal</h3><ul><li>Dr Operating Expense $188.73</li><li>Cr Cash $188.73</li></ul><p class='balance-note'>Debits $188.73 | Credits $188.73 | Balanced true</p></section><section><h3>Statement impact</h3><div class='impact-grid'><div><span>Revenue impact</span><strong><span class='num'>$0.00</span></strong></div><div><span>Expense impact</span><strong><span class='num'>$188.73</span></strong></div><div><span>Net income impact</span><strong><span class='num negative'>$-188.73</span></strong></div><div><span>Cash impact</span><strong><span class='num negative'>$-188.73</span></strong></div><div><span>AR impact</span><strong><span class='num'>$0.00</span></strong></div><div><span>Liability impact</span><strong><span class='num'>$0.00</span></strong></div></div></section></div></article><article class='transaction-card'><header><div><h2>Research database</h2><p><span><strong>Journal group:</strong> JG-1125-011</span><span><strong>Source document:</strong> SD-1125-EXP-011</span><span><strong>Vendor:</strong> VEND-LEGAL-RESEARCH</span></p></div><span class='tag'>expense_incurred</span></header><div class='movement-grid'><section><h3>Selected drawer movement</h3><p class='entry-line selected-line'>Dr Operating Expense $233.58</p></section><section><h3>Counterpart / other side of the entry</h3><ul><li>Cr Cash $233.58</li></ul></section><section><h3>Full double-entry journal</h3><ul><li>Dr Operating Expense $233.58</li><li>Cr Cash $233.58</li></ul><p class='balance-note'>Debits $233.58 | Credits $233.58 | Balanced true</p></section><section><h3>Statement impact</h3><div class='impact-grid'><div><span>Revenue impact</span><strong><span class='num'>$0.00</span></strong></div><div><span>Expense impact</span><strong><span class='num'>$233.58</span></strong></div><div><span>Net income impact</span><strong><span class='num negative'>$-233.58</span></strong></div><div><span>Cash impact</span><strong><span class='num negative'>$-233.58</span></strong></div><div><span>AR impact</span><strong><span class='num'>$0.00</span></strong></div><div><span>Liability impact</span><strong><span class='num'>$0.00</span></strong></div></div></section></div></article><article class='transaction-card'><header><div><h2>Professional insurance accrual</h2><p><span><strong>Journal group:</strong> JG-1125-012</span><span><strong>Source document:</strong> SD-1125-EXP-012</span><span><strong>Vendor:</strong> VEND-INSURANCE</span></p></div><span class='tag'>expense_incurred</span></header><div class='movement-grid'><section><h3>Selected drawer movement</h3><p class='entry-line selected-line'>Dr Operating Expense $328.19</p></section><section><h3>Counterpart / other side of the entry</h3><ul><li>Cr Cash $328.19</li></ul></section><section><h3>Full double-entry journal</h3><ul><li>Dr Operating Expense $328.19</li><li>Cr Cash $328.19</li></ul><p class='balance-note'>Debits $328.19 | Credits $328.19 | Balanced true</p></section><section><h3>Statement impact</h3><div class='impact-grid'><div><span>Revenue impact</span><strong><span class='num'>$0.00</span></strong></div><div><span>Expense impact</span><strong><span class='num'>$328.19</span></strong></div><div><span>Net income impact</span><strong><span class='num negative'>$-328.19</span></strong></div><div><span>Cash impact</span><strong><span class='num negative'>$-328.19</span></strong></div><div><span>AR impact</span><strong><span class='num'>$0.00</span></strong></div><div><span>Liability impact</span><strong><span class='num'>$0.00</span></strong></div></div></section></div></article><article class='transaction-card'><header><div><h2>Office services</h2><p><span><strong>Journal group:</strong> JG-1125-013</span><span><strong>Source document:</strong> SD-1125-EXP-013</span><span><strong>Vendor:</strong> VEND-OFFICE-SERVICES</span></p></div><span class='tag'>expense_incurred</span></header><div class='movement-grid'><section><h3>Selected drawer movement</h3><p class='entry-line selected-line'>Dr Operating Expense $122.21</p></section><section><h3>Counterpart / other side of the entry</h3><ul><li>Cr Cash $122.21</li></ul></section><section><h3>Full double-entry journal</h3><ul><li>Dr Operating Expense $122.21</li><li>Cr Cash $122.21</li></ul><p class='balance-note'>Debits $122.21 | Credits $122.21 | Balanced true</p></section><section><h3>Statement impact</h3><div class='impact-grid'><div><span>Revenue impact</span><strong><span class='num'>$0.00</span></strong></div><div><span>Expense impact</span><strong><span class='num'>$122.21</span></strong></div><div><span>Net income impact</span><strong><span class='num negative'>$-122.21</span></strong></div><div><span>Cash impact</span><strong><span class='num negative'>$-122.21</span></strong></div><div><span>AR impact</span><strong><span class='num'>$0.00</span></strong></div><div><span>Liability impact</span><strong><span class='num'>$0.00</span></strong></div></div></section></div></article></div>
+      <div class="table-wrap"><table class='data-table'><thead><tr><th>Journal Group</th><th>Line</th><th>Day</th><th>Description</th><th>Selected Account</th><th>Selected Side</th><th>Selected Debit</th><th>Selected Credit</th><th>Selected Net</th><th>Effect</th><th>Counterpart Lines</th><th>Full Journal Entry</th><th>Full JE Debits</th><th>Full JE Credits</th><th>Balanced</th><th>Source Document</th><th>Source Event</th><th>Event Type</th><th>Invoice</th><th>Client</th><th>Matter</th><th>Department</th><th>Cost Center</th><th>Statement</th><th>Statement Line</th></tr></thead><tbody><tr><td>JG-1125-010</td><td>JE-1125-010-01</td><td>1125</td><td>Software subscriptions</td><td>Operating Expense</td><td>debit</td><td class='right'><span class='num'>$188.73</span></td><td class='right'><span class='num'>$0.00</span></td><td class='right'><span class='num'>$188.73</span></td><td>increase</td><td>Cr Cash $188.73</td><td>Dr Operating Expense $188.73 | Cr Cash $188.73</td><td class='right'><span class='num'>$188.73</span></td><td class='right'><span class='num'>$188.73</span></td><td>true</td><td>SD-1125-EXP-010</td><td>BE-1125-EXP-010</td><td>expense_incurred</td><td></td><td></td><td>ADMIN</td><td>DEPT-IT</td><td>IT-APPLICATIONS</td><td>income_statement</td><td>Operating Expense</td></tr><tr><td>JG-1125-011</td><td>JE-1125-011-01</td><td>1125</td><td>Research database</td><td>Operating Expense</td><td>debit</td><td class='right'><span class='num'>$233.58</span></td><td class='right'><span class='num'>$0.00</span></td><td class='right'><span class='num'>$233.58</span></td><td>increase</td><td>Cr Cash $233.58</td><td>Dr Operating Expense $233.58 | Cr Cash $233.58</td><td class='right'><span class='num'>$233.58</span></td><td class='right'><span class='num'>$233.58</span></td><td>true</td><td>SD-1125-EXP-011</td><td>BE-1125-EXP-011</td><td>expense_incurred</td><td></td><td></td><td>ADMIN</td><td>DEPT-KM</td><td>KM-LEGAL-RESEARCH</td><td>income_statement</td><td>Operating Expense</td></tr><tr><td>JG-1125-012</td><td>JE-1125-012-01</td><td>1125</td><td>Professional insurance accrual</td><td>Operating Expense</td><td>debit</td><td class='right'><span class='num'>$328.19</span></td><td class='right'><span class='num'>$0.00</span></td><td class='right'><span class='num'>$328.19</span></td><td>increase</td><td>Cr Cash $328.19</td><td>Dr Operating Expense $328.19 | Cr Cash $328.19</td><td class='right'><span class='num'>$328.19</span></td><td class='right'><span class='num'>$328.19</span></td><td>true</td><td>SD-1125-EXP-012</td><td>BE-1125-EXP-012</td><td>expense_incurred</td><td></td><td></td><td>ADMIN</td><td>DEPT-RISK</td><td>RISK-CONFLICTS</td><td>income_statement</td><td>Operating Expense</td></tr><tr><td>JG-1125-013</td><td>JE-1125-013-01</td><td>1125</td><td>Office services</td><td>Operating Expense</td><td>debit</td><td class='right'><span class='num'>$122.21</span></td><td class='right'><span class='num'>$0.00</span></td><td class='right'><span class='num'>$122.21</span></td><td>increase</td><td>Cr Cash $122.21</td><td>Dr Operating Expense $122.21 | Cr Cash $122.21</td><td class='right'><span class='num'>$122.21</span></td><td class='right'><span class='num'>$122.21</span></td><td>true</td><td>SD-1125-EXP-013</td><td>BE-1125-EXP-013</td><td>expense_incurred</td><td></td><td></td><td>ADMIN</td><td>DEPT-FAC</td><td>FAC-BOSTON-OFFICE</td><td>income_statement</td><td>Operating Expense</td></tr></tbody></table></div>
+    </section>
+  </main>
+</body>
+</html>

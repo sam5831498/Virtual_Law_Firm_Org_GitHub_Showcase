@@ -1,0 +1,17 @@
+{
+  "current_day": 1125,
+  "cash": 1948225.83,
+  "accounts_receivable": 1285000.25,
+  "retainer_liability": 290231.0,
+  "revenue_recognized": 4126087.0,
+  "expenses_recorded": 1166639.54,
+  "net_income": 2959447.46,
+  "total_client_inquiries": 11250,
+  "accepted_matters": 5399,
+  "rejected_matters": 5851,
+  "active_matters": 5399,
+  "closed_matters": 0,
+  "last_run_path": "outputs\\mock_run\\day_1125",
+  "audit_status": "passed",
+  "open_questions_for_sam": []
+}

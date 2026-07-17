@@ -1,0 +1,676 @@
+invoice_id,invoice_date,client_id,client_name,matter_id,ar_balance,age_days,aging_bucket,recommended_action
+INV-001-002,2026-01-05,CL-001-002,Northstar Robotics Inc.,MT-001-002,468.50,365,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-001-003,2026-01-05,CL-001-003,Maple & Finch Cafe,MT-001-003,987.00,365,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-001-005,2026-01-05,CL-001-005,Oak Harbor Design,MT-001-005,365.00,365,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-002-002,2026-01-06,CL-002-002,Maple & Finch Cafe,MT-002-002,381.00,364,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-002-003,2026-01-06,CL-002-003,Juniper Wellness Co.,MT-002-003,687.00,364,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-002-005,2026-01-06,CL-002-005,Riverbend Logistics,MT-002-005,418.50,364,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-003-002,2026-01-07,CL-003-002,Juniper Wellness Co.,MT-003-002,312.50,363,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-003-003,2026-01-07,CL-003-003,Oak Harbor Design,MT-003-003,613.00,363,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-004-002,2026-01-08,CL-004-002,Oak Harbor Design,MT-004-002,423.50,362,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-004-003,2026-01-08,CL-004-003,Riverbend Logistics,MT-004-003,566.00,362,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-005-002,2026-01-09,CL-005-002,Oak Harbor Design,MT-005-002,409.00,361,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-005-003,2026-01-09,CL-005-003,Riverbend Logistics,MT-005-003,762.00,361,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-005-005,2026-01-09,CL-005-005,Summit Ridge Coaching,MT-005-005,365.00,361,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-006-002,2026-01-10,CL-006-002,Riverbend Logistics,MT-006-002,433.00,360,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-006-003,2026-01-10,CL-006-003,Verdant Market LLC,MT-006-003,656.00,360,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-006-005,2026-01-10,CL-006-005,Blue Lantern Books,MT-006-005,443.50,360,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-007-002,2026-01-11,CL-007-002,Verdant Market LLC,MT-007-002,395.50,359,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-007-003,2026-01-11,CL-007-003,Summit Ridge Coaching,MT-007-003,701.00,359,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-007-005,2026-01-11,CL-007-005,Forgepoint Fabrication,MT-007-005,433.50,359,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-008-002,2026-01-12,CL-008-002,Summit Ridge Coaching,MT-008-002,301.75,358,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-008-003,2026-01-12,CL-008-003,Blue Lantern Books,MT-008-003,596.00,358,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-009-002,2026-01-13,CL-009-002,Summit Ridge Coaching,MT-009-002,397.50,357,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-009-003,2026-01-13,CL-009-003,Blue Lantern Books,MT-009-003,596.00,357,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-010-002,2026-01-14,CL-010-002,Blue Lantern Books,MT-010-002,372.50,356,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-010-003,2026-01-14,CL-010-003,Forgepoint Fabrication,MT-010-003,925.00,356,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-011-002,2026-01-15,CL-011-002,Forgepoint Fabrication,MT-011-002,394.50,355,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-011-003,2026-01-15,CL-011-003,Clearwater Labs,MT-011-003,537.00,355,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-012-002,2026-01-16,CL-012-002,Clearwater Labs,MT-012-002,297.50,354,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-012-003,2026-01-16,CL-012-003,Brightline Studio LLC,MT-012-003,685.00,354,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-013-002,2026-01-17,CL-013-002,Brightline Studio LLC,MT-013-002,395.50,353,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-013-003,2026-01-17,CL-013-003,Northstar Robotics Inc.,MT-013-003,672.00,353,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-014-002,2026-01-18,CL-014-002,Northstar Robotics Inc.,MT-014-002,350.50,352,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-014-003,2026-01-18,CL-014-003,Maple & Finch Cafe,MT-014-003,596.00,352,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-015-002,2026-01-19,CL-015-002,Northstar Robotics Inc.,MT-015-002,383.00,351,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-015-003,2026-01-19,CL-015-003,Maple & Finch Cafe,MT-015-003,916.00,351,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-016-002,2026-01-20,CL-016-002,Maple & Finch Cafe,MT-016-002,298.00,350,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-016-003,2026-01-20,CL-016-003,Juniper Wellness Co.,MT-016-003,866.00,350,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-017-002,2026-01-21,CL-017-002,Juniper Wellness Co.,MT-017-002,324.75,349,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-017-003,2026-01-21,CL-017-003,Oak Harbor Design,MT-017-003,626.00,349,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-018-002,2026-01-22,CL-018-002,Oak Harbor Design,MT-018-002,376.75,348,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-018-003,2026-01-22,CL-018-003,Riverbend Logistics,MT-018-003,955.00,348,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-019-002,2026-01-23,CL-019-002,Oak Harbor Design,MT-019-002,497.50,347,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-019-003,2026-01-23,CL-019-003,Riverbend Logistics,MT-019-003,1045.00,347,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-020-002,2026-01-24,CL-020-002,Riverbend Logistics,MT-020-002,313.50,346,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-020-003,2026-01-24,CL-020-003,Pixel Grove Games,MT-020-003,632.50,346,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-021-002,2026-01-25,CL-021-002,Pixel Grove Games,MT-021-002,238.50,345,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-021-003,2026-01-25,CL-021-003,Verdant Market LLC,MT-021-003,807.00,345,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-022-002,2026-01-26,CL-022-002,Verdant Market LLC,MT-022-002,358.00,344,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-022-003,2026-01-26,CL-022-003,Blue Lantern Books,MT-022-003,537.00,344,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-023-002,2026-01-27,CL-023-002,Blue Lantern Books,MT-023-002,324.75,343,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-023-003,2026-01-27,CL-023-003,Forgepoint Fabrication,MT-023-003,597.00,343,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-024-002,2026-01-28,CL-024-002,Forgepoint Fabrication,MT-024-002,391.25,342,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-024-003,2026-01-28,CL-024-003,Clearwater Labs,MT-024-003,987.00,342,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-025-002,2026-01-29,CL-025-002,Forgepoint Fabrication,MT-025-002,362.25,341,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-025-003,2026-01-29,CL-025-003,Clearwater Labs,MT-025-003,685.00,341,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-026-002,2026-01-30,CL-026-002,Clearwater Labs,MT-026-002,410.00,340,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-026-003,2026-01-30,CL-026-003,Brightline Studio LLC,MT-026-003,567.00,340,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-027-002,2026-01-31,CL-027-002,Brightline Studio LLC,MT-027-002,372.50,339,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-027-003,2026-01-31,CL-027-003,Northstar Robotics Inc.,MT-027-003,925.00,339,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-028-002,2026-02-01,CL-028-002,Northstar Robotics Inc.,MT-028-002,365.00,338,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-028-003,2026-02-01,CL-028-003,Maple & Finch Cafe,MT-028-003,678.50,338,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-029-002,2026-02-02,CL-029-002,Northstar Robotics Inc.,MT-029-002,350.50,337,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-029-003,2026-02-02,CL-029-003,Maple & Finch Cafe,MT-029-003,762.00,337,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-030-002,2026-02-03,CL-030-002,Maple & Finch Cafe,MT-030-002,353.75,336,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-030-003,2026-02-03,CL-030-003,CivicPath Analytics,MT-030-003,724.50,336,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-031-002,2026-02-04,CL-031-002,CivicPath Analytics,MT-031-002,497.50,335,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-031-003,2026-02-04,CL-031-003,Juniper Wellness Co.,MT-031-003,1045.00,335,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-032-002,2026-02-05,CL-032-002,Juniper Wellness Co.,MT-032-002,395.50,334,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-032-003,2026-02-05,CL-032-003,Riverbend Logistics,MT-032-003,687.00,334,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-033-002,2026-02-06,CL-033-002,Riverbend Logistics,MT-033-002,458.00,333,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-033-003,2026-02-06,CL-033-003,Pixel Grove Games,MT-033-003,789.00,333,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-034-002,2026-02-07,CL-034-002,Pixel Grove Games,MT-034-002,292.00,332,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-034-003,2026-02-07,CL-034-003,Verdant Market LLC,MT-034-003,791.00,332,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-035-002,2026-02-08,CL-035-002,Pixel Grove Games,MT-035-002,462.50,331,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-035-003,2026-02-08,CL-035-003,Verdant Market LLC,MT-035-003,837.00,331,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-036-002,2026-02-09,CL-036-002,Verdant Market LLC,MT-036-002,447.50,330,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-036-003,2026-02-09,CL-036-003,Blue Lantern Books,MT-036-003,926.00,330,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-037-002,2026-02-10,CL-037-002,Blue Lantern Books,MT-037-002,448.50,329,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-037-003,2026-02-10,CL-037-003,Forgepoint Fabrication,MT-037-003,477.00,329,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-038-002,2026-02-11,CL-038-002,Forgepoint Fabrication,MT-038-002,383.00,328,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-038-003,2026-02-11,CL-038-003,Clearwater Labs,MT-038-003,807.00,328,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-039-002,2026-02-12,CL-039-002,Forgepoint Fabrication,MT-039-002,316.25,327,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-039-003,2026-02-12,CL-039-003,Clearwater Labs,MT-039-003,807.00,327,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-040-002,2026-02-13,CL-040-002,Clearwater Labs,MT-040-002,432.50,326,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-040-003,2026-02-13,CL-040-003,Hearthside Events,MT-040-003,789.00,326,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-041-002,2026-02-14,CL-041-002,Hearthside Events,MT-041-002,277.50,325,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-041-003,2026-02-14,CL-041-003,Brightline Studio LLC,MT-041-003,678.50,325,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-042-002,2026-02-15,CL-042-002,Brightline Studio LLC,MT-042-002,324.75,324,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-042-003,2026-02-15,CL-042-003,Maple & Finch Cafe,MT-042-003,987.00,324,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-043-002,2026-02-16,CL-043-002,Maple & Finch Cafe,MT-043-002,410.00,323,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-043-003,2026-02-16,CL-043-003,CivicPath Analytics,MT-043-003,603.50,323,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-044-002,2026-02-17,CL-044-002,CivicPath Analytics,MT-044-002,253.00,322,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-044-003,2026-02-17,CL-044-003,Juniper Wellness Co.,MT-044-003,625.00,322,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-045-002,2026-02-18,CL-045-002,CivicPath Analytics,MT-045-002,383.00,321,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-045-003,2026-02-18,CL-045-003,Juniper Wellness Co.,MT-045-003,716.00,321,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-046-002,2026-02-19,CL-046-002,Juniper Wellness Co.,MT-046-002,472.50,320,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-046-003,2026-02-19,CL-046-003,Riverbend Logistics,MT-046-003,791.00,320,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-047-002,2026-02-20,CL-047-002,Riverbend Logistics,MT-047-002,324.75,319,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-047-003,2026-02-20,CL-047-003,Pixel Grove Games,MT-047-003,753.50,319,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-048-002,2026-02-21,CL-048-002,Pixel Grove Games,MT-048-002,468.50,318,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-048-003,2026-02-21,CL-048-003,Verdant Market LLC,MT-048-003,820.00,318,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-049-002,2026-02-22,CL-049-002,Pixel Grove Games,MT-049-002,483.00,317,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-049-003,2026-02-22,CL-049-003,Verdant Market LLC,MT-049-003,656.00,317,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-050-002,2026-02-23,CL-050-002,Verdant Market LLC,MT-050-002,381.00,316,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-050-003,2026-02-23,CL-050-003,Summit Ridge Coaching,MT-050-003,766.00,316,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-051-002,2026-02-24,CL-051-002,Summit Ridge Coaching,MT-051-002,267.50,315,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-051-003,2026-02-24,CL-051-003,Blue Lantern Books,MT-051-003,945.00,315,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-052-002,2026-02-25,CL-052-002,Blue Lantern Books,MT-052-002,458.00,314,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-052-003,2026-02-25,CL-052-003,Clearwater Labs,MT-052-003,678.50,314,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-053-002,2026-02-26,CL-053-002,Clearwater Labs,MT-053-002,395.50,313,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-053-003,2026-02-26,CL-053-003,Hearthside Events,MT-053-003,782.50,313,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-054-002,2026-02-27,CL-054-002,Hearthside Events,MT-054-002,313.00,312,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-054-003,2026-02-27,CL-054-003,Brightline Studio LLC,MT-054-003,685.00,312,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-055-002,2026-02-28,CL-055-002,Hearthside Events,MT-055-002,497.50,311,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-055-003,2026-02-28,CL-055-003,Brightline Studio LLC,MT-055-003,627.00,311,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-056-002,2026-03-01,CL-056-002,Brightline Studio LLC,MT-056-002,508.00,310,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-056-003,2026-03-01,CL-056-003,Maple & Finch Cafe,MT-056-003,865.00,310,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-057-002,2026-03-02,CL-057-002,Maple & Finch Cafe,MT-057-002,443.50,309,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-057-003,2026-03-02,CL-057-003,CivicPath Analytics,MT-057-003,925.00,309,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-058-002,2026-03-03,CL-058-002,CivicPath Analytics,MT-058-002,292.00,308,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-058-003,2026-03-03,CL-058-003,Juniper Wellness Co.,MT-058-003,895.00,308,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-059-002,2026-03-04,CL-059-002,CivicPath Analytics,MT-059-002,292.00,307,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-059-003,2026-03-04,CL-059-003,Juniper Wellness Co.,MT-059-003,791.00,307,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-060-002,2026-03-05,CL-060-002,Juniper Wellness Co.,MT-060-002,410.00,306,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-060-003,2026-03-05,CL-060-003,Oak Harbor Design,MT-060-003,910.00,306,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-061-002,2026-03-06,CL-061-002,Oak Harbor Design,MT-061-002,497.50,305,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-061-003,2026-03-06,CL-061-003,Riverbend Logistics,MT-061-003,627.00,305,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-062-002,2026-03-07,CL-062-002,Riverbend Logistics,MT-062-002,522.50,304,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-062-003,2026-03-07,CL-062-003,Verdant Market LLC,MT-062-003,625.00,304,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-063-002,2026-03-08,CL-063-002,Verdant Market LLC,MT-063-002,343.50,303,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-063-003,2026-03-08,CL-063-003,Summit Ridge Coaching,MT-063-003,789.00,303,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-064-002,2026-03-09,CL-064-002,Summit Ridge Coaching,MT-064-002,462.50,302,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-064-003,2026-03-09,CL-064-003,Blue Lantern Books,MT-064-003,595.00,302,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-065-002,2026-03-10,CL-065-002,Summit Ridge Coaching,MT-065-002,292.00,301,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-065-003,2026-03-10,CL-065-003,Blue Lantern Books,MT-065-003,895.00,301,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-066-002,2026-03-11,CL-066-002,Blue Lantern Books,MT-066-002,268.50,300,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-066-003,2026-03-11,CL-066-003,Clearwater Labs,MT-066-003,926.00,300,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-067-002,2026-03-12,CL-067-002,Clearwater Labs,MT-067-002,493.50,299,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-067-003,2026-03-12,CL-067-003,Hearthside Events,MT-067-003,766.00,299,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-068-002,2026-03-13,CL-068-002,Hearthside Events,MT-068-002,397.50,298,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-068-003,2026-03-13,CL-068-003,Brightline Studio LLC,MT-068-003,745.00,298,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-069-002,2026-03-14,CL-069-002,Hearthside Events,MT-069-002,350.50,297,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-069-003,2026-03-14,CL-069-003,Brightline Studio LLC,MT-069-003,625.00,297,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-070-002,2026-03-15,CL-070-002,Brightline Studio LLC,MT-070-002,432.50,296,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-070-003,2026-03-15,CL-070-003,Northstar Robotics Inc.,MT-070-003,847.00,296,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-071-002,2026-03-16,CL-071-002,Northstar Robotics Inc.,MT-071-002,350.50,295,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-071-003,2026-03-16,CL-071-003,Maple & Finch Cafe,MT-071-003,820.00,295,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-072-002,2026-03-17,CL-072-002,Maple & Finch Cafe,MT-072-002,353.75,294,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-072-003,2026-03-17,CL-072-003,Juniper Wellness Co.,MT-072-003,897.00,294,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-073-002,2026-03-18,CL-073-002,Juniper Wellness Co.,MT-073-002,477.50,293,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-073-003,2026-03-18,CL-073-003,Oak Harbor Design,MT-073-003,795.00,293,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-074-002,2026-03-19,CL-074-002,Oak Harbor Design,MT-074-002,287.25,292,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-074-003,2026-03-19,CL-074-003,Riverbend Logistics,MT-074-003,596.00,292,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-075-002,2026-03-20,CL-075-002,Oak Harbor Design,MT-075-002,238.50,291,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-075-003,2026-03-20,CL-075-003,Riverbend Logistics,MT-075-003,567.00,291,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-076-002,2026-03-21,CL-076-002,Riverbend Logistics,MT-076-002,298.00,290,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-076-003,2026-03-21,CL-076-003,Verdant Market LLC,MT-076-003,566.00,290,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-077-002,2026-03-22,CL-077-002,Verdant Market LLC,MT-077-002,395.50,289,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-077-003,2026-03-22,CL-077-003,Summit Ridge Coaching,MT-077-003,910.00,289,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-078-002,2026-03-23,CL-078-002,Summit Ridge Coaching,MT-078-002,298.50,288,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-078-003,2026-03-23,CL-078-003,Blue Lantern Books,MT-078-003,897.00,288,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-079-002,2026-03-24,CL-079-002,Summit Ridge Coaching,MT-079-002,391.25,287,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-079-003,2026-03-24,CL-079-003,Blue Lantern Books,MT-079-003,955.00,287,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-080-002,2026-03-25,CL-080-002,Blue Lantern Books,MT-080-002,410.00,286,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-080-003,2026-03-25,CL-080-003,Forgepoint Fabrication,MT-080-003,737.00,286,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-081-002,2026-03-26,CL-081-002,Forgepoint Fabrication,MT-081-002,336.00,285,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-081-003,2026-03-26,CL-081-003,Clearwater Labs,MT-081-003,687.00,285,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-082-002,2026-03-27,CL-082-002,Clearwater Labs,MT-082-002,458.00,284,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-082-003,2026-03-27,CL-082-003,Brightline Studio LLC,MT-082-003,678.50,284,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-083-002,2026-03-28,CL-083-002,Brightline Studio LLC,MT-083-002,395.50,283,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-083-003,2026-03-28,CL-083-003,Northstar Robotics Inc.,MT-083-003,753.50,283,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-084-002,2026-03-29,CL-084-002,Northstar Robotics Inc.,MT-084-002,376.75,282,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-084-003,2026-03-29,CL-084-003,Maple & Finch Cafe,MT-084-003,820.00,282,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-085-002,2026-03-30,CL-085-002,Northstar Robotics Inc.,MT-085-002,497.50,281,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-085-003,2026-03-30,CL-085-003,Maple & Finch Cafe,MT-085-003,897.00,281,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-086-002,2026-03-31,CL-086-002,Maple & Finch Cafe,MT-086-002,522.50,280,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-086-003,2026-03-31,CL-086-003,Juniper Wellness Co.,MT-086-003,687.00,280,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-087-002,2026-04-01,CL-087-002,Juniper Wellness Co.,MT-087-002,432.50,279,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-087-003,2026-04-01,CL-087-003,Oak Harbor Design,MT-087-003,584.00,279,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-088-002,2026-04-02,CL-088-002,Oak Harbor Design,MT-088-002,433.50,278,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-088-003,2026-04-02,CL-088-003,Riverbend Logistics,MT-088-003,820.00,278,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-089-002,2026-04-03,CL-089-002,Oak Harbor Design,MT-089-002,292.00,277,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-089-003,2026-04-03,CL-089-003,Riverbend Logistics,MT-089-003,837.00,277,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-090-002,2026-04-04,CL-090-002,Riverbend Logistics,MT-090-002,410.00,276,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-090-003,2026-04-04,CL-090-003,Pixel Grove Games,MT-090-003,782.50,276,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-091-002,2026-04-05,CL-091-002,Pixel Grove Games,MT-091-002,391.25,275,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-091-003,2026-04-05,CL-091-003,Verdant Market LLC,MT-091-003,987.00,275,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-092-002,2026-04-06,CL-092-002,Verdant Market LLC,MT-092-002,522.50,274,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-092-003,2026-04-06,CL-092-003,Blue Lantern Books,MT-092-003,887.00,274,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-093-002,2026-04-07,CL-093-002,Blue Lantern Books,MT-093-002,403.50,273,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-093-003,2026-04-07,CL-093-003,Forgepoint Fabrication,MT-093-003,672.00,273,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-094-002,2026-04-08,CL-094-002,Forgepoint Fabrication,MT-094-002,365.00,272,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-094-003,2026-04-08,CL-094-003,Clearwater Labs,MT-094-003,595.00,272,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-095-002,2026-04-09,CL-095-002,Forgepoint Fabrication,MT-095-002,277.50,271,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-095-003,2026-04-09,CL-095-003,Clearwater Labs,MT-095-003,762.00,271,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-096-002,2026-04-10,CL-096-002,Clearwater Labs,MT-096-002,395.50,270,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-096-003,2026-04-10,CL-096-003,Brightline Studio LLC,MT-096-003,955.00,270,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-097-002,2026-04-11,CL-097-002,Brightline Studio LLC,MT-097-002,342.50,269,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-097-003,2026-04-11,CL-097-003,Northstar Robotics Inc.,MT-097-003,603.50,269,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-098-002,2026-04-12,CL-098-002,Northstar Robotics Inc.,MT-098-002,365.00,268,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-098-003,2026-04-12,CL-098-003,Maple & Finch Cafe,MT-098-003,807.00,268,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-099-002,2026-04-13,CL-099-002,Northstar Robotics Inc.,MT-099-002,253.00,267,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-099-003,2026-04-13,CL-099-003,Maple & Finch Cafe,MT-099-003,625.00,267,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-100-002,2026-04-14,CL-100-002,Maple & Finch Cafe,MT-100-002,432.50,266,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-100-003,2026-04-14,CL-100-003,CivicPath Analytics,MT-100-003,555.00,266,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-101-002,2026-04-15,CL-101-002,CivicPath Analytics,MT-101-002,277.50,265,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-101-003,2026-04-15,CL-101-003,Juniper Wellness Co.,MT-101-003,537.00,265,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-102-002,2026-04-16,CL-102-002,Juniper Wellness Co.,MT-102-002,418.50,264,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-102-003,2026-04-16,CL-102-003,Riverbend Logistics,MT-102-003,1045.00,264,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-103-002,2026-04-17,CL-103-002,Riverbend Logistics,MT-103-002,410.00,263,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-103-003,2026-04-17,CL-103-003,Pixel Grove Games,MT-103-003,737.00,263,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-104-002,2026-04-18,CL-104-002,Pixel Grove Games,MT-104-002,336.00,262,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-104-003,2026-04-18,CL-104-003,Verdant Market LLC,MT-104-003,716.00,262,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-105-002,2026-04-19,CL-105-002,Pixel Grove Games,MT-105-002,336.00,261,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-105-003,2026-04-19,CL-105-003,Verdant Market LLC,MT-105-003,916.00,261,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-106-002,2026-04-20,CL-106-002,Verdant Market LLC,MT-106-002,403.50,260,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-106-003,2026-04-20,CL-106-003,Blue Lantern Books,MT-106-003,566.00,260,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-107-002,2026-04-21,CL-107-002,Blue Lantern Books,MT-107-002,447.50,259,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-107-003,2026-04-21,CL-107-003,Forgepoint Fabrication,MT-107-003,881.00,259,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-108-002,2026-04-22,CL-108-002,Forgepoint Fabrication,MT-108-002,426.00,258,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-108-003,2026-04-22,CL-108-003,Clearwater Labs,MT-108-003,926.00,258,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-109-002,2026-04-23,CL-109-002,Forgepoint Fabrication,MT-109-002,327.50,257,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-109-003,2026-04-23,CL-109-003,Clearwater Labs,MT-109-003,685.00,257,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-110-002,2026-04-24,CL-110-002,Clearwater Labs,MT-110-002,328.00,256,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-110-003,2026-04-24,CL-110-003,Hearthside Events,MT-110-003,730.00,256,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-111-002,2026-04-25,CL-111-002,Hearthside Events,MT-111-002,336.00,255,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-111-003,2026-04-25,CL-111-003,Brightline Studio LLC,MT-111-003,945.00,255,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-112-002,2026-04-26,CL-112-002,Brightline Studio LLC,MT-112-002,298.00,254,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-112-003,2026-04-26,CL-112-003,Maple & Finch Cafe,MT-112-003,566.00,254,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-113-002,2026-04-27,CL-113-002,Maple & Finch Cafe,MT-113-002,447.50,253,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-113-003,2026-04-27,CL-113-003,CivicPath Analytics,MT-113-003,753.50,253,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-114-002,2026-04-28,CL-114-002,CivicPath Analytics,MT-114-002,298.50,252,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-114-003,2026-04-28,CL-114-003,Juniper Wellness Co.,MT-114-003,926.00,252,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-115-002,2026-04-29,CL-115-002,CivicPath Analytics,MT-115-002,313.00,251,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-115-003,2026-04-29,CL-115-003,Juniper Wellness Co.,MT-115-003,627.00,251,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-116-002,2026-04-30,CL-116-002,Juniper Wellness Co.,MT-116-002,395.50,250,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-116-003,2026-04-30,CL-116-003,Riverbend Logistics,MT-116-003,916.00,250,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-117-002,2026-05-01,CL-117-002,Riverbend Logistics,MT-117-002,458.00,249,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-117-003,2026-05-01,CL-117-003,Pixel Grove Games,MT-117-003,847.00,249,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-118-002,2026-05-02,CL-118-002,Pixel Grove Games,MT-118-002,433.50,248,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-118-003,2026-05-02,CL-118-003,Verdant Market LLC,MT-118-003,837.00,248,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-119-002,2026-05-03,CL-119-002,Pixel Grove Games,MT-119-002,306.50,247,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-119-003,2026-05-03,CL-119-003,Verdant Market LLC,MT-119-003,649.50,247,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-120-002,2026-05-04,CL-120-002,Verdant Market LLC,MT-120-002,283.00,246,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-120-003,2026-05-04,CL-120-003,Summit Ridge Coaching,MT-120-003,910.00,246,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-121-002,2026-05-05,CL-121-002,Summit Ridge Coaching,MT-121-002,376.75,245,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-121-003,2026-05-05,CL-121-003,Blue Lantern Books,MT-121-003,820.00,245,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-122-002,2026-05-06,CL-122-002,Blue Lantern Books,MT-122-002,493.50,244,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-122-003,2026-05-06,CL-122-003,Clearwater Labs,MT-122-003,716.00,244,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-123-002,2026-05-07,CL-123-002,Clearwater Labs,MT-123-002,418.00,243,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-123-003,2026-05-07,CL-123-003,Hearthside Events,MT-123-003,584.00,243,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-124-002,2026-05-08,CL-124-002,Hearthside Events,MT-124-002,306.50,242,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-124-003,2026-05-08,CL-124-003,Brightline Studio LLC,MT-124-003,678.50,242,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-125-002,2026-05-09,CL-125-002,Hearthside Events,MT-125-002,306.50,241,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-125-003,2026-05-09,CL-125-003,Brightline Studio LLC,MT-125-003,537.00,241,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-126-002,2026-05-10,CL-126-002,Brightline Studio LLC,MT-126-002,418.50,240,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-126-003,2026-05-10,CL-126-003,Maple & Finch Cafe,MT-126-003,762.00,240,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-127-002,2026-05-11,CL-127-002,Maple & Finch Cafe,MT-127-002,522.50,239,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-127-003,2026-05-11,CL-127-003,CivicPath Analytics,MT-127-003,766.00,239,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-128-002,2026-05-12,CL-128-002,CivicPath Analytics,MT-128-002,316.25,238,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-128-003,2026-05-12,CL-128-003,Juniper Wellness Co.,MT-128-003,887.00,238,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-129-002,2026-05-13,CL-129-002,CivicPath Analytics,MT-129-002,238.50,237,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-129-003,2026-05-13,CL-129-003,Juniper Wellness Co.,MT-129-003,745.00,237,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-130-002,2026-05-14,CL-130-002,Juniper Wellness Co.,MT-130-002,418.00,236,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-130-003,2026-05-14,CL-130-003,Oak Harbor Design,MT-130-003,555.00,236,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-131-002,2026-05-15,CL-131-002,Oak Harbor Design,MT-131-002,350.50,235,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-131-003,2026-05-15,CL-131-003,Riverbend Logistics,MT-131-003,649.50,235,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-132-002,2026-05-16,CL-132-002,Riverbend Logistics,MT-132-002,297.50,234,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-132-003,2026-05-16,CL-132-003,Verdant Market LLC,MT-132-003,1045.00,234,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-133-002,2026-05-17,CL-133-002,Verdant Market LLC,MT-133-002,410.00,233,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-133-003,2026-05-17,CL-133-003,Summit Ridge Coaching,MT-133-003,535.00,233,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-134-002,2026-05-18,CL-134-002,Summit Ridge Coaching,MT-134-002,383.00,232,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-134-003,2026-05-18,CL-134-003,Blue Lantern Books,MT-134-003,625.00,232,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-135-002,2026-05-19,CL-135-002,Summit Ridge Coaching,MT-135-002,397.50,231,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-135-003,2026-05-19,CL-135-003,Blue Lantern Books,MT-135-003,807.00,231,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-136-002,2026-05-20,CL-136-002,Blue Lantern Books,MT-136-002,458.00,230,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-136-003,2026-05-20,CL-136-003,Clearwater Labs,MT-136-003,837.00,230,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-137-002,2026-05-21,CL-137-002,Clearwater Labs,MT-137-002,353.75,229,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-137-003,2026-05-21,CL-137-003,Hearthside Events,MT-137-003,626.00,229,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-138-002,2026-05-22,CL-138-002,Hearthside Events,MT-138-002,497.50,228,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-138-003,2026-05-22,CL-138-003,Brightline Studio LLC,MT-138-003,955.00,228,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-139-002,2026-05-23,CL-139-002,Hearthside Events,MT-139-002,391.25,227,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-139-003,2026-05-23,CL-139-003,Brightline Studio LLC,MT-139-003,762.00,227,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-140-002,2026-05-24,CL-140-002,Brightline Studio LLC,MT-140-002,410.00,226,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-140-003,2026-05-24,CL-140-003,Northstar Robotics Inc.,MT-140-003,701.00,226,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-141-002,2026-05-25,CL-141-002,Northstar Robotics Inc.,MT-141-002,336.00,225,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-141-003,2026-05-25,CL-141-003,Maple & Finch Cafe,MT-141-003,716.00,225,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-142-002,2026-05-26,CL-142-002,Maple & Finch Cafe,MT-142-002,443.50,224,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-142-003,2026-05-26,CL-142-003,Juniper Wellness Co.,MT-142-003,707.50,224,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-143-002,2026-05-27,CL-143-002,Juniper Wellness Co.,MT-143-002,268.50,223,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-143-003,2026-05-27,CL-143-003,Oak Harbor Design,MT-143-003,881.00,223,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-144-002,2026-05-28,CL-144-002,Oak Harbor Design,MT-144-002,327.50,222,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-144-003,2026-05-28,CL-144-003,Riverbend Logistics,MT-144-003,926.00,222,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-145-002,2026-05-29,CL-145-002,Oak Harbor Design,MT-145-002,468.50,221,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-145-003,2026-05-29,CL-145-003,Riverbend Logistics,MT-145-003,685.00,221,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-146-002,2026-05-30,CL-146-002,Riverbend Logistics,MT-146-002,410.00,220,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-146-003,2026-05-30,CL-146-003,Verdant Market LLC,MT-146-003,807.00,220,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-147-002,2026-05-31,CL-147-002,Verdant Market LLC,MT-147-002,283.50,219,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-147-003,2026-05-31,CL-147-003,Summit Ridge Coaching,MT-147-003,555.00,219,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-148-002,2026-06-01,CL-148-002,Summit Ridge Coaching,MT-148-002,448.00,218,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-148-003,2026-06-01,CL-148-003,Blue Lantern Books,MT-148-003,791.00,218,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-149-002,2026-06-02,CL-149-002,Summit Ridge Coaching,MT-149-002,448.00,217,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-149-003,2026-06-02,CL-149-003,Blue Lantern Books,MT-149-003,866.00,217,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-150-002,2026-06-03,CL-150-002,Blue Lantern Books,MT-150-002,433.00,216,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-150-003,2026-06-03,CL-150-003,Forgepoint Fabrication,MT-150-003,753.50,216,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-151-002,2026-06-04,CL-151-002,Forgepoint Fabrication,MT-151-002,468.50,215,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-151-003,2026-06-04,CL-151-003,Clearwater Labs,MT-151-003,791.00,215,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-152-002,2026-06-05,CL-152-002,Clearwater Labs,MT-152-002,395.50,214,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-152-003,2026-06-05,CL-152-003,Brightline Studio LLC,MT-152-003,745.00,214,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-153-002,2026-06-06,CL-153-002,Brightline Studio LLC,MT-153-002,403.50,213,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-153-003,2026-06-06,CL-153-003,Northstar Robotics Inc.,MT-153-003,730.00,213,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-154-002,2026-06-07,CL-154-002,Northstar Robotics Inc.,MT-154-002,277.50,212,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-154-003,2026-06-07,CL-154-003,Maple & Finch Cafe,MT-154-003,707.50,212,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-155-002,2026-06-08,CL-155-002,Northstar Robotics Inc.,MT-155-002,336.00,211,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-155-003,2026-06-08,CL-155-003,Maple & Finch Cafe,MT-155-003,837.00,211,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-156-002,2026-06-09,CL-156-002,Maple & Finch Cafe,MT-156-002,447.50,210,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-156-003,2026-06-09,CL-156-003,Juniper Wellness Co.,MT-156-003,820.00,210,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-157-002,2026-06-10,CL-157-002,Juniper Wellness Co.,MT-157-002,313.50,209,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-157-003,2026-06-10,CL-157-003,Oak Harbor Design,MT-157-003,477.00,209,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-158-002,2026-06-11,CL-158-002,Oak Harbor Design,MT-158-002,336.00,208,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-158-003,2026-06-11,CL-158-003,Riverbend Logistics,MT-158-003,887.00,208,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-159-002,2026-06-12,CL-159-002,Oak Harbor Design,MT-159-002,301.75,207,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-159-003,2026-06-12,CL-159-003,Riverbend Logistics,MT-159-003,865.00,207,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-160-002,2026-06-13,CL-160-002,Riverbend Logistics,MT-160-002,472.50,206,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-160-003,2026-06-13,CL-160-003,Pixel Grove Games,MT-160-003,555.00,206,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-161-002,2026-06-14,CL-161-002,Pixel Grove Games,MT-161-002,350.50,205,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-161-003,2026-06-14,CL-161-003,Verdant Market LLC,MT-161-003,837.00,205,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-162-002,2026-06-15,CL-162-002,Verdant Market LLC,MT-162-002,268.50,204,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-162-003,2026-06-15,CL-162-003,Blue Lantern Books,MT-162-003,820.00,204,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-163-002,2026-06-16,CL-163-002,Blue Lantern Books,MT-163-002,313.50,203,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-163-003,2026-06-16,CL-163-003,Forgepoint Fabrication,MT-163-003,737.00,203,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-164-002,2026-06-17,CL-164-002,Forgepoint Fabrication,MT-164-002,267.50,202,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-164-003,2026-06-17,CL-164-003,Clearwater Labs,MT-164-003,567.00,202,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-165-002,2026-06-18,CL-165-002,Forgepoint Fabrication,MT-165-002,383.00,201,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-165-003,2026-06-18,CL-165-003,Clearwater Labs,MT-165-003,887.00,201,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-166-002,2026-06-19,CL-166-002,Clearwater Labs,MT-166-002,343.50,200,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-166-003,2026-06-19,CL-166-003,Brightline Studio LLC,MT-166-003,595.00,200,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-167-002,2026-06-20,CL-167-002,Brightline Studio LLC,MT-167-002,433.00,199,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-167-003,2026-06-20,CL-167-003,Northstar Robotics Inc.,MT-167-003,724.50,199,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-168-002,2026-06-21,CL-168-002,Northstar Robotics Inc.,MT-168-002,426.00,198,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-168-003,2026-06-21,CL-168-003,Maple & Finch Cafe,MT-168-003,926.00,198,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-169-002,2026-06-22,CL-169-002,Northstar Robotics Inc.,MT-169-002,426.00,197,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-169-003,2026-06-22,CL-169-003,Maple & Finch Cafe,MT-169-003,897.00,197,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-170-002,2026-06-23,CL-170-002,Maple & Finch Cafe,MT-170-002,410.00,196,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-170-003,2026-06-23,CL-170-003,CivicPath Analytics,MT-170-003,766.00,196,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-171-002,2026-06-24,CL-171-002,CivicPath Analytics,MT-171-002,336.00,195,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-171-003,2026-06-24,CL-171-003,Juniper Wellness Co.,MT-171-003,865.00,195,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-172-002,2026-06-25,CL-172-002,Juniper Wellness Co.,MT-172-002,432.50,194,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-172-003,2026-06-25,CL-172-003,Riverbend Logistics,MT-172-003,649.50,194,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-173-002,2026-06-26,CL-173-002,Riverbend Logistics,MT-173-002,283.00,193,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-173-003,2026-06-26,CL-173-003,Pixel Grove Games,MT-173-003,852.00,193,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-174-002,2026-06-27,CL-174-002,Pixel Grove Games,MT-174-002,497.50,192,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-174-003,2026-06-27,CL-174-003,Verdant Market LLC,MT-174-003,820.00,192,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-175-002,2026-06-28,CL-175-002,Pixel Grove Games,MT-175-002,426.00,191,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-175-003,2026-06-28,CL-175-003,Verdant Market LLC,MT-175-003,656.00,191,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-176-002,2026-06-29,CL-176-002,Verdant Market LLC,MT-176-002,410.00,190,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-176-003,2026-06-29,CL-176-003,Blue Lantern Books,MT-176-003,716.00,190,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-177-002,2026-06-30,CL-177-002,Blue Lantern Books,MT-177-002,458.00,189,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-177-003,2026-06-30,CL-177-003,Forgepoint Fabrication,MT-177-003,584.00,189,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-178-002,2026-07-01,CL-178-002,Forgepoint Fabrication,MT-178-002,433.50,188,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-178-003,2026-07-01,CL-178-003,Clearwater Labs,MT-178-003,595.00,188,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-179-002,2026-07-02,CL-179-002,Forgepoint Fabrication,MT-179-002,462.50,187,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-179-003,2026-07-02,CL-179-003,Clearwater Labs,MT-179-003,595.00,187,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-180-002,2026-07-03,CL-180-002,Clearwater Labs,MT-180-002,447.50,186,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-180-003,2026-07-03,CL-180-003,Hearthside Events,MT-180-003,782.50,186,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-181-002,2026-07-04,CL-181-002,Hearthside Events,MT-181-002,298.50,185,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-181-003,2026-07-04,CL-181-003,Brightline Studio LLC,MT-181-003,1016.00,185,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-182-002,2026-07-05,CL-182-002,Brightline Studio LLC,MT-182-002,508.00,184,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-182-003,2026-07-05,CL-182-003,Maple & Finch Cafe,MT-182-003,865.00,184,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-183-002,2026-07-06,CL-183-002,Maple & Finch Cafe,MT-183-002,312.50,183,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-183-003,2026-07-06,CL-183-003,CivicPath Analytics,MT-183-003,867.00,183,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-184-002,2026-07-07,CL-184-002,CivicPath Analytics,MT-184-002,306.50,182,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-184-003,2026-07-07,CL-184-003,Juniper Wellness Co.,MT-184-003,537.00,182,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-185-002,2026-07-08,CL-185-002,CivicPath Analytics,MT-185-002,292.00,181,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-185-003,2026-07-08,CL-185-003,Juniper Wellness Co.,MT-185-003,566.00,181,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-186-002,2026-07-09,CL-186-002,Juniper Wellness Co.,MT-186-002,418.50,180,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-186-003,2026-07-09,CL-186-003,Riverbend Logistics,MT-186-003,1016.00,180,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-187-002,2026-07-10,CL-187-002,Riverbend Logistics,MT-187-002,493.50,179,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-187-003,2026-07-10,CL-187-003,Pixel Grove Games,MT-187-003,730.00,179,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-188-002,2026-07-11,CL-188-002,Pixel Grove Games,MT-188-002,301.75,178,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-188-003,2026-07-11,CL-188-003,Verdant Market LLC,MT-188-003,916.00,178,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-189-002,2026-07-12,CL-189-002,Pixel Grove Games,MT-189-002,316.25,177,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-189-003,2026-07-12,CL-189-003,Verdant Market LLC,MT-189-003,836.00,177,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-190-002,2026-07-13,CL-190-002,Verdant Market LLC,MT-190-002,443.50,176,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-190-003,2026-07-13,CL-190-003,Summit Ridge Coaching,MT-190-003,555.00,176,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-191-002,2026-07-14,CL-191-002,Summit Ridge Coaching,MT-191-002,409.00,175,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-191-003,2026-07-14,CL-191-003,Blue Lantern Books,MT-191-003,791.00,175,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-192-002,2026-07-15,CL-192-002,Blue Lantern Books,MT-192-002,297.50,174,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-192-003,2026-07-15,CL-192-003,Clearwater Labs,MT-192-003,627.00,174,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-193-002,2026-07-16,CL-193-002,Clearwater Labs,MT-193-002,508.00,173,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-193-003,2026-07-16,CL-193-003,Hearthside Events,MT-193-003,766.00,173,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-194-002,2026-07-17,CL-194-002,Hearthside Events,MT-194-002,238.50,172,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-194-003,2026-07-17,CL-194-003,Brightline Studio LLC,MT-194-003,865.00,172,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-195-002,2026-07-18,CL-195-002,Hearthside Events,MT-195-002,397.50,171,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-195-003,2026-07-18,CL-195-003,Brightline Studio LLC,MT-195-003,687.00,171,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-196-002,2026-07-19,CL-196-002,Brightline Studio LLC,MT-196-002,358.00,170,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-196-003,2026-07-19,CL-196-003,Maple & Finch Cafe,MT-196-003,791.00,170,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-197-002,2026-07-20,CL-197-002,Maple & Finch Cafe,MT-197-002,353.75,169,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-197-003,2026-07-20,CL-197-003,CivicPath Analytics,MT-197-003,626.00,169,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-198-002,2026-07-21,CL-198-002,CivicPath Analytics,MT-198-002,455.00,168,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-198-003,2026-07-21,CL-198-003,Juniper Wellness Co.,MT-198-003,627.00,168,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-199-002,2026-07-22,CL-199-002,CivicPath Analytics,MT-199-002,483.00,167,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-199-003,2026-07-22,CL-199-003,Juniper Wellness Co.,MT-199-003,926.00,167,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-200-002,2026-07-23,CL-200-002,Juniper Wellness Co.,MT-200-002,313.50,166,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-200-003,2026-07-23,CL-200-003,Oak Harbor Design,MT-200-003,632.50,166,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-201-002,2026-07-24,CL-201-002,Oak Harbor Design,MT-201-002,253.00,165,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-201-003,2026-07-24,CL-201-003,Riverbend Logistics,MT-201-003,887.00,165,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-202-002,2026-07-25,CL-202-002,Riverbend Logistics,MT-202-002,372.50,164,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-202-003,2026-07-25,CL-202-003,Verdant Market LLC,MT-202-003,537.00,164,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-203-002,2026-07-26,CL-203-002,Verdant Market LLC,MT-203-002,447.50,163,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-203-003,2026-07-26,CL-203-003,Summit Ridge Coaching,MT-203-003,995.00,163,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-204-002,2026-07-27,CL-204-002,Summit Ridge Coaching,MT-204-002,483.00,162,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-204-003,2026-07-27,CL-204-003,Blue Lantern Books,MT-204-003,897.00,162,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-205-002,2026-07-28,CL-205-002,Summit Ridge Coaching,MT-205-002,468.50,161,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-205-003,2026-07-28,CL-205-003,Blue Lantern Books,MT-205-003,820.00,161,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-206-002,2026-07-29,CL-206-002,Blue Lantern Books,MT-206-002,328.00,160,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-206-003,2026-07-29,CL-206-003,Clearwater Labs,MT-206-003,887.00,160,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-207-002,2026-07-30,CL-207-002,Clearwater Labs,MT-207-002,472.50,159,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-207-003,2026-07-30,CL-207-003,Hearthside Events,MT-207-003,730.00,159,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-208-002,2026-07-31,CL-208-002,Hearthside Events,MT-208-002,277.50,158,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-208-003,2026-07-31,CL-208-003,Brightline Studio LLC,MT-208-003,791.00,158,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-209-002,2026-08-01,CL-209-002,Hearthside Events,MT-209-002,462.50,157,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-209-003,2026-08-01,CL-209-003,Brightline Studio LLC,MT-209-003,707.50,157,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-210-002,2026-08-02,CL-210-002,Brightline Studio LLC,MT-210-002,410.00,156,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-210-003,2026-08-02,CL-210-003,Northstar Robotics Inc.,MT-210-003,655.00,156,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-211-002,2026-08-03,CL-211-002,Northstar Robotics Inc.,MT-211-002,298.50,155,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-211-003,2026-08-03,CL-211-003,Maple & Finch Cafe,MT-211-003,685.00,155,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-212-002,2026-08-04,CL-212-002,Maple & Finch Cafe,MT-212-002,381.00,154,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-212-003,2026-08-04,CL-212-003,Juniper Wellness Co.,MT-212-003,865.00,154,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-213-002,2026-08-05,CL-213-002,Juniper Wellness Co.,MT-213-002,403.50,153,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-213-003,2026-08-05,CL-213-003,Oak Harbor Design,MT-213-003,847.00,153,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-214-002,2026-08-06,CL-214-002,Oak Harbor Design,MT-214-002,365.00,152,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-214-003,2026-08-06,CL-214-003,Riverbend Logistics,MT-214-003,762.00,152,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-215-002,2026-08-07,CL-215-002,Oak Harbor Design,MT-215-002,292.00,151,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-215-003,2026-08-07,CL-215-003,Riverbend Logistics,MT-215-003,791.00,151,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-216-002,2026-08-08,CL-216-002,Riverbend Logistics,MT-216-002,381.00,150,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-216-003,2026-08-08,CL-216-003,Verdant Market LLC,MT-216-003,762.00,150,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-217-002,2026-08-09,CL-217-002,Verdant Market LLC,MT-217-002,448.50,149,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-217-003,2026-08-09,CL-217-003,Summit Ridge Coaching,MT-217-003,506.00,149,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-218-002,2026-08-10,CL-218-002,Summit Ridge Coaching,MT-218-002,287.25,148,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-218-003,2026-08-10,CL-218-003,Blue Lantern Books,MT-218-003,836.00,148,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-219-002,2026-08-11,CL-219-002,Summit Ridge Coaching,MT-219-002,397.50,147,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-219-003,2026-08-11,CL-219-003,Blue Lantern Books,MT-219-003,807.00,147,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-220-002,2026-08-12,CL-220-002,Blue Lantern Books,MT-220-002,298.00,146,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-220-003,2026-08-12,CL-220-003,Forgepoint Fabrication,MT-220-003,701.00,146,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-221-002,2026-08-13,CL-221-002,Forgepoint Fabrication,MT-221-002,409.00,145,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-221-003,2026-08-13,CL-221-003,Clearwater Labs,MT-221-003,678.50,145,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-222-002,2026-08-14,CL-222-002,Clearwater Labs,MT-222-002,353.75,144,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-222-003,2026-08-14,CL-222-003,Brightline Studio LLC,MT-222-003,791.00,144,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-223-002,2026-08-15,CL-223-002,Brightline Studio LLC,MT-223-002,313.50,143,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-223-003,2026-08-15,CL-223-003,Northstar Robotics Inc.,MT-223-003,730.00,143,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-224-002,2026-08-16,CL-224-002,Northstar Robotics Inc.,MT-224-002,397.50,142,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-224-003,2026-08-16,CL-224-003,Maple & Finch Cafe,MT-224-003,916.00,142,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-225-002,2026-08-17,CL-225-002,Northstar Robotics Inc.,MT-225-002,301.75,141,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-225-003,2026-08-17,CL-225-003,Maple & Finch Cafe,MT-225-003,807.00,141,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-226-002,2026-08-18,CL-226-002,Maple & Finch Cafe,MT-226-002,343.50,140,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-226-003,2026-08-18,CL-226-003,Juniper Wellness Co.,MT-226-003,678.50,140,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-227-002,2026-08-19,CL-227-002,Juniper Wellness Co.,MT-227-002,447.50,139,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-227-003,2026-08-19,CL-227-003,Oak Harbor Design,MT-227-003,626.00,139,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-228-002,2026-08-20,CL-228-002,Oak Harbor Design,MT-228-002,362.25,138,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-228-003,2026-08-20,CL-228-003,Riverbend Logistics,MT-228-003,627.00,138,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-229-002,2026-08-21,CL-229-002,Oak Harbor Design,MT-229-002,391.25,137,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-229-003,2026-08-21,CL-229-003,Riverbend Logistics,MT-229-003,1045.00,137,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-230-002,2026-08-22,CL-230-002,Riverbend Logistics,MT-230-002,448.50,136,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-230-003,2026-08-22,CL-230-003,Pixel Grove Games,MT-230-003,603.50,136,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-231-002,2026-08-23,CL-231-002,Pixel Grove Games,MT-231-002,368.50,135,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-231-003,2026-08-23,CL-231-003,Verdant Market LLC,MT-231-003,916.00,135,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-232-002,2026-08-24,CL-232-002,Verdant Market LLC,MT-232-002,403.50,134,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-232-003,2026-08-24,CL-232-003,Blue Lantern Books,MT-232-003,837.00,134,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-233-002,2026-08-25,CL-233-002,Blue Lantern Books,MT-233-002,297.50,133,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-233-003,2026-08-25,CL-233-003,Forgepoint Fabrication,MT-233-003,782.50,133,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-234-002,2026-08-26,CL-234-002,Forgepoint Fabrication,MT-234-002,440.50,132,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-234-003,2026-08-26,CL-234-003,Clearwater Labs,MT-234-003,820.00,132,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-235-002,2026-08-27,CL-235-002,Forgepoint Fabrication,MT-235-002,426.00,131,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-235-003,2026-08-27,CL-235-003,Clearwater Labs,MT-235-003,762.00,131,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-236-002,2026-08-28,CL-236-002,Clearwater Labs,MT-236-002,410.00,130,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-236-003,2026-08-28,CL-236-003,Brightline Studio LLC,MT-236-003,807.00,130,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-237-002,2026-08-29,CL-237-002,Brightline Studio LLC,MT-237-002,418.00,129,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-237-003,2026-08-29,CL-237-003,Northstar Robotics Inc.,MT-237-003,701.00,129,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-238-002,2026-08-30,CL-238-002,Northstar Robotics Inc.,MT-238-002,433.50,128,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-238-003,2026-08-30,CL-238-003,Maple & Finch Cafe,MT-238-003,837.00,128,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-239-002,2026-08-31,CL-239-002,Northstar Robotics Inc.,MT-239-002,423.50,127,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-239-003,2026-08-31,CL-239-003,Maple & Finch Cafe,MT-239-003,649.50,127,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-240-002,2026-09-01,CL-240-002,Maple & Finch Cafe,MT-240-002,381.00,126,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-240-003,2026-09-01,CL-240-003,CivicPath Analytics,MT-240-003,966.00,126,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-241-002,2026-09-02,CL-241-002,CivicPath Analytics,MT-241-002,313.00,125,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-241-003,2026-09-02,CL-241-003,Juniper Wellness Co.,MT-241-003,1045.00,125,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-242-002,2026-09-03,CL-242-002,Juniper Wellness Co.,MT-242-002,477.50,124,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-242-003,2026-09-03,CL-242-003,Riverbend Logistics,MT-242-003,865.00,124,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-243-002,2026-09-04,CL-243-002,Riverbend Logistics,MT-243-002,298.00,123,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-243-003,2026-09-04,CL-243-003,Pixel Grove Games,MT-243-003,925.00,123,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-244-002,2026-09-05,CL-244-002,Pixel Grove Games,MT-244-002,365.00,122,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-244-003,2026-09-05,CL-244-003,Verdant Market LLC,MT-244-003,837.00,122,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-245-002,2026-09-06,CL-245-002,Pixel Grove Games,MT-245-002,423.50,121,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-245-003,2026-09-06,CL-245-003,Verdant Market LLC,MT-245-003,895.00,121,Write-off / allowance review,Review allowance or write-off policy and require approval.
+INV-246-002,2026-09-07,CL-246-002,Verdant Market LLC,MT-246-002,283.00,120,Partner intervention,Assign partner intervention before further work.
+INV-246-003,2026-09-07,CL-246-003,Blue Lantern Books,MT-246-003,820.00,120,Partner intervention,Assign partner intervention before further work.
+INV-247-002,2026-09-08,CL-247-002,Blue Lantern Books,MT-247-002,342.50,119,Partner intervention,Assign partner intervention before further work.
+INV-247-003,2026-09-08,CL-247-003,Forgepoint Fabrication,MT-247-003,730.00,119,Partner intervention,Assign partner intervention before further work.
+INV-248-002,2026-09-09,CL-248-002,Forgepoint Fabrication,MT-248-002,253.00,118,Partner intervention,Assign partner intervention before further work.
+INV-248-003,2026-09-09,CL-248-003,Clearwater Labs,MT-248-003,567.00,118,Partner intervention,Assign partner intervention before further work.
+INV-249-002,2026-09-10,CL-249-002,Forgepoint Fabrication,MT-249-002,350.50,117,Partner intervention,Assign partner intervention before further work.
+INV-249-003,2026-09-10,CL-249-003,Clearwater Labs,MT-249-003,865.00,117,Partner intervention,Assign partner intervention before further work.
+INV-250-002,2026-09-11,CL-250-002,Clearwater Labs,MT-250-002,472.50,116,Partner intervention,Assign partner intervention before further work.
+INV-250-003,2026-09-11,CL-250-003,Hearthside Events,MT-250-003,730.00,116,Partner intervention,Assign partner intervention before further work.
+INV-251-002,2026-09-12,CL-251-002,Hearthside Events,MT-251-002,448.00,115,Partner intervention,Assign partner intervention before further work.
+INV-251-003,2026-09-12,CL-251-003,Brightline Studio LLC,MT-251-003,762.00,115,Partner intervention,Assign partner intervention before further work.
+INV-252-002,2026-09-13,CL-252-002,Brightline Studio LLC,MT-252-002,339.25,114,Partner intervention,Assign partner intervention before further work.
+INV-252-003,2026-09-13,CL-252-003,Maple & Finch Cafe,MT-252-003,955.00,114,Partner intervention,Assign partner intervention before further work.
+INV-253-002,2026-09-14,CL-253-002,Maple & Finch Cafe,MT-253-002,381.00,113,Partner intervention,Assign partner intervention before further work.
+INV-253-003,2026-09-14,CL-253-003,CivicPath Analytics,MT-253-003,795.00,113,Partner intervention,Assign partner intervention before further work.
+INV-254-002,2026-09-15,CL-254-002,CivicPath Analytics,MT-254-002,397.50,112,Partner intervention,Assign partner intervention before further work.
+INV-254-003,2026-09-15,CL-254-003,Juniper Wellness Co.,MT-254-003,836.00,112,Partner intervention,Assign partner intervention before further work.
+INV-255-002,2026-09-16,CL-255-002,CivicPath Analytics,MT-255-002,301.75,111,Partner intervention,Assign partner intervention before further work.
+INV-255-003,2026-09-16,CL-255-003,Juniper Wellness Co.,MT-255-003,567.00,111,Partner intervention,Assign partner intervention before further work.
+INV-256-002,2026-09-17,CL-256-002,Juniper Wellness Co.,MT-256-002,312.50,110,Partner intervention,Assign partner intervention before further work.
+INV-256-003,2026-09-17,CL-256-003,Riverbend Logistics,MT-256-003,791.00,110,Partner intervention,Assign partner intervention before further work.
+INV-257-002,2026-09-18,CL-257-002,Riverbend Logistics,MT-257-002,339.25,109,Partner intervention,Assign partner intervention before further work.
+INV-257-003,2026-09-18,CL-257-003,Pixel Grove Games,MT-257-003,782.50,109,Partner intervention,Assign partner intervention before further work.
+INV-258-002,2026-09-19,CL-258-002,Pixel Grove Games,MT-258-002,426.00,108,Partner intervention,Assign partner intervention before further work.
+INV-258-003,2026-09-19,CL-258-003,Verdant Market LLC,MT-258-003,955.00,108,Partner intervention,Assign partner intervention before further work.
+INV-259-002,2026-09-20,CL-259-002,Pixel Grove Games,MT-259-002,497.50,107,Partner intervention,Assign partner intervention before further work.
+INV-259-003,2026-09-20,CL-259-003,Verdant Market LLC,MT-259-003,1045.00,107,Partner intervention,Assign partner intervention before further work.
+INV-260-002,2026-09-21,CL-260-002,Verdant Market LLC,MT-260-002,410.00,106,Partner intervention,Assign partner intervention before further work.
+INV-260-003,2026-09-21,CL-260-003,Summit Ridge Coaching,MT-260-003,603.50,106,Partner intervention,Assign partner intervention before further work.
+INV-261-002,2026-09-22,CL-261-002,Summit Ridge Coaching,MT-261-002,238.50,105,Partner intervention,Assign partner intervention before further work.
+INV-261-003,2026-09-22,CL-261-003,Blue Lantern Books,MT-261-003,945.00,105,Partner intervention,Assign partner intervention before further work.
+INV-262-002,2026-09-23,CL-262-002,Blue Lantern Books,MT-262-002,343.50,104,Partner intervention,Assign partner intervention before further work.
+INV-262-003,2026-09-23,CL-262-003,Clearwater Labs,MT-262-003,895.00,104,Partner intervention,Assign partner intervention before further work.
+INV-263-002,2026-09-24,CL-263-002,Clearwater Labs,MT-263-002,381.00,103,Partner intervention,Assign partner intervention before further work.
+INV-263-003,2026-09-24,CL-263-003,Hearthside Events,MT-263-003,966.00,103,Partner intervention,Assign partner intervention before further work.
+INV-264-002,2026-09-25,CL-264-002,Hearthside Events,MT-264-002,468.50,102,Partner intervention,Assign partner intervention before further work.
+INV-264-003,2026-09-25,CL-264-003,Brightline Studio LLC,MT-264-003,685.00,102,Partner intervention,Assign partner intervention before further work.
+INV-265-002,2026-09-26,CL-265-002,Hearthside Events,MT-265-002,327.50,101,Partner intervention,Assign partner intervention before further work.
+INV-265-003,2026-09-26,CL-265-003,Brightline Studio LLC,MT-265-003,685.00,101,Partner intervention,Assign partner intervention before further work.
+INV-266-002,2026-09-27,CL-266-002,Brightline Studio LLC,MT-266-002,410.00,100,Partner intervention,Assign partner intervention before further work.
+INV-266-003,2026-09-27,CL-266-003,Maple & Finch Cafe,MT-266-003,865.00,100,Partner intervention,Assign partner intervention before further work.
+INV-267-002,2026-09-28,CL-267-002,Maple & Finch Cafe,MT-267-002,343.50,99,Partner intervention,Assign partner intervention before further work.
+INV-267-003,2026-09-28,CL-267-003,CivicPath Analytics,MT-267-003,555.00,99,Partner intervention,Assign partner intervention before further work.
+INV-268-002,2026-09-29,CL-268-002,CivicPath Analytics,MT-268-002,409.00,98,Partner intervention,Assign partner intervention before further work.
+INV-268-003,2026-09-29,CL-268-003,Juniper Wellness Co.,MT-268-003,895.00,98,Partner intervention,Assign partner intervention before further work.
+INV-269-002,2026-09-30,CL-269-002,CivicPath Analytics,MT-269-002,336.00,97,Partner intervention,Assign partner intervention before further work.
+INV-269-003,2026-09-30,CL-269-003,Juniper Wellness Co.,MT-269-003,791.00,97,Partner intervention,Assign partner intervention before further work.
+INV-270-002,2026-10-01,CL-270-002,Juniper Wellness Co.,MT-270-002,418.50,96,Partner intervention,Assign partner intervention before further work.
+INV-270-003,2026-10-01,CL-270-003,Oak Harbor Design,MT-270-003,597.00,96,Partner intervention,Assign partner intervention before further work.
+INV-271-002,2026-10-02,CL-271-002,Oak Harbor Design,MT-271-002,483.00,95,Partner intervention,Assign partner intervention before further work.
+INV-271-003,2026-10-02,CL-271-003,Riverbend Logistics,MT-271-003,791.00,95,Partner intervention,Assign partner intervention before further work.
+INV-272-002,2026-10-03,CL-272-002,Riverbend Logistics,MT-272-002,508.00,94,Partner intervention,Assign partner intervention before further work.
+INV-272-003,2026-10-03,CL-272-003,Verdant Market LLC,MT-272-003,807.00,94,Partner intervention,Assign partner intervention before further work.
+INV-273-002,2026-10-04,CL-273-002,Verdant Market LLC,MT-273-002,283.50,93,Partner intervention,Assign partner intervention before further work.
+INV-273-003,2026-10-04,CL-273-003,Summit Ridge Coaching,MT-273-003,730.00,93,Partner intervention,Assign partner intervention before further work.
+INV-274-002,2026-10-05,CL-274-002,Summit Ridge Coaching,MT-274-002,394.50,92,Partner intervention,Assign partner intervention before further work.
+INV-274-003,2026-10-05,CL-274-003,Blue Lantern Books,MT-274-003,707.50,92,Partner intervention,Assign partner intervention before further work.
+INV-275-002,2026-10-06,CL-275-002,Summit Ridge Coaching,MT-275-002,448.00,91,Partner intervention,Assign partner intervention before further work.
+INV-275-003,2026-10-06,CL-275-003,Blue Lantern Books,MT-275-003,595.00,91,Partner intervention,Assign partner intervention before further work.
+INV-276-002,2026-10-07,CL-276-002,Blue Lantern Books,MT-276-002,268.50,90,Escalation,Escalate to operations for collection follow-up.
+INV-276-003,2026-10-07,CL-276-003,Clearwater Labs,MT-276-003,685.00,90,Escalation,Escalate to operations for collection follow-up.
+INV-277-002,2026-10-08,CL-277-002,Clearwater Labs,MT-277-002,410.00,89,Escalation,Escalate to operations for collection follow-up.
+INV-277-003,2026-10-08,CL-277-003,Hearthside Events,MT-277-003,701.00,89,Escalation,Escalate to operations for collection follow-up.
+INV-278-002,2026-10-09,CL-278-002,Hearthside Events,MT-278-002,287.25,88,Escalation,Escalate to operations for collection follow-up.
+INV-278-003,2026-10-09,CL-278-003,Brightline Studio LLC,MT-278-003,887.00,88,Escalation,Escalate to operations for collection follow-up.
+INV-279-002,2026-10-10,CL-279-002,Hearthside Events,MT-279-002,336.00,87,Escalation,Escalate to operations for collection follow-up.
+INV-279-003,2026-10-10,CL-279-003,Brightline Studio LLC,MT-279-003,745.00,87,Escalation,Escalate to operations for collection follow-up.
+INV-280-002,2026-10-11,CL-280-002,Brightline Studio LLC,MT-280-002,312.50,86,Escalation,Escalate to operations for collection follow-up.
+INV-280-003,2026-10-11,CL-280-003,Northstar Robotics Inc.,MT-280-003,896.00,86,Escalation,Escalate to operations for collection follow-up.
+INV-281-002,2026-10-12,CL-281-002,Northstar Robotics Inc.,MT-281-002,292.00,85,Escalation,Escalate to operations for collection follow-up.
+INV-281-003,2026-10-12,CL-281-003,Maple & Finch Cafe,MT-281-003,837.00,85,Escalation,Escalate to operations for collection follow-up.
+INV-282-002,2026-10-13,CL-282-002,Maple & Finch Cafe,MT-282-002,447.50,84,Escalation,Escalate to operations for collection follow-up.
+INV-282-003,2026-10-13,CL-282-003,Juniper Wellness Co.,MT-282-003,926.00,84,Escalation,Escalate to operations for collection follow-up.
+INV-283-002,2026-10-14,CL-283-002,Juniper Wellness Co.,MT-283-002,410.00,83,Escalation,Escalate to operations for collection follow-up.
+INV-283-003,2026-10-14,CL-283-003,Oak Harbor Design,MT-283-003,632.50,83,Escalation,Escalate to operations for collection follow-up.
+INV-284-002,2026-10-15,CL-284-002,Oak Harbor Design,MT-284-002,365.00,82,Escalation,Escalate to operations for collection follow-up.
+INV-284-003,2026-10-15,CL-284-003,Riverbend Logistics,MT-284-003,745.00,82,Escalation,Escalate to operations for collection follow-up.
+INV-285-002,2026-10-16,CL-285-002,Oak Harbor Design,MT-285-002,267.50,81,Escalation,Escalate to operations for collection follow-up.
+INV-285-003,2026-10-16,CL-285-003,Riverbend Logistics,MT-285-003,567.00,81,Escalation,Escalate to operations for collection follow-up.
+INV-286-002,2026-10-17,CL-286-002,Riverbend Logistics,MT-286-002,458.00,80,Escalation,Escalate to operations for collection follow-up.
+INV-286-003,2026-10-17,CL-286-003,Verdant Market LLC,MT-286-003,566.00,80,Escalation,Escalate to operations for collection follow-up.
+INV-287-002,2026-10-18,CL-287-002,Verdant Market LLC,MT-287-002,324.75,79,Escalation,Escalate to operations for collection follow-up.
+INV-287-003,2026-10-18,CL-287-003,Summit Ridge Coaching,MT-287-003,782.50,79,Escalation,Escalate to operations for collection follow-up.
+INV-288-002,2026-10-19,CL-288-002,Summit Ridge Coaching,MT-288-002,483.00,78,Escalation,Escalate to operations for collection follow-up.
+INV-288-003,2026-10-19,CL-288-003,Blue Lantern Books,MT-288-003,1016.00,78,Escalation,Escalate to operations for collection follow-up.
+INV-289-002,2026-10-20,CL-289-002,Summit Ridge Coaching,MT-289-002,440.50,77,Escalation,Escalate to operations for collection follow-up.
+INV-289-003,2026-10-20,CL-289-003,Blue Lantern Books,MT-289-003,820.00,77,Escalation,Escalate to operations for collection follow-up.
+INV-290-002,2026-10-21,CL-290-002,Blue Lantern Books,MT-290-002,410.00,76,Escalation,Escalate to operations for collection follow-up.
+INV-290-003,2026-10-21,CL-290-003,Forgepoint Fabrication,MT-290-003,632.50,76,Escalation,Escalate to operations for collection follow-up.
+INV-291-002,2026-10-22,CL-291-002,Forgepoint Fabrication,MT-291-002,397.50,75,Escalation,Escalate to operations for collection follow-up.
+INV-291-003,2026-10-22,CL-291-003,Clearwater Labs,MT-291-003,716.00,75,Escalation,Escalate to operations for collection follow-up.
+INV-292-002,2026-10-23,CL-292-002,Clearwater Labs,MT-292-002,443.50,74,Escalation,Escalate to operations for collection follow-up.
+INV-292-003,2026-10-23,CL-292-003,Brightline Studio LLC,MT-292-003,595.00,74,Escalation,Escalate to operations for collection follow-up.
+INV-293-002,2026-10-24,CL-293-002,Brightline Studio LLC,MT-293-002,353.75,73,Escalation,Escalate to operations for collection follow-up.
+INV-293-003,2026-10-24,CL-293-003,Northstar Robotics Inc.,MT-293-003,753.50,73,Escalation,Escalate to operations for collection follow-up.
+INV-294-002,2026-10-25,CL-294-002,Northstar Robotics Inc.,MT-294-002,497.50,72,Escalation,Escalate to operations for collection follow-up.
+INV-294-003,2026-10-25,CL-294-003,Maple & Finch Cafe,MT-294-003,1045.00,72,Escalation,Escalate to operations for collection follow-up.
+INV-295-002,2026-10-26,CL-295-002,Northstar Robotics Inc.,MT-295-002,455.00,71,Escalation,Escalate to operations for collection follow-up.
+INV-295-003,2026-10-26,CL-295-003,Maple & Finch Cafe,MT-295-003,762.00,71,Escalation,Escalate to operations for collection follow-up.
+INV-296-002,2026-10-27,CL-296-002,Maple & Finch Cafe,MT-296-002,313.50,70,Escalation,Escalate to operations for collection follow-up.
+INV-296-003,2026-10-27,CL-296-003,Juniper Wellness Co.,MT-296-003,807.00,70,Escalation,Escalate to operations for collection follow-up.
+INV-297-002,2026-10-28,CL-297-002,Juniper Wellness Co.,MT-297-002,432.50,69,Escalation,Escalate to operations for collection follow-up.
+INV-297-003,2026-10-28,CL-297-003,Oak Harbor Design,MT-297-003,701.00,69,Escalation,Escalate to operations for collection follow-up.
+INV-298-002,2026-10-29,CL-298-002,Oak Harbor Design,MT-298-002,292.00,68,Escalation,Escalate to operations for collection follow-up.
+INV-298-003,2026-10-29,CL-298-003,Riverbend Logistics,MT-298-003,791.00,68,Escalation,Escalate to operations for collection follow-up.
+INV-299-002,2026-10-30,CL-299-002,Oak Harbor Design,MT-299-002,365.00,67,Escalation,Escalate to operations for collection follow-up.
+INV-299-003,2026-10-30,CL-299-003,Riverbend Logistics,MT-299-003,791.00,67,Escalation,Escalate to operations for collection follow-up.
+INV-300-002,2026-10-31,CL-300-002,Riverbend Logistics,MT-300-002,433.00,66,Escalation,Escalate to operations for collection follow-up.
+INV-300-003,2026-10-31,CL-300-003,Pixel Grove Games,MT-300-003,995.00,66,Escalation,Escalate to operations for collection follow-up.
+INV-301-002,2026-11-01,CL-301-002,Pixel Grove Games,MT-301-002,313.00,65,Escalation,Escalate to operations for collection follow-up.
+INV-301-003,2026-11-01,CL-301-003,Verdant Market LLC,MT-301-003,987.00,65,Escalation,Escalate to operations for collection follow-up.
+INV-302-002,2026-11-02,CL-302-002,Verdant Market LLC,MT-302-002,493.50,64,Escalation,Escalate to operations for collection follow-up.
+INV-302-003,2026-11-02,CL-302-003,Blue Lantern Books,MT-302-003,916.00,64,Escalation,Escalate to operations for collection follow-up.
+INV-303-002,2026-11-03,CL-303-002,Blue Lantern Books,MT-303-002,443.50,63,Escalation,Escalate to operations for collection follow-up.
+INV-303-003,2026-11-03,CL-303-003,Forgepoint Fabrication,MT-303-003,730.00,63,Escalation,Escalate to operations for collection follow-up.
+INV-304-002,2026-11-04,CL-304-002,Forgepoint Fabrication,MT-304-002,277.50,62,Escalation,Escalate to operations for collection follow-up.
+INV-304-003,2026-11-04,CL-304-003,Clearwater Labs,MT-304-003,791.00,62,Escalation,Escalate to operations for collection follow-up.
+INV-305-002,2026-11-05,CL-305-002,Forgepoint Fabrication,MT-305-002,365.00,61,Escalation,Escalate to operations for collection follow-up.
+INV-305-003,2026-11-05,CL-305-003,Clearwater Labs,MT-305-003,895.00,61,Escalation,Escalate to operations for collection follow-up.
+INV-306-002,2026-11-06,CL-306-002,Clearwater Labs,MT-306-002,324.75,60,Watch,Send friendly collection reminder.
+INV-306-003,2026-11-06,CL-306-003,Brightline Studio LLC,MT-306-003,955.00,60,Watch,Send friendly collection reminder.
+INV-307-002,2026-11-07,CL-307-002,Brightline Studio LLC,MT-307-002,381.00,59,Watch,Send friendly collection reminder.
+INV-307-003,2026-11-07,CL-307-003,Northstar Robotics Inc.,MT-307-003,737.00,59,Watch,Send friendly collection reminder.
+INV-308-002,2026-11-08,CL-308-002,Northstar Robotics Inc.,MT-308-002,368.50,58,Watch,Send friendly collection reminder.
+INV-308-003,2026-11-08,CL-308-003,Maple & Finch Cafe,MT-308-003,745.00,58,Watch,Send friendly collection reminder.
+INV-309-002,2026-11-09,CL-309-002,Northstar Robotics Inc.,MT-309-002,368.50,57,Watch,Send friendly collection reminder.
+INV-309-003,2026-11-09,CL-309-003,Maple & Finch Cafe,MT-309-003,887.00,57,Watch,Send friendly collection reminder.
+INV-310-002,2026-11-10,CL-310-002,Maple & Finch Cafe,MT-310-002,403.50,56,Watch,Send friendly collection reminder.
+INV-310-003,2026-11-10,CL-310-003,CivicPath Analytics,MT-310-003,730.00,56,Watch,Send friendly collection reminder.
+INV-311-002,2026-11-11,CL-311-002,CivicPath Analytics,MT-311-002,277.50,55,Watch,Send friendly collection reminder.
+INV-311-003,2026-11-11,CL-311-003,Juniper Wellness Co.,MT-311-003,678.50,55,Watch,Send friendly collection reminder.
+INV-312-002,2026-11-12,CL-312-002,Juniper Wellness Co.,MT-312-002,395.50,54,Watch,Send friendly collection reminder.
+INV-312-003,2026-11-12,CL-312-003,Riverbend Logistics,MT-312-003,762.00,54,Watch,Send friendly collection reminder.
+INV-313-002,2026-11-13,CL-313-002,Riverbend Logistics,MT-313-002,508.00,53,Watch,Send friendly collection reminder.
+INV-313-003,2026-11-13,CL-313-003,Pixel Grove Games,MT-313-003,701.00,53,Watch,Send friendly collection reminder.
+INV-314-002,2026-11-14,CL-314-002,Pixel Grove Games,MT-314-002,368.50,52,Watch,Send friendly collection reminder.
+INV-314-003,2026-11-14,CL-314-003,Verdant Market LLC,MT-314-003,887.00,52,Watch,Send friendly collection reminder.
+INV-315-002,2026-11-15,CL-315-002,Pixel Grove Games,MT-315-002,301.75,51,Watch,Send friendly collection reminder.
+INV-315-003,2026-11-15,CL-315-003,Verdant Market LLC,MT-315-003,567.00,51,Watch,Send friendly collection reminder.
+INV-316-002,2026-11-16,CL-316-002,Verdant Market LLC,MT-316-002,472.50,50,Watch,Send friendly collection reminder.
+INV-316-003,2026-11-16,CL-316-003,Blue Lantern Books,MT-316-003,707.50,50,Watch,Send friendly collection reminder.
+INV-317-002,2026-11-17,CL-317-002,Blue Lantern Books,MT-317-002,410.00,49,Watch,Send friendly collection reminder.
+INV-317-003,2026-11-17,CL-317-003,Forgepoint Fabrication,MT-317-003,753.50,49,Watch,Send friendly collection reminder.
+INV-318-002,2026-11-18,CL-318-002,Forgepoint Fabrication,MT-318-002,483.00,48,Watch,Send friendly collection reminder.
+INV-318-003,2026-11-18,CL-318-003,Clearwater Labs,MT-318-003,627.00,48,Watch,Send friendly collection reminder.
+INV-319-002,2026-11-19,CL-319-002,Forgepoint Fabrication,MT-319-002,313.00,47,Watch,Send friendly collection reminder.
+INV-319-003,2026-11-19,CL-319-003,Clearwater Labs,MT-319-003,656.00,47,Watch,Send friendly collection reminder.
+INV-320-002,2026-11-20,CL-320-002,Clearwater Labs,MT-320-002,342.50,46,Watch,Send friendly collection reminder.
+INV-320-003,2026-11-20,CL-320-003,Hearthside Events,MT-320-003,672.00,46,Watch,Send friendly collection reminder.
+INV-321-002,2026-11-21,CL-321-002,Hearthside Events,MT-321-002,368.50,45,Watch,Send friendly collection reminder.
+INV-321-003,2026-11-21,CL-321-003,Brightline Studio LLC,MT-321-003,836.00,45,Watch,Send friendly collection reminder.
+INV-322-002,2026-11-22,CL-322-002,Brightline Studio LLC,MT-322-002,298.00,44,Watch,Send friendly collection reminder.
+INV-322-003,2026-11-22,CL-322-003,Maple & Finch Cafe,MT-322-003,762.00,44,Watch,Send friendly collection reminder.
+INV-323-002,2026-11-23,CL-323-002,Maple & Finch Cafe,MT-323-002,447.50,43,Watch,Send friendly collection reminder.
+INV-323-003,2026-11-23,CL-323-003,CivicPath Analytics,MT-323-003,724.50,43,Watch,Send friendly collection reminder.
+INV-324-002,2026-11-24,CL-324-002,CivicPath Analytics,MT-324-002,440.50,42,Watch,Send friendly collection reminder.
+INV-324-003,2026-11-24,CL-324-003,Juniper Wellness Co.,MT-324-003,955.00,42,Watch,Send friendly collection reminder.
+INV-325-002,2026-11-25,CL-325-002,CivicPath Analytics,MT-325-002,327.50,41,Watch,Send friendly collection reminder.
+INV-325-003,2026-11-25,CL-325-003,Juniper Wellness Co.,MT-325-003,897.00,41,Watch,Send friendly collection reminder.
+INV-326-002,2026-11-26,CL-326-002,Juniper Wellness Co.,MT-326-002,477.50,40,Watch,Send friendly collection reminder.
+INV-326-003,2026-11-26,CL-326-003,Riverbend Logistics,MT-326-003,945.00,40,Watch,Send friendly collection reminder.
+INV-327-002,2026-11-27,CL-327-002,Riverbend Logistics,MT-327-002,472.50,39,Watch,Send friendly collection reminder.
+INV-327-003,2026-11-27,CL-327-003,Pixel Grove Games,MT-327-003,730.00,39,Watch,Send friendly collection reminder.
+INV-328-002,2026-11-28,CL-328-002,Pixel Grove Games,MT-328-002,448.00,38,Watch,Send friendly collection reminder.
+INV-328-003,2026-11-28,CL-328-003,Verdant Market LLC,MT-328-003,895.00,38,Watch,Send friendly collection reminder.
+INV-329-002,2026-11-29,CL-329-002,Pixel Grove Games,MT-329-002,277.50,37,Watch,Send friendly collection reminder.
+INV-329-003,2026-11-29,CL-329-003,Verdant Market LLC,MT-329-003,566.00,37,Watch,Send friendly collection reminder.
+INV-330-002,2026-11-30,CL-330-002,Verdant Market LLC,MT-330-002,339.25,36,Watch,Send friendly collection reminder.
+INV-330-003,2026-11-30,CL-330-003,Summit Ridge Coaching,MT-330-003,881.00,36,Watch,Send friendly collection reminder.
+INV-331-002,2026-12-01,CL-331-002,Summit Ridge Coaching,MT-331-002,362.25,35,Watch,Send friendly collection reminder.
+INV-331-003,2026-12-01,CL-331-003,Blue Lantern Books,MT-331-003,791.00,35,Watch,Send friendly collection reminder.
+INV-332-002,2026-12-02,CL-332-002,Blue Lantern Books,MT-332-002,448.50,34,Watch,Send friendly collection reminder.
+INV-332-003,2026-12-02,CL-332-003,Clearwater Labs,MT-332-003,887.00,34,Watch,Send friendly collection reminder.
+INV-333-002,2026-12-03,CL-333-002,Clearwater Labs,MT-333-002,418.00,33,Watch,Send friendly collection reminder.
+INV-333-003,2026-12-03,CL-333-003,Hearthside Events,MT-333-003,867.00,33,Watch,Send friendly collection reminder.
+INV-334-002,2026-12-04,CL-334-002,Hearthside Events,MT-334-002,423.50,32,Watch,Send friendly collection reminder.
+INV-334-003,2026-12-04,CL-334-003,Brightline Studio LLC,MT-334-003,820.00,32,Watch,Send friendly collection reminder.
+INV-335-002,2026-12-05,CL-335-002,Hearthside Events,MT-335-002,409.00,31,Watch,Send friendly collection reminder.
+INV-335-003,2026-12-05,CL-335-003,Brightline Studio LLC,MT-335-003,791.00,31,Watch,Send friendly collection reminder.

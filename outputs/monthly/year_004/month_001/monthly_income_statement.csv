@@ -1,0 +1,4 @@
+fiscal_year,month_number,line_item,actual,budget,forecast,variance_to_budget
+year_004,1,revenue,112965.50,119554.29,112965.50,-6588.79
+year_004,1,expenses,148355.42,175820.73,149160.79,-27465.31
+year_004,1,net_income,-35389.92,-56266.44,-36195.29,20876.52

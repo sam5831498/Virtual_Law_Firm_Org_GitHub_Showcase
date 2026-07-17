@@ -1,0 +1,2 @@
+inquiry_id,date,client_name,matter_type,business_line,estimated_value,risk_rating,accepted_or_rejected,rejection_reason
+INQ-000-001,2026-01-01,Example Prospect LLC,contracts,advisory,0,low,accepted,

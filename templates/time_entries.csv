@@ -1,0 +1,3 @@
+entry_id,date,role,matter_id,description,hours,rate,billable
+TE-000,2026-01-01,Attorney,MT-000,Example work,1.0,300,true
+

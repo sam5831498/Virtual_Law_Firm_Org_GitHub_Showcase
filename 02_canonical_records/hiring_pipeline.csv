@@ -1,0 +1,4 @@
+hiring_id,decision_date,role,level,department_id,cost_center_id,practice_line_id,status,reason,target_start_day,created_at,fiscal_year,accounting_period,period_start_day,period_end_day
+HIRE-366-001,2027-01-05,Senior Associate,senior_associate,DEPT-LEGAL,LEGAL-CORP-BOS,PL-CORP,approved_hired,"Year 2 expansion approved from utilization, AR, capacity, cash, and net income triggers.",366,2027-01-05T00:00:00Z,year_002,year_002_period_001,366,395
+HIRE-366-002,2027-01-05,Junior Associate,junior_associate,DEPT-LEGAL,LEGAL-PRIVACY-BOS,PL-PRIVACY,approved_hired,"Year 2 expansion approved from utilization, AR, capacity, cash, and net income triggers.",366,2027-01-05T00:00:00Z,year_002,year_002_period_001,366,395
+HIRE-366-003,2027-01-05,Paralegal,paralegal,DEPT-LEGAL,LEGAL-CORP-BOS,PL-CORP,approved_hired,"Year 2 expansion approved from utilization, AR, capacity, cash, and net income triggers.",366,2027-01-05T00:00:00Z,year_002,year_002_period_001,366,395

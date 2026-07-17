@@ -1,0 +1,13 @@
+fiscal_year,period,department_id,cost_center_id,office_id,practice_line_id,natural_account,budget,actual,forecast,variance_amount,variance_percent,severity,variance_driver,recommended_action
+year_004,year_to_date,all,ADMIN-FIRM-MANAGEMENT,all,all,all,77903.00,6491.92,76577.75,-71411.08,-0.9167,medium,actuals_to_date_vs_full_year_budget,Review cost center owner explanation.
+year_004,year_to_date,all,FAC-BOSTON-OFFICE,all,all,all,102505.04,3800.16,102263.11,-98704.88,-0.9629,medium,actuals_to_date_vs_full_year_budget,Review cost center owner explanation.
+year_004,year_to_date,all,FIN-CONTROLLER,all,all,all,98007.00,8167.25,96339.75,-89839.75,-0.9167,medium,actuals_to_date_vs_full_year_budget,Review cost center owner explanation.
+year_004,year_to_date,all,HR-RECRUITING-BOS,all,all,all,233409.00,0.00,233409.00,-233409.00,-1.0000,medium,actuals_to_date_vs_full_year_budget,Review cost center owner explanation.
+year_004,year_to_date,all,IT-APPLICATIONS,all,all,all,71923.12,5630.12,71559.65,-66293.00,-0.9217,medium,actuals_to_date_vs_full_year_budget,Review cost center owner explanation.
+year_004,year_to_date,all,KM-LEGAL-RESEARCH,all,all,all,93483.61,7311.79,93005.10,-86171.82,-0.9218,medium,actuals_to_date_vs_full_year_budget,Review cost center owner explanation.
+year_004,year_to_date,all,LEGAL-CORP-BOS,all,all,all,844368.00,70364.01,830004.00,-774003.99,-0.9167,medium,actuals_to_date_vs_full_year_budget,Review cost center owner explanation.
+year_004,year_to_date,all,LEGAL-GENERAL,all,all,all,1434651.48,112965.50,1428062.69,-1321685.98,-0.9213,medium,actuals_to_date_vs_full_year_budget,Review cost center owner explanation.
+year_004,year_to_date,all,LEGAL-PRIVACY-BOS,all,all,all,144497.50,12041.45,142039.37,-132456.05,-0.9167,medium,actuals_to_date_vs_full_year_budget,Review cost center owner explanation.
+year_004,year_to_date,all,MGMT-FIRM-MANAGEMENT,all,all,all,301560.00,25130.00,296430.00,-276430.00,-0.9167,medium,actuals_to_date_vs_full_year_budget,Review cost center owner explanation.
+year_004,year_to_date,all,OPS-ADMIN-BOS,all,all,all,21600.00,0.00,21600.00,-21600.00,-1.0000,medium,actuals_to_date_vs_full_year_budget,Review cost center owner explanation.
+year_004,year_to_date,all,RISK-CONFLICTS,all,all,all,120601.46,9418.72,119970.06,-111182.74,-0.9219,medium,actuals_to_date_vs_full_year_budget,Review cost center owner explanation.

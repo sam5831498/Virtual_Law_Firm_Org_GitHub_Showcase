@@ -1,0 +1,10 @@
+personnel_id,employee_id,employee_name,role,level,hire_date,department_id,cost_center_id,office_id,practice_line_id,annual_salary,status,created_at
+PER-366-SR-ASSOC,EMP-366-SR-ASSOC,Synthetic Senior Associate,Senior Associate,senior_associate,2027-01-05,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,185000.00,active,2027-01-05T00:00:00Z
+PER-366-JR-ASSOC,EMP-366-JR-ASSOC,Synthetic Junior Associate,Junior Associate,junior_associate,2027-01-05,DEPT-LEGAL,LEGAL-PRIVACY-BOS,BOS,PL-PRIVACY,115000.00,active,2027-01-05T00:00:00Z
+PER-366-PARALEGAL,EMP-366-PARALEGAL,Synthetic Paralegal,Paralegal,paralegal,2027-01-05,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,72000.00,active,2027-01-05T00:00:00Z
+PER-BASE-MP,EMP-BASE-MP,Synthetic Managing Partner,Managing Partner,partner,2029-01-04,DEPT-MGMT,MGMT-FIRM-MANAGEMENT,BOS,PL-GENERAL,240000.00,active,2029-01-04T00:00:00Z
+PER-BASE-PARTNER,EMP-BASE-PARTNER,Synthetic Partner / Senior Attorney,Partner / Senior Attorney,partner,2029-01-04,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,210000.00,active,2029-01-04T00:00:00Z
+PER-BASE-ASSOC,EMP-BASE-ASSOC,Synthetic Associate,Associate,associate,2029-01-04,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,130000.00,active,2029-01-04T00:00:00Z
+PER-BASE-PARA,EMP-BASE-PARA,Synthetic Paralegal,Paralegal,paralegal,2029-01-04,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,75000.00,active,2029-01-04T00:00:00Z
+PER-BASE-ADMIN,EMP-BASE-ADMIN,Synthetic Legal Assistant / Office Admin,Legal Assistant / Office Admin,admin,2029-01-04,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,PL-GENERAL,62000.00,active,2029-01-04T00:00:00Z
+PER-BASE-FINANCE,EMP-BASE-FINANCE,Synthetic Billing / Finance Specialist,Billing / Finance Specialist,finance,2029-01-04,DEPT-FIN,FIN-CONTROLLER,BOS,PL-GENERAL,78000.00,active,2029-01-04T00:00:00Z

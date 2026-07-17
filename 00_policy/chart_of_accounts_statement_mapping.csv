@@ -1,0 +1,28 @@
+account,account_type,normal_balance,debit_effect,credit_effect,debit_label,credit_label,net_activity_label,statement,statement_section,statement_line,cash_flow_section,display_order,active_flag,notes
+Cash,asset,debit,,,,,,balance_sheet,Assets,Cash,operating,10,true,Operating cash and trust cash in this simplified model.
+Accounts Receivable,asset,debit,,,,,,balance_sheet,Assets,Accounts Receivable,none,20,true,Client invoices not yet collected.
+Fixed Assets,asset,debit,,,,,,balance_sheet,Assets,Fixed Assets,investing,30,true,Capitalized equipment and furniture.
+Accumulated Depreciation,contra_asset,credit,,,,,,balance_sheet,Assets,Accumulated Depreciation,non_cash,40,true,Contra asset for book depreciation.
+Retainer Liability,liability,credit,,,,,,balance_sheet,Liabilities,Retainer Liability,operating,50,true,Unearned client retainers.
+Payroll Payable,liability,credit,,,,,,balance_sheet,Liabilities,Payroll Payable,operating,60,true,Reserved for future payable-mode payroll.
+Accounts Payable,liability,credit,,,,,,balance_sheet,Liabilities,Accounts Payable,operating,70,true,Reserved for future vendor payable mode.
+Owner Equity,equity,credit,,,,,,balance_sheet,Equity,Owner Equity,financing,80,true,Reserved equity line.
+Retained Earnings,equity,credit,,,,,,balance_sheet,Equity,Retained Earnings,none,90,true,Prior-period earnings bridge.
+Current Period Earnings,equity,credit,,,,,,balance_sheet,Equity,Current Period Earnings,none,100,true,Current-period income bridge.
+Legal Service Revenue,revenue,credit,,,,,,income_statement,Revenue,Legal Service Revenue,none,110,true,Revenue earned from legal services.
+Revenue,revenue,credit,,,,,,income_statement,Revenue,Revenue,none,111,true,Generic revenue alias.
+Operating Expense,expense,debit,,,,,,income_statement,Expenses,Operating Expense,operating,210,true,General operating expenses.
+Salary Expense,expense,debit,,,,,,income_statement,Expenses,Salary Expense,operating,220,true,Employee salaries and partner draw proxy.
+Benefits Expense,expense,debit,,,,,,income_statement,Expenses,Benefits Expense,operating,230,true,Employee benefits burden.
+Employer Payroll Tax Expense,expense,debit,,,,,,income_statement,Expenses,Employer Payroll Tax Expense,operating,240,true,Employer payroll tax burden.
+Payroll Expense,expense,debit,,,,,,income_statement,Expenses,Payroll Expense,operating,245,true,Generic payroll expense alias.
+Rent Expense,expense,debit,,,,,,income_statement,Expenses,Rent Expense,operating,250,true,Office rent expense.
+Software Expense,expense,debit,,,,,,income_statement,Expenses,Software Expense,operating,260,true,Software subscriptions.
+Research Database Expense,expense,debit,,,,,,income_statement,Expenses,Research Database Expense,operating,270,true,Legal research databases.
+Office Expense,expense,debit,,,,,,income_statement,Expenses,Office Expense,operating,280,true,Generic office expense alias.
+Office Services Expense,expense,debit,,,,,,income_statement,Expenses,Office Services Expense,operating,281,true,Office services expense.
+Marketing Expense,expense,debit,,,,,,income_statement,Expenses,Marketing Expense,operating,290,true,Marketing and business development.
+Insurance Expense,expense,debit,,,,,,income_statement,Expenses,Insurance Expense,operating,300,true,Professional insurance.
+Recruiting Expense,expense,debit,,,,,,income_statement,Expenses,Recruiting Expense,operating,310,true,Recruiting fees.
+Professional Services Expense,expense,debit,,,,,,income_statement,Expenses,Professional Services Expense,operating,320,true,Outside professional services.
+Depreciation Expense,expense,debit,,,,,,income_statement,Expenses,Depreciation Expense,non_cash,330,true,Book depreciation expense.

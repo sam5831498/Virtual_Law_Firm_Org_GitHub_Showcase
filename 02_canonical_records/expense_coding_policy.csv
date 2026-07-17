@@ -1,0 +1,13 @@
+expense_type,natural_account,default_department_id,default_cost_center_id,default_office_id,default_practice_line_id,default_expense_class,controllable_flag,recurring_flag,capitalization_rule,allocation_method
+rent,Rent Expense,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,,fixed,false,true,expense,square_footage
+software_subscription,Software Expense,DEPT-IT,IT-APPLICATIONS,BOS,,recurring,true,true,expense,usage
+legal_research,Research Database Expense,DEPT-KM,KM-LEGAL-RESEARCH,BOS,,recurring,true,true,expense,headcount
+payroll_attorney,Salary Expense,DEPT-LEGAL,LEGAL-CORP-BOS,BOS,PL-CORP,headcount_driven,true,true,expense,direct
+payroll_admin,Salary Expense,DEPT-ADMIN,ADMIN-FIRM-MANAGEMENT,BOS,,headcount_driven,true,true,expense,direct
+recruiting_fee,Recruiting Expense,DEPT-HR,HR-RECRUITING,BOS,,one_time,true,false,expense,direct
+professional_insurance,Insurance Expense,DEPT-RISK,RISK-CONFLICTS,BOS,,fixed,false,true,expense,firmwide
+depreciation_laptop,Depreciation Expense,DEPT-IT,IT-APPLICATIONS,BOS,,fixed,false,true,capitalize_then_depreciate,direct
+depreciation_office_furniture,Depreciation Expense,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,,fixed,false,true,capitalize_then_depreciate,square_footage
+office_services,Office Services Expense,DEPT-FAC,FAC-BOSTON-OFFICE,BOS,,recurring,false,true,expense,firmwide
+payroll_benefits,Benefits Expense,DEPT-FIN,FIN-CONTROLLER,BOS,,headcount_driven,false,true,expense,direct
+payroll_employer_tax,Employer Payroll Tax Expense,DEPT-FIN,FIN-CONTROLLER,BOS,,headcount_driven,false,true,expense,direct

@@ -1,0 +1,11 @@
+inquiry_id,date,client_name,matter_type,business_line,estimated_value,risk_rating,accepted_or_rejected,rejection_reason
+INQ-1125-001,2029-02-02,Juniper Wellness Co.,privacy,compliance,2700.00,low,accepted,
+INQ-1125-002,2029-02-02,Oak Harbor Design,entity formation,contracts,1950.00,medium,accepted,
+INQ-1125-003,2029-02-02,Riverbend Logistics,licensing,employment,4800.00,low,accepted,
+INQ-1125-004,2029-02-02,Pixel Grove Games,dispute prevention,licensing,3120.00,high,rejected,Rejected pending enhanced conflict and risk review.
+INQ-1125-005,2029-02-02,Verdant Market LLC,contracts,entity support,3750.00,medium,accepted,
+INQ-1125-006,2029-02-02,Summit Ridge Coaching,employment,advisory,1700.00,low,accepted,
+INQ-1125-007,2029-02-02,Blue Lantern Books,privacy,licensing,3600.00,low,rejected,Rejected due to daily capacity limit.
+INQ-1125-008,2029-02-02,Forgepoint Fabrication,entity formation,operations,3250.00,medium,rejected,Rejected due to daily capacity limit.
+INQ-1125-009,2029-02-02,Clearwater Labs,licensing,compliance,2400.00,low,rejected,Rejected due to daily capacity limit.
+INQ-1125-010,2029-02-02,Hearthside Events,dispute prevention,contracts,1560.00,high,rejected,Rejected pending enhanced conflict and risk review.

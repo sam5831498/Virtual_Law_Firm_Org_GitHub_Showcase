@@ -1,0 +1,25 @@
+{
+  "day": 1125,
+  "new_inquiries": 10,
+  "accepted_matters": 5,
+  "rejected_matters": 5,
+  "billable_hours": 13.3,
+  "revenue_recognized": 4038.5,
+  "cash_collected": 2867.25,
+  "ar_ending_balance": 1285000.25,
+  "retainer_liability_ending_balance": 290231.0,
+  "expenses": 872.71,
+  "net_income": 3165.79,
+  "utilization": 0.95,
+  "pipeline_value": 14900.0,
+  "risks": [
+    "3 medium-risk inquiries need partner review before engagement.",
+    "2 high-risk inquiries were rejected or deferred.",
+    "Accounts receivable is building and should be watched."
+  ],
+  "recommended_actions": [
+    "Review medium-risk accepted matters before final engagement letters go out.",
+    "Follow up on unpaid draft invoices that remain in accounts receivable.",
+    "Confirm earned-versus-unearned retainer treatment before month-end close."
+  ]
+}

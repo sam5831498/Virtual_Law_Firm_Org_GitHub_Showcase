@@ -1,0 +1,2 @@
+fiscal_year,month_number,beginning_cash,ending_cash,beginning_ar,ending_ar,forecast_revenue,forecast_collections,forecast_expenses_paid,forecast_capex_paid,collection_rate,dso_assumption
+year_004,1,2012728.75,1948225.83,1250450.75,1285000.25,112965.50,85853.78,149160.79,0.00,0.7600,45

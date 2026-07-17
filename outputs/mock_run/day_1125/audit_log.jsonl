@@ -1,0 +1,17 @@
+{"control": "intake_completeness", "day": 1125, "event_id": "AUD-1125-001", "message": "Recorded 10 client inquiries.", "severity": "info"}
+{"control": "conflict_check", "day": 1125, "event_id": "AUD-1125-002", "matter_id": "MT-1125-001", "message": "Conflict check recorded as passed.", "severity": "info"}
+{"control": "conflict_check", "day": 1125, "event_id": "AUD-1125-003", "matter_id": "MT-1125-002", "message": "Conflict check recorded as passed.", "severity": "info"}
+{"control": "conflict_check", "day": 1125, "event_id": "AUD-1125-004", "matter_id": "MT-1125-003", "message": "Conflict check recorded as passed.", "severity": "info"}
+{"control": "conflict_check", "day": 1125, "event_id": "AUD-1125-005", "matter_id": "MT-1125-004", "message": "Conflict check recorded as passed.", "severity": "info"}
+{"control": "conflict_check", "day": 1125, "event_id": "AUD-1125-006", "matter_id": "MT-1125-005", "message": "Conflict check recorded as passed.", "severity": "info"}
+{"control": "billing_traceability", "day": 1125, "event_id": "AUD-1125-007", "matter_id": "MT-1125-001", "message": "Draft invoice INV-1125-001 tied to an opened matter.", "severity": "info"}
+{"control": "billing_traceability", "day": 1125, "event_id": "AUD-1125-008", "matter_id": "MT-1125-002", "message": "Draft invoice INV-1125-002 tied to an opened matter.", "severity": "info"}
+{"control": "billing_traceability", "day": 1125, "event_id": "AUD-1125-009", "matter_id": "MT-1125-003", "message": "Draft invoice INV-1125-003 tied to an opened matter.", "severity": "info"}
+{"control": "billing_traceability", "day": 1125, "event_id": "AUD-1125-010", "matter_id": "MT-1125-004", "message": "Draft invoice INV-1125-004 tied to an opened matter.", "severity": "info"}
+{"control": "billing_traceability", "day": 1125, "event_id": "AUD-1125-011", "matter_id": "MT-1125-005", "message": "Draft invoice INV-1125-005 tied to an opened matter.", "severity": "info"}
+{"control": "retainer_accounting", "day": 1125, "event_id": "AUD-1125-012", "message": "Retainer receipts posted to retainer liability before explicit application.", "severity": "info"}
+{"control": "trial_balance", "day": 1125, "event_id": "AUD-1125-013", "message": "Daily trial balance is in balance.", "severity": "info"}
+{"control": "ar_reconciliation", "day": 1125, "event_id": "AUD-1125-014", "message": "AR ties to invoices less invoice payments and applied retainers.", "severity": "info"}
+{"control": "retainer_reconciliation", "day": 1125, "event_id": "AUD-1125-015", "message": "Retainer liability ties to retainers received less applied retainers.", "severity": "info"}
+{"control": "accrual_revenue", "day": 1125, "event_id": "AUD-1125-016", "message": "Revenue recognized differs from cash collected, as expected under accrual accounting.", "severity": "info"}
+{"control": "deferred_inquiries", "day": 1125, "event_id": "AUD-1125-017", "message": "Rejected and high-risk inquiries are tracked for later analysis.", "severity": "info"}

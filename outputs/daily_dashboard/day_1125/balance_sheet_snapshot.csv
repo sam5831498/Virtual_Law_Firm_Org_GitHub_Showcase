@@ -1,0 +1,11 @@
+day,fiscal_year,month_number,statement,statement_section,statement_line,beginning_balance,current_day_activity,month_to_date_activity,year_to_date_activity,ending_balance,display_order
+1125,year_004,1,balance_sheet,Assets,Cash,2068425.92,-120200.09,-64502.92,-64502.92,1948225.83,10
+1125,year_004,1,balance_sheet,Assets,Accounts Receivable,1283739.00,1261.25,34549.50,34549.50,1285000.25,20
+1125,year_004,1,balance_sheet,Assets,Fixed Assets,16800.00,0.00,0.00,0.00,16800.00,30
+1125,year_004,1,balance_sheet,Assets,Accumulated Depreciation,347.62,0.00,0.00,0.00,347.62,40
+1125,year_004,1,balance_sheet,Liabilities,Retainer Liability,290141.00,90.00,5436.50,5436.50,290231.00,50
+1125,year_004,1,balance_sheet,Liabilities,Payroll Payable,0.00,0.00,0.00,0.00,0.00,60
+1125,year_004,1,balance_sheet,Liabilities,Accounts Payable,0.00,0.00,0.00,0.00,0.00,70
+1125,year_004,1,balance_sheet,Equity,Owner Equity,0.00,0.00,0.00,0.00,0.00,80
+1125,year_004,1,balance_sheet,Equity,Retained Earnings,0.00,0.00,0.00,0.00,0.00,90
+1125,year_004,1,balance_sheet,Equity,Current Period Earnings,0.00,0.00,0.00,0.00,0.00,100

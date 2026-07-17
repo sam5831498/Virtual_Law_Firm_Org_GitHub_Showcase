@@ -1,0 +1,12 @@
+metric,value
+total_inquiries,3650
+accepted_matters,1751
+rejected_matters,1899
+acceptance_rate,0.4797
+billable_hours,4223.6
+average_utilization,0.9424
+revenue_per_accepted_matter,758.64
+cash_collection_revenue,0.7610
+ar_revenue,0.9413
+deferred_inquiry_count,1899
+rejection_reason_mix,"{""Rejected due to daily capacity limit."": 1169, ""Rejected pending enhanced conflict and risk review."": 730}"

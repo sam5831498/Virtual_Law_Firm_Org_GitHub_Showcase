@@ -1,0 +1,25 @@
+fiscal_year,month_number,asset_id,asset_class,description,office_id,department_id,cost_center_id,acquisition_month,forecast_capex,capitalization_flag,depreciation_method,useful_life_months
+year_004,1,FA-366-LAPTOPS,laptops/computers,"Three laptops, monitors, and peripherals for Year 2 hires.",BOS,DEPT-OPS,OPS-ADMIN-BOS,0,0.00,true,straight-line,36
+year_004,2,FA-366-LAPTOPS,laptops/computers,"Three laptops, monitors, and peripherals for Year 2 hires.",BOS,DEPT-OPS,OPS-ADMIN-BOS,0,0.00,true,straight-line,36
+year_004,3,FA-366-LAPTOPS,laptops/computers,"Three laptops, monitors, and peripherals for Year 2 hires.",BOS,DEPT-OPS,OPS-ADMIN-BOS,0,0.00,true,straight-line,36
+year_004,4,FA-366-LAPTOPS,laptops/computers,"Three laptops, monitors, and peripherals for Year 2 hires.",BOS,DEPT-OPS,OPS-ADMIN-BOS,0,0.00,true,straight-line,36
+year_004,5,FA-366-LAPTOPS,laptops/computers,"Three laptops, monitors, and peripherals for Year 2 hires.",BOS,DEPT-OPS,OPS-ADMIN-BOS,0,0.00,true,straight-line,36
+year_004,6,FA-366-LAPTOPS,laptops/computers,"Three laptops, monitors, and peripherals for Year 2 hires.",BOS,DEPT-OPS,OPS-ADMIN-BOS,0,0.00,true,straight-line,36
+year_004,7,FA-366-LAPTOPS,laptops/computers,"Three laptops, monitors, and peripherals for Year 2 hires.",BOS,DEPT-OPS,OPS-ADMIN-BOS,0,0.00,true,straight-line,36
+year_004,8,FA-366-LAPTOPS,laptops/computers,"Three laptops, monitors, and peripherals for Year 2 hires.",BOS,DEPT-OPS,OPS-ADMIN-BOS,0,0.00,true,straight-line,36
+year_004,9,FA-366-LAPTOPS,laptops/computers,"Three laptops, monitors, and peripherals for Year 2 hires.",BOS,DEPT-OPS,OPS-ADMIN-BOS,0,0.00,true,straight-line,36
+year_004,10,FA-366-LAPTOPS,laptops/computers,"Three laptops, monitors, and peripherals for Year 2 hires.",BOS,DEPT-OPS,OPS-ADMIN-BOS,0,0.00,true,straight-line,36
+year_004,11,FA-366-LAPTOPS,laptops/computers,"Three laptops, monitors, and peripherals for Year 2 hires.",BOS,DEPT-OPS,OPS-ADMIN-BOS,0,0.00,true,straight-line,36
+year_004,12,FA-366-LAPTOPS,laptops/computers,"Three laptops, monitors, and peripherals for Year 2 hires.",BOS,DEPT-OPS,OPS-ADMIN-BOS,0,0.00,true,straight-line,36
+year_004,1,FA-366-FURNITURE,office furniture,Workstations and office furniture for Year 2 hires.,BOS,DEPT-OPS,OPS-ADMIN-BOS,0,0.00,true,straight-line,84
+year_004,2,FA-366-FURNITURE,office furniture,Workstations and office furniture for Year 2 hires.,BOS,DEPT-OPS,OPS-ADMIN-BOS,0,0.00,true,straight-line,84
+year_004,3,FA-366-FURNITURE,office furniture,Workstations and office furniture for Year 2 hires.,BOS,DEPT-OPS,OPS-ADMIN-BOS,0,0.00,true,straight-line,84
+year_004,4,FA-366-FURNITURE,office furniture,Workstations and office furniture for Year 2 hires.,BOS,DEPT-OPS,OPS-ADMIN-BOS,0,0.00,true,straight-line,84
+year_004,5,FA-366-FURNITURE,office furniture,Workstations and office furniture for Year 2 hires.,BOS,DEPT-OPS,OPS-ADMIN-BOS,0,0.00,true,straight-line,84
+year_004,6,FA-366-FURNITURE,office furniture,Workstations and office furniture for Year 2 hires.,BOS,DEPT-OPS,OPS-ADMIN-BOS,0,0.00,true,straight-line,84
+year_004,7,FA-366-FURNITURE,office furniture,Workstations and office furniture for Year 2 hires.,BOS,DEPT-OPS,OPS-ADMIN-BOS,0,0.00,true,straight-line,84
+year_004,8,FA-366-FURNITURE,office furniture,Workstations and office furniture for Year 2 hires.,BOS,DEPT-OPS,OPS-ADMIN-BOS,0,0.00,true,straight-line,84
+year_004,9,FA-366-FURNITURE,office furniture,Workstations and office furniture for Year 2 hires.,BOS,DEPT-OPS,OPS-ADMIN-BOS,0,0.00,true,straight-line,84
+year_004,10,FA-366-FURNITURE,office furniture,Workstations and office furniture for Year 2 hires.,BOS,DEPT-OPS,OPS-ADMIN-BOS,0,0.00,true,straight-line,84
+year_004,11,FA-366-FURNITURE,office furniture,Workstations and office furniture for Year 2 hires.,BOS,DEPT-OPS,OPS-ADMIN-BOS,0,0.00,true,straight-line,84
+year_004,12,FA-366-FURNITURE,office furniture,Workstations and office furniture for Year 2 hires.,BOS,DEPT-OPS,OPS-ADMIN-BOS,0,0.00,true,straight-line,84

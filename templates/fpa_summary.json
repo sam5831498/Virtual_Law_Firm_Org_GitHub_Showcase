@@ -1,0 +1,17 @@
+{
+  "day": 0,
+  "new_inquiries": 0,
+  "accepted_matters": 0,
+  "rejected_matters": 0,
+  "billable_hours": 0,
+  "revenue_recognized": 0,
+  "cash_collected": 0,
+  "ar_ending_balance": 0,
+  "retainer_liability_ending_balance": 0,
+  "expenses": 0,
+  "net_income": 0,
+  "utilization": 0,
+  "pipeline_value": 0,
+  "risks": [],
+  "recommended_actions": []
+}

@@ -1,0 +1,5 @@
+receipt_id,date,client_id,invoice_id,amount,receipt_type,cash_account,notes
+RCPT-1125-001,2029-02-02,CL-1125-001,INV-1125-001,656.00,invoice_payment,Operating Cash,Same-day invoice payment.
+RCPT-1125-002,2029-02-02,CL-1125-002,INV-1125-002,316.25,invoice_payment,Operating Cash,Partial invoice payment; balance remains in AR.
+RCPT-1125-003,2029-02-02,CL-1125-004,INV-1125-004,895.00,invoice_payment,Operating Cash,Same-day invoice payment.
+RCPT-1125-004,2029-02-02,CL-1125-005,,1000.00,retainer,Trust Cash,Advance retainer received; billable work is applied explicitly against client retainer balance.

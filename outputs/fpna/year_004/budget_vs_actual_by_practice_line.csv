@@ -1,0 +1,6 @@
+fiscal_year,period,department_id,cost_center_id,office_id,practice_line_id,natural_account,budget,actual,forecast,variance_amount,variance_percent,severity,variance_driver,recommended_action
+year_004,year_to_date,all,all,all,PL-CORP,all,978768.00,70364.01,964404.00,-908403.99,-0.9281,high,actuals_to_date_vs_full_year_budget,"Review pricing, intake, and capacity assumptions."
+year_004,year_to_date,all,all,all,PL-FIRM,all,75609.00,0.00,75609.00,-75609.00,-1.0000,high,actuals_to_date_vs_full_year_budget,"Review pricing, intake, and capacity assumptions."
+year_004,year_to_date,all,all,all,PL-GENERAL,all,1988121.48,152754.67,1973410.19,-1835366.81,-0.9232,high,actuals_to_date_vs_full_year_budget,"Review pricing, intake, and capacity assumptions."
+year_004,year_to_date,all,all,all,PL-PRIVACY,all,167497.50,12041.45,165039.37,-155456.05,-0.9281,high,actuals_to_date_vs_full_year_budget,"Review pricing, intake, and capacity assumptions."
+year_004,year_to_date,all,all,all,unassigned,all,334513.23,26160.79,332797.92,-308352.44,-0.9218,high,actuals_to_date_vs_full_year_budget,"Review pricing, intake, and capacity assumptions."
